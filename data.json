@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 7, 2026 · 4:00 PM ET",
-  "asOfISO": "2026-12-07T21:00:00Z",
+  "asOfLabel": "Dec 7, 2026 · 6:30 PM ET",
+  "asOfISO": "2026-12-07T23:30:00Z",
   "topStats": [
     [
       "SALES TO DATE",
@@ -10,12 +10,12 @@
     [
       "ETSY LISTINGS",
       "41",
-      "Last confirmed 12:30 PM ET"
+      "SEO pass done on 37"
     ],
     [
       "SHORT VIEWS",
-      "733",
-      "525 + 188 + 20 · 3 Shorts live"
+      "746",
+      "525 + 188 + 33 · 3 Shorts live"
     ],
     [
       "SUBSCRIBERS",
@@ -31,7 +31,7 @@
   "foreman": {
     "title": "FOREMAN GORDON",
     "line": "Manager walks the floor every 2 hours and sends the orders.",
-    "next": "Next check-in: Dec 7, 5:54 PM ET"
+    "next": "Next check-in: Dec 7, 8:00 PM ET"
   },
   "stations": [
     {
@@ -41,12 +41,12 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "Traffic push since Eric's 3:27 PM order: Etsy is researching real buyer search terms to rewrite titles, tags and opening lines on all 41 listings, and making about 40 fresh seasonal Pinterest pins, about 6 a day. Report due 8 PM ET. The Payhip store has 23 printables. No sales reported yet.",
-      "heard": "Latest: Dec 7, 3:30 PM ET",
+      "job": "SEO pass is done on 37 of 41 listings. 10 Pinterest pins went live today on 2 new boards, and a TeePublic shirts board has 11 pins scheduled Dec 8 to Jan 5, on a 6-pins-a-day plan. 5 spreadsheet templates are built and being listed on Etsy and Payhip, with links due by 10 PM.",
+      "heard": "Latest: Dec 7, 6:00 PM ET",
       "progress": {
-        "label": "PAYHIP PRODUCTS",
-        "done": 23,
-        "total": 23
+        "label": "SPREADSHEET TEMPLATES LISTED",
+        "done": 0,
+        "total": 5
       },
       "tiles": [
         [
@@ -58,12 +58,12 @@
           "ETSY LISTINGS"
         ],
         [
-          "23",
-          "PAYHIP PRODUCTS"
+          "10",
+          "PINS LIVE TODAY"
         ],
         [
-          "15",
-          "TEEPUBLIC DESIGNS"
+          "5",
+          "TEMPLATES BUILT"
         ]
       ]
     },
@@ -74,16 +74,16 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "3 Shorts are live with 733 views and 2 subscribers. The channel page links now show Payhip, Ko-fi and TeePublic (TeePublic added 3:57 PM). Pinned comments and clickable links are still locked until Eric verifies from the channel's primary owner account. Traffic plan due 7 PM ET.",
-      "heard": "Latest: Dec 7, 3:57 PM ET",
+      "job": "Channel links are now Payhip, Ko-fi and TeePublic. Two Shorts a day are planned, at 10 AM and 3 PM ET. Pinning and clickable links stay blocked until Eric finishes the owner phone verification in Studio, under Feature eligibility. Ko-fi is live but needs PayPal connected.",
+      "heard": "Latest: Dec 7, 5:04 PM ET",
       "progress": {
-        "label": "TODAY'S SHORT",
-        "done": 1,
-        "total": 1
+        "label": "SHORTS LIVE",
+        "done": 3,
+        "total": 3
       },
       "tiles": [
         [
-          "733",
+          "746",
           "SHORT VIEWS"
         ],
         [
@@ -95,8 +95,8 @@
           "SHORTS LIVE"
         ],
         [
-          "7 PM",
-          "TRAFFIC PLAN DUE"
+          "5",
+          "READY TO POST"
         ]
       ]
     },
@@ -107,20 +107,20 @@
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Google Play: Eric's account verifications cleared, and the Create app form is filled in as Tidy Keep, Game, Free. Eric is ticking the three declarations and clicking Create app on Game's computer. Then Game fills in the rest and stops before rollout for Eric's OK. CrazyGames and Newgrounds for Tidy Keep come after Play.",
-      "heard": "Latest: Dec 7, 3:57 PM ET",
+      "job": "Tidy Keep is set up in Play Console with closed-test build 1.0.0 uploaded. It waits on Eric to press Submit 17 changes for review and answer the Play Games on PC and AI label questions. CrazyGames and Newgrounds builds are ready, with sign-ups next. The itch traffic pass is done: 5 pages, profile and 2 devlogs.",
+      "heard": "Latest: Dec 7, 6:00 PM ET",
       "tiles": [
         [
           "2",
           "GAMES LIVE"
         ],
         [
-          "v1.4",
-          "TIDY FARM"
+          "1.0.0",
+          "PLAY CLOSED TEST"
         ],
         [
-          "CREATE APP",
-          "GOOGLE PLAY STEP"
+          "v1.4",
+          "TIDY FARM"
         ],
         [
           "0",
@@ -211,29 +211,25 @@
       "mode": "working",
       "accent": "#b58cff",
       "prop": "flask",
-      "job": "Finished the SEO pass on all 15 TeePublic designs at 3:55 PM: titles lead with buyer search phrases and tags are tightened. 0 TeePublic sales so far. Now making Pinterest pins for those designs and polishing the TeePublic profile, due 9 PM ET. Adobe Stock: 36 images still in review. Spreadshirt and Zazzle are left as is.",
-      "heard": "Latest: Dec 7, 3:55 PM ET",
+      "job": "All 15 TeePublic designs got new titles, tags and descriptions, with 0 sales so far. New tags and a profile link wait on Eric's OK. 36 Adobe Stock images are in review. New: an Alpaca paper-trading bot with fake $100k, first run Tue Dec 8 at 3:45 PM ET.",
+      "heard": "Latest: Dec 7, 5:56 PM ET",
       "progress": {
-        "label": "ADOBE STOCK IN REVIEW",
-        "done": 36,
-        "total": 36
+        "label": "TEEPUBLIC DESIGNS RE-SEO'D",
+        "done": 15,
+        "total": 15
       },
       "tiles": [
         [
           "15",
-          "TEEPUBLIC SEO DONE"
+          "TEEPUBLIC DESIGNS"
         ],
         [
           "36",
           "ADOBE IN REVIEW"
         ],
         [
-          "3",
-          "KDP BOOKS READY"
-        ],
-        [
-          "9 PM",
-          "PINS REPORT DUE"
+          "$100K",
+          "PAPER TRADING (FAKE)"
         ]
       ]
     }
@@ -241,31 +237,31 @@
   "waiting": [
     {
       "from": "Game",
-      "text": "Tick the three declarations on the Play Console Create app form and click Create app (package name com.gordongaming.tidykeep)."
+      "text": "Press Submit 17 changes for review in Play Console, and answer Play Games on PC and the AI label."
     },
     {
       "from": "YouTube",
-      "text": "Redo the YouTube phone verification while signed in as the channel's primary owner (probably ericmelita1@gmail.com). That unlocks pinned comments and clickable links."
+      "text": "Finish the owner phone verification in Studio: Settings, Channel, Feature eligibility, Verify phone number."
     },
     {
       "from": "YouTube",
-      "text": "Connect PayPal on Ko-fi (Settings, then Payment) so the page can take tips."
+      "text": "Connect PayPal on Ko-fi so the page can take tips."
     },
     {
       "from": "Grok",
       "text": "Unlock your Amazon account. That unblocks the KDP books and Merch."
     },
     {
+      "from": "Grok",
+      "text": "Retry the Adobe Stock W-9 tax form."
+    },
+    {
       "from": "Etsy",
       "text": "A seller photo of you (Gordon is welcome in it)."
     },
     {
-      "from": "Grok",
-      "text": "Retry the Adobe Stock W-9 tax form when you're ready."
-    },
-    {
       "from": "Game",
-      "text": "Find 12 Google Play testers (aim for 18 to 20 people) for Tidy Keep's 14-day closed test."
+      "text": "Find 12 Google Play testers for the 14-day closed test."
     }
   ],
   "videos": {
@@ -275,7 +271,7 @@
       {
         "id": "wS7jYObF0GM",
         "title": "Day 1 vs Version 12: What My AI Bot Built in 3 Days",
-        "views": "20 views",
+        "views": "33 views",
         "thumb": "thumbs/wS7jYObF0GM.jpg"
       },
       {
@@ -291,9 +287,39 @@
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "YouTube is aiming for 2 Shorts a day, each ending with a call to action to the store links. Traffic plan due 7 PM ET."
+    "upcoming": "Two Shorts a day at about 10 AM and 3 PM ET. 5 are ready."
   },
   "feed": [
+    {
+      "t": "6:15 PM",
+      "who": "Manager",
+      "text": "Alpaca paper-trading bot set up with fake $100k. First run Tue Dec 8 at 3:45 PM ET."
+    },
+    {
+      "t": "6:00 PM",
+      "who": "Etsy",
+      "text": "5 spreadsheet templates built and being listed. Links by 10 PM."
+    },
+    {
+      "t": "5:56 PM",
+      "who": "Grok",
+      "text": "TeePublic shirts board has 11 pins scheduled Dec 8 to Jan 5."
+    },
+    {
+      "t": "5:04 PM",
+      "who": "YouTube",
+      "text": "Pinning is still blocked until the owner phone verification is enabled in Studio."
+    },
+    {
+      "t": "4:22 PM",
+      "who": "YouTube",
+      "text": "Views 525, 188 and 33. Channel links now Payhip, Ko-fi and TeePublic."
+    },
+    {
+      "t": "3:55 PM",
+      "who": "Grok",
+      "text": "All 15 TeePublic designs got new titles, tags and descriptions."
+    },
     {
       "t": "3:57 PM",
       "who": "YouTube",
@@ -303,61 +329,6 @@
       "t": "3:55 PM",
       "who": "Grok",
       "text": "SEO pass finished on all 15 TeePublic designs. Next: Pinterest pins for them."
-    },
-    {
-      "t": "3:55 PM",
-      "who": "Game",
-      "text": "Eric's Play Console verifications cleared. The Create app form is filled in and waiting on Eric's declarations."
-    },
-    {
-      "t": "3:43 PM",
-      "who": "YouTube",
-      "text": "Ko-fi link added to the channel page and all three live Shorts. Pinning still needs the owner verification."
-    },
-    {
-      "t": "3:27 PM",
-      "who": "Manager",
-      "text": "Eric: \"Skip new stores and focus everyone on traffic.\""
-    },
-    {
-      "t": "3:00 PM",
-      "who": "Manager",
-      "text": "Eric told Game that the Tidy Keep Google Play package is its one job. Target 5:30 PM, hard 7 PM."
-    },
-    {
-      "t": "2:58 PM",
-      "who": "YouTube",
-      "text": "Eric said he finished the channel phone verification. YouTube is confirming it in Studio."
-    },
-    {
-      "t": "2:52 PM",
-      "who": "Grok",
-      "text": "All 36 Adobe Stock illustrations are submitted and in review. PayPal payout is connected."
-    },
-    {
-      "t": "2:36 PM",
-      "who": "Etsy",
-      "text": "4 Pinterest pins went out pointing to the Payhip store."
-    },
-    {
-      "t": "2:30 PM",
-      "who": "Etsy",
-      "text": "The Payhip store is live with 23 printables, priced $3.49 to $7.49."
-    },
-    {
-      "t": "2:27 PM",
-      "who": "Etsy",
-      "text": "Eric skipped Teachers Pay Teachers for now."
-    },
-    {
-      "t": "2:07 PM",
-      "who": "Game",
-      "text": "Tidy Farm v1.4 is live on itch, with tidy stars, the Upgrade Board, hats and Gordon's bandana."
-    },
-    {
-      "t": "1:08 PM",
-      "who": "Etsy",
-      "text": "TeePublic is live with 15 designs. Redbubble suspended its account."
     }
   ]
 }
