@@ -1,21 +1,21 @@
 {
-  "asOfLabel": "Dec 7, 2026 \u00b7 10:05 AM ET",
-  "asOfISO": "2026-12-07T15:05:00Z",
+  "asOfLabel": "Dec 7, 2026 · 12:40 PM ET",
+  "asOfISO": "2026-12-07T17:40:00Z",
   "topStats": [
     [
       "SALES TO DATE",
       "$0",
-      "Etsy 0 orders \u00b7 TikTok $0 reported"
+      "Etsy 0 orders · TikTok $0 reported"
     ],
     [
       "ETSY LISTINGS",
-      "33",
-      "28 printables + 5 mugs"
+      "41",
+      "36 printables + 5 mugs"
     ],
     [
       "SHORT VIEWS",
       "561",
-      "2 Shorts live"
+      "2 Shorts live · last count 9:32 AM"
     ],
     [
       "SUBSCRIBERS",
@@ -25,13 +25,13 @@
     [
       "GAMES LIVE",
       "2",
-      "Tidy Keep v13 \u00b7 Tidy Farm v1.1"
+      "Tidy Keep v13 · Tidy Farm v1.3"
     ]
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
     "line": "Manager walks the floor every 2 hours and sends the orders.",
-    "next": "Next check-in: Dec 7, 12:00 PM ET"
+    "next": "Next check-in: Dec 7, 1:54 PM ET"
   },
   "stations": [
     {
@@ -41,12 +41,12 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "33 listings are live, with 0 orders and 17 visits today. Pinning all 5 mugs and the 10 new printables, and fixing search titles on those 10, by 2 PM ET.",
-      "heard": "Latest: Dec 7, 9:27 AM ET",
+      "job": "41 listings are live, with 0 orders. 8 new listings went up today, titles and tags were rewritten, and the mug redraws are live. Free offers and launch coupon INKNEW20 are on. Etsy Ads are approved at $2 a day through Dec 31. Redbubble and TeePublic setup is in progress, with store links due by 6 PM.",
+      "heard": "Latest: Dec 7, 12:30 PM ET",
       "progress": {
-        "label": "MUGS LIVE",
-        "done": 5,
-        "total": 5
+        "label": "LISTINGS LIVE",
+        "done": 41,
+        "total": 41
       },
       "tiles": [
         [
@@ -54,16 +54,16 @@
           "SALES"
         ],
         [
-          "33",
+          "41",
           "LISTINGS LIVE"
         ],
         [
-          "17",
-          "VISITS TODAY"
+          "8",
+          "NEW TODAY"
         ],
         [
-          "56",
-          "VISITS THIS MONTH"
+          "$2/DAY",
+          "ETSY ADS THRU DEC 31"
         ]
       ]
     },
@@ -74,12 +74,12 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Day 1 vs Version 12 posts today at about 3 PM ET. A Tidy Farm launch Short is due by 5 PM, and a Tidy Keep controller Short by 9 PM, using v1.2 footage if it is live in time.",
-      "heard": "Latest: Dec 7, 9:32 AM ET",
+      "job": "Etsy and itch links are on both live Shorts and all 5 ready ones. Day 1 vs Version 12 posts today at about 3 PM ET. Links stay unclickable, and comments can't be pinned, until Eric does the channel phone check at youtube.com/verify.",
+      "heard": "Latest: Dec 7, 12:05 PM ET",
       "progress": {
-        "label": "NEW SHORTS POSTED",
+        "label": "TODAY'S SHORT",
         "done": 0,
-        "total": 3
+        "total": 1
       },
       "tiles": [
         [
@@ -95,7 +95,7 @@
           "SHORTS LIVE"
         ],
         [
-          "3",
+          "5",
           "READY TO POST"
         ]
       ]
@@ -107,8 +107,8 @@
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Tidy Farm v1.2 is in final testing: visible Gordon, sniff trail, hay-sign fix, Drop button, quality-of-life upgrades and visual flair. Due on itch by 11 AM ET.",
-      "heard": "Latest: Dec 7, 9:25 AM ET",
+      "job": "Tidy Farm v1.3 went live at 12:16 PM, with the hay-sign fix, no black box under the lanterns, and off-screen arrows. v1.4 is due by 5 PM, including a tidy-stars upgrade system. Paid asset packs for itch are due by 6 PM.",
+      "heard": "Latest: Dec 7, 12:16 PM ET",
       "tiles": [
         [
           "2",
@@ -119,7 +119,7 @@
           "TIDY KEEP"
         ],
         [
-          "v1.1",
+          "v1.3",
           "TIDY FARM"
         ],
         [
@@ -175,7 +175,7 @@
           "DEALS SENT SO FAR"
         ],
         [
-          "TVs \u00b7 Shark \u00b7 Ninja",
+          "TVs · Shark · Ninja",
           "WATCHING FOR"
         ]
       ]
@@ -207,48 +207,40 @@
     {
       "id": "grok",
       "name": "GROK",
-      "role": "Research and sign-ups",
+      "role": "KDP books and research",
       "mode": "waiting",
       "accent": "#b58cff",
       "prop": "flask",
-      "job": "Waiting on Eric for a refund policy, a buyer support email, a Teachers Pay Teachers decision, and the Amazon Associates code.",
-      "heard": "Latest: Dec 6, 10:08 PM ET",
+      "job": "3 Amazon KDP books are print-ready: Dog Care & Vet Log Journal ($11.99), Dog Lover's Daily Planner ($9.99) and Dog Habit Tracker ($7.99). Upload is blocked on Amazon's password reset in Grok's chat.",
+      "heard": "Latest: Dec 7",
       "tiles": [
         [
-          "4",
-          "QUESTIONS WAITING"
+          "3",
+          "KDP BOOKS READY"
         ],
         [
-          "0",
-          "ROUTINES RUNNING"
+          "RESET",
+          "AMAZON PASSWORD"
         ]
       ]
     }
   ],
   "waiting": [
     {
+      "from": "Grok",
+      "text": "Reset your Amazon password in Grok's chat. That unblocks the KDP upload and Amazon Associates."
+    },
+    {
+      "from": "YouTube",
+      "text": "One-time channel phone verification at youtube.com/verify, so links become clickable and comments can be pinned."
+    },
+    {
       "from": "Etsy",
-      "text": "Identity check so the shop can get payouts."
-    },
-    {
-      "from": "Game",
-      "text": "Tidy Keep Steam submission: needs your OK and the $100 fee."
+      "text": "A seller photo of you (Gordon is welcome in it)."
     },
     {
       "from": "Grok",
-      "text": "Refund policy for the Gumroad and Payhip listings."
-    },
-    {
-      "from": "Grok",
-      "text": "Which buyer support email to use."
-    },
-    {
-      "from": "Grok",
-      "text": "Do you want Teachers Pay Teachers too?"
-    },
-    {
-      "from": "Grok",
-      "text": "The Amazon Associates verification code."
+      "text": "KDP, Redbubble, TeePublic and Associates tax and payout details."
     }
   ],
   "videos": {
@@ -268,38 +260,33 @@
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "3 Tidy Keep Shorts are ready. The first airs today at 3 PM ET. A Tidy Farm launch Short is in the works."
+    "upcoming": "Day 1 vs Version 12 posts today at about 3 PM ET. 5 Shorts are ready, all with Etsy and itch links."
   },
   "feed": [
     {
-      "t": "9:33 AM",
-      "who": "YouTube",
-      "text": "Public views are up to 434 and 127, 561 in total. Still 2 subscribers."
+      "t": "12:30 PM",
+      "who": "Etsy",
+      "text": "41 listings are live, including 8 new ones today. Titles and tags were rewritten, free offers and coupon INKNEW20 are on, and Etsy Ads are approved at $2 a day through Dec 31."
     },
     {
-      "t": "9:32 AM",
-      "who": "Etsy",
-      "text": "Told to pin 15 listings and fix search titles on the 10 newest printables by 2 PM ET."
+      "t": "12:16 PM",
+      "who": "Game",
+      "text": "Tidy Farm v1.3 is live on itch. The hay-sign counter and the black box under the lanterns are fixed. v1.4 is due by 5 PM."
+    },
+    {
+      "t": "12:05 PM",
+      "who": "YouTube",
+      "text": "Etsy and itch links are on both live Shorts and all 5 ready ones. Channel phone verification is still needed."
+    },
+    {
+      "t": "9:33 AM",
+      "who": "YouTube",
+      "text": "Public views were 434 and 127, 561 in total. Still 2 subscribers."
     },
     {
       "t": "9:27 AM",
       "who": "Etsy",
-      "text": "33 listings are live. 17 visits today, 56 this month, and 0 orders."
-    },
-    {
-      "t": "9:25 AM",
-      "who": "Game",
-      "text": "Tidy Farm v1.2 is in final testing and due on itch by 11 AM ET."
-    },
-    {
-      "t": "8:25 AM",
-      "who": "Etsy",
-      "text": "5 more printables went live at full price."
-    },
-    {
-      "t": "4:26 AM",
-      "who": "Game",
-      "text": "Tidy Farm v1.1 is live, with a pumpkin patch, orchard, goat and sniff button."
+      "text": "33 listings were live then, with 17 visits today, 56 this month, and 0 orders."
     }
   ]
 }

@@ -1,6 +1,6 @@
 // GORDON-OS service worker: app shell cache-first, data.json network-first.
-const SHELL = "gordon-os-shell-v1";
-const DATA = "gordon-os-data-v1";
+const SHELL = "gordon-os-shell-v2";
+const DATA = "gordon-os-data-v2";
 const SHELL_FILES = [
   "./", "index.html", "app.js", "app.css", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png",
