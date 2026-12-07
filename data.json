@@ -1,0 +1,305 @@
+{
+  "asOfLabel": "Dec 7, 2026 · 8:00 AM ET",
+  "asOfISO": "2026-12-07T13:00:00Z",
+  "topStats": [
+    [
+      "SALES TO DATE",
+      "$0",
+      "Etsy 0 orders · TikTok $0 reported"
+    ],
+    [
+      "ETSY LISTINGS",
+      "28",
+      "23 printables + 5 mugs"
+    ],
+    [
+      "SHORT VIEWS",
+      "471",
+      "2 Shorts live"
+    ],
+    [
+      "SUBSCRIBERS",
+      "2",
+      "Building Games With AI"
+    ],
+    [
+      "GAMES LIVE",
+      "2",
+      "Tidy Keep v13 · Tidy Farm v1.1"
+    ]
+  ],
+  "foreman": {
+    "title": "FOREMAN GORDON",
+    "line": "Manager walks the floor every 2 hours and sends the orders.",
+    "next": "Next check-in: Dec 7, 10:00 AM ET"
+  },
+  "stations": [
+    {
+      "id": "etsy",
+      "name": "ETSY",
+      "role": "InkAndYear shop",
+      "mode": "working",
+      "accent": "#ff4fd8",
+      "prop": "mugs",
+      "job": "Last night's list is done: 5 mugs and 5 printables are live, and 5 weaker listings were refreshed. Starting the next 5 printables now. The 10 AM report is still due.",
+      "heard": "Latest: Dec 7, 12:27 AM ET",
+      "progress": {
+        "label": "MUGS LIVE",
+        "done": 5,
+        "total": 5
+      },
+      "tiles": [
+        [
+          "$0",
+          "SALES"
+        ],
+        [
+          "28",
+          "LISTINGS LIVE"
+        ],
+        [
+          "$23.99",
+          "MUG 11 OZ"
+        ],
+        [
+          "$26.99",
+          "MUG 15 OZ"
+        ]
+      ]
+    },
+    {
+      "id": "youtube",
+      "name": "YOUTUBE",
+      "role": "Building Games With AI",
+      "mode": "working",
+      "accent": "#ff5a6e",
+      "prop": "camera",
+      "job": "3 Tidy Keep Shorts are ready. The first, Day 1 vs Version 12, posts today at about 3 PM ET. Next in the queue: a controller Short, then a Tidy Farm launch Short.",
+      "heard": "Latest: Dec 7, 6:53 AM ET",
+      "progress": {
+        "label": "NEW SHORTS POSTED",
+        "done": 0,
+        "total": 3
+      },
+      "tiles": [
+        [
+          "471",
+          "SHORT VIEWS"
+        ],
+        [
+          "2",
+          "SUBSCRIBERS"
+        ],
+        [
+          "2",
+          "SHORTS LIVE"
+        ],
+        [
+          "3",
+          "READY TO POST"
+        ]
+      ]
+    },
+    {
+      "id": "game",
+      "name": "GAME",
+      "role": "Tidy Keep and Tidy Farm",
+      "mode": "working",
+      "accent": "#ffb000",
+      "prop": "game",
+      "job": "Building Tidy Farm v1.2 from the playtest: hay-sign counter, visible Gordon, sniff trail, Drop button, quality-of-life upgrades and visual flair. Due on itch by 11 AM ET.",
+      "heard": "Latest: Dec 7, 7:51 AM ET",
+      "tiles": [
+        [
+          "2",
+          "GAMES LIVE"
+        ],
+        [
+          "v13",
+          "TIDY KEEP"
+        ],
+        [
+          "v1.1",
+          "TIDY FARM"
+        ],
+        [
+          "0",
+          "STEAM SUBMITTED"
+        ]
+      ]
+    },
+    {
+      "id": "email",
+      "name": "EMAIL",
+      "role": "Steam mail watch",
+      "mode": "watching",
+      "accent": "#29e6ff",
+      "prop": "mail",
+      "job": "Watching Gmail, Spam included, for Steam and Steamworks mail. Read-only: it never replies or clicks.",
+      "heard": "Watch set up Dec 5",
+      "tiles": [
+        [
+          "ON",
+          "STEAM WATCH"
+        ],
+        [
+          "READ-ONLY",
+          "MODE"
+        ],
+        [
+          "Dec 2",
+          "LAST STEAM MAIL"
+        ]
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "AMAZON",
+      "role": "Deal alerts",
+      "mode": "standby",
+      "accent": "#ffd24a",
+      "prop": "boxes",
+      "job": "The deal check runs about 9 AM ET, watching TVs and Shark and Ninja products. Yesterday's run hit a usage limit, so this morning's run is the test.",
+      "heard": "Latest: Dec 6",
+      "tiles": [
+        [
+          "~9 AM",
+          "DAILY CHECK"
+        ],
+        [
+          "30%+",
+          "OFF TO ALERT"
+        ],
+        [
+          "5",
+          "DEALS SENT SO FAR"
+        ],
+        [
+          "TVs · Shark · Ninja",
+          "WATCHING FOR"
+        ]
+      ]
+    },
+    {
+      "id": "tiktok",
+      "name": "TIKTOK",
+      "role": "NookAndNap shop",
+      "mode": "paused",
+      "accent": "#29e6ff",
+      "prop": "shop",
+      "job": "Paused at Eric's request. The NookAndNap shop is healthy. No filming until he says go.",
+      "heard": "Paused Dec 6",
+      "tiles": [
+        [
+          "$0",
+          "SALES REPORTED"
+        ],
+        [
+          "5",
+          "MUG DESIGNS"
+        ],
+        [
+          "PAUSED",
+          "STATUS"
+        ]
+      ]
+    },
+    {
+      "id": "grok",
+      "name": "GROK",
+      "role": "Research and sign-ups",
+      "mode": "waiting",
+      "accent": "#b58cff",
+      "prop": "flask",
+      "job": "Waiting on Eric for a refund policy, a buyer support email, a Teachers Pay Teachers decision, and the Amazon Associates code.",
+      "heard": "Latest: Dec 6, 10:08 PM ET",
+      "tiles": [
+        [
+          "4",
+          "QUESTIONS WAITING"
+        ],
+        [
+          "0",
+          "ROUTINES RUNNING"
+        ]
+      ]
+    }
+  ],
+  "waiting": [
+    {
+      "from": "Etsy",
+      "text": "Identity check so the shop can get payouts."
+    },
+    {
+      "from": "Game",
+      "text": "Tidy Keep Steam submission: needs your OK and the $100 fee."
+    },
+    {
+      "from": "Grok",
+      "text": "Refund policy for the Gumroad and Payhip listings."
+    },
+    {
+      "from": "Grok",
+      "text": "Which buyer support email to use."
+    },
+    {
+      "from": "Grok",
+      "text": "Do you want Teachers Pay Teachers too?"
+    },
+    {
+      "from": "Grok",
+      "text": "The Amazon Associates verification code."
+    }
+  ],
+  "videos": {
+    "channel": "Building Games With AI",
+    "handle": "@BuildingGamesWithGrokBot",
+    "clips": [
+      {
+        "id": "ptnBZ9sbs1k",
+        "title": "I Asked My Grok Bot to Build a Farm Game",
+        "views": "356 views",
+        "thumb": "thumbs/ptnBZ9sbs1k.jpg"
+      },
+      {
+        "id": "2vCdMM12DCk",
+        "title": "I Built a Video Game With an AI Bot (Free to Play)",
+        "views": "115 views",
+        "thumb": "thumbs/2vCdMM12DCk.jpg"
+      }
+    ],
+    "upcoming": "3 new Tidy Keep Shorts are ready. First one airs today at 3 PM ET."
+  },
+  "feed": [
+    {
+      "t": "8:00 AM",
+      "who": "YouTube",
+      "text": "Public views are up to 356 and 115. Still 2 subscribers."
+    },
+    {
+      "t": "7:51 AM",
+      "who": "Game",
+      "text": "Adding a Drop button, moving the covered barn sign, and better Gordon animation into Tidy Farm v1.2, due by 11 AM ET."
+    },
+    {
+      "t": "6:53 AM",
+      "who": "YouTube",
+      "text": "Showed Eric the live Tidy Farm sunset ending. 3 Shorts are queued, first at 3 PM ET."
+    },
+    {
+      "t": "4:26 AM",
+      "who": "Game",
+      "text": "Tidy Farm v1.1 is live, with a pumpkin patch, orchard, goat and sniff button."
+    },
+    {
+      "t": "12:49 AM",
+      "who": "Game",
+      "text": "Tidy Keep v13 is live on itch with controller support."
+    },
+    {
+      "t": "12:27 AM",
+      "who": "Etsy",
+      "text": "5 mugs and 5 new printables are live. The 5 weakest listings were refreshed."
+    }
+  ]
+}

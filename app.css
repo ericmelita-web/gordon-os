@@ -1,0 +1,8 @@
+html,body{margin:0;padding:0;background:#060a14;color:#d6e4ff;-webkit-text-size-adjust:100%;overscroll-behavior-y:none}
+*{box-sizing:border-box}
+body{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+a{-webkit-tap-highlight-color:transparent}
+img{max-width:100%}
+.boot{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#29e6ff;font:700 22px/1.4 ui-monospace,monospace;letter-spacing:.16em;text-align:center}
+.boot small{color:#7089b3;font-size:11px;letter-spacing:.1em;font-weight:400}
+@media (prefers-reduced-motion:reduce){svg *{animation:none!important}}
