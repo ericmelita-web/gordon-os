@@ -1,20 +1,20 @@
 {
-  "asOfLabel": "Dec 7, 2026 · 8:00 AM ET",
-  "asOfISO": "2026-12-07T13:00:00Z",
+  "asOfLabel": "Dec 7, 2026 \u00b7 10:05 AM ET",
+  "asOfISO": "2026-12-07T15:05:00Z",
   "topStats": [
     [
       "SALES TO DATE",
       "$0",
-      "Etsy 0 orders · TikTok $0 reported"
+      "Etsy 0 orders \u00b7 TikTok $0 reported"
     ],
     [
       "ETSY LISTINGS",
-      "28",
-      "23 printables + 5 mugs"
+      "33",
+      "28 printables + 5 mugs"
     ],
     [
       "SHORT VIEWS",
-      "471",
+      "561",
       "2 Shorts live"
     ],
     [
@@ -25,13 +25,13 @@
     [
       "GAMES LIVE",
       "2",
-      "Tidy Keep v13 · Tidy Farm v1.1"
+      "Tidy Keep v13 \u00b7 Tidy Farm v1.1"
     ]
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
     "line": "Manager walks the floor every 2 hours and sends the orders.",
-    "next": "Next check-in: Dec 7, 10:00 AM ET"
+    "next": "Next check-in: Dec 7, 12:00 PM ET"
   },
   "stations": [
     {
@@ -41,8 +41,8 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "Last night's list is done: 5 mugs and 5 printables are live, and 5 weaker listings were refreshed. Starting the next 5 printables now. The 10 AM report is still due.",
-      "heard": "Latest: Dec 7, 12:27 AM ET",
+      "job": "33 listings are live, with 0 orders and 17 visits today. Pinning all 5 mugs and the 10 new printables, and fixing search titles on those 10, by 2 PM ET.",
+      "heard": "Latest: Dec 7, 9:27 AM ET",
       "progress": {
         "label": "MUGS LIVE",
         "done": 5,
@@ -54,16 +54,16 @@
           "SALES"
         ],
         [
-          "28",
+          "33",
           "LISTINGS LIVE"
         ],
         [
-          "$23.99",
-          "MUG 11 OZ"
+          "17",
+          "VISITS TODAY"
         ],
         [
-          "$26.99",
-          "MUG 15 OZ"
+          "56",
+          "VISITS THIS MONTH"
         ]
       ]
     },
@@ -74,8 +74,8 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "3 Tidy Keep Shorts are ready. The first, Day 1 vs Version 12, posts today at about 3 PM ET. Next in the queue: a controller Short, then a Tidy Farm launch Short.",
-      "heard": "Latest: Dec 7, 6:53 AM ET",
+      "job": "Day 1 vs Version 12 posts today at about 3 PM ET. A Tidy Farm launch Short is due by 5 PM, and a Tidy Keep controller Short by 9 PM, using v1.2 footage if it is live in time.",
+      "heard": "Latest: Dec 7, 9:32 AM ET",
       "progress": {
         "label": "NEW SHORTS POSTED",
         "done": 0,
@@ -83,7 +83,7 @@
       },
       "tiles": [
         [
-          "471",
+          "561",
           "SHORT VIEWS"
         ],
         [
@@ -107,8 +107,8 @@
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Building Tidy Farm v1.2 from the playtest: hay-sign counter, visible Gordon, sniff trail, Drop button, quality-of-life upgrades and visual flair. Due on itch by 11 AM ET.",
-      "heard": "Latest: Dec 7, 7:51 AM ET",
+      "job": "Tidy Farm v1.2 is in final testing: visible Gordon, sniff trail, hay-sign fix, Drop button, quality-of-life upgrades and visual flair. Due on itch by 11 AM ET.",
+      "heard": "Latest: Dec 7, 9:25 AM ET",
       "tiles": [
         [
           "2",
@@ -159,7 +159,7 @@
       "mode": "standby",
       "accent": "#ffd24a",
       "prop": "boxes",
-      "job": "The deal check runs about 9 AM ET, watching TVs and Shark and Ninja products. Yesterday's run hit a usage limit, so this morning's run is the test.",
+      "job": "The deal check runs about 9 AM ET, watching TVs and Shark and Ninja products. No new deal report was confirmed in this check-in.",
       "heard": "Latest: Dec 6",
       "tiles": [
         [
@@ -175,7 +175,7 @@
           "DEALS SENT SO FAR"
         ],
         [
-          "TVs · Shark · Ninja",
+          "TVs \u00b7 Shark \u00b7 Ninja",
           "WATCHING FOR"
         ]
       ]
@@ -258,48 +258,48 @@
       {
         "id": "ptnBZ9sbs1k",
         "title": "I Asked My Grok Bot to Build a Farm Game",
-        "views": "356 views",
+        "views": "434 views",
         "thumb": "thumbs/ptnBZ9sbs1k.jpg"
       },
       {
         "id": "2vCdMM12DCk",
         "title": "I Built a Video Game With an AI Bot (Free to Play)",
-        "views": "115 views",
+        "views": "127 views",
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "3 new Tidy Keep Shorts are ready. First one airs today at 3 PM ET."
+    "upcoming": "3 Tidy Keep Shorts are ready. The first airs today at 3 PM ET. A Tidy Farm launch Short is in the works."
   },
   "feed": [
     {
-      "t": "8:00 AM",
+      "t": "9:33 AM",
       "who": "YouTube",
-      "text": "Public views are up to 356 and 115. Still 2 subscribers."
+      "text": "Public views are up to 434 and 127, 561 in total. Still 2 subscribers."
     },
     {
-      "t": "7:51 AM",
+      "t": "9:32 AM",
+      "who": "Etsy",
+      "text": "Told to pin 15 listings and fix search titles on the 10 newest printables by 2 PM ET."
+    },
+    {
+      "t": "9:27 AM",
+      "who": "Etsy",
+      "text": "33 listings are live. 17 visits today, 56 this month, and 0 orders."
+    },
+    {
+      "t": "9:25 AM",
       "who": "Game",
-      "text": "Adding a Drop button, moving the covered barn sign, and better Gordon animation into Tidy Farm v1.2, due by 11 AM ET."
+      "text": "Tidy Farm v1.2 is in final testing and due on itch by 11 AM ET."
     },
     {
-      "t": "6:53 AM",
-      "who": "YouTube",
-      "text": "Showed Eric the live Tidy Farm sunset ending. 3 Shorts are queued, first at 3 PM ET."
+      "t": "8:25 AM",
+      "who": "Etsy",
+      "text": "5 more printables went live at full price."
     },
     {
       "t": "4:26 AM",
       "who": "Game",
       "text": "Tidy Farm v1.1 is live, with a pumpkin patch, orchard, goat and sniff button."
-    },
-    {
-      "t": "12:49 AM",
-      "who": "Game",
-      "text": "Tidy Keep v13 is live on itch with controller support."
-    },
-    {
-      "t": "12:27 AM",
-      "who": "Etsy",
-      "text": "5 mugs and 5 new printables are live. The 5 weakest listings were refreshed."
     }
   ]
 }
