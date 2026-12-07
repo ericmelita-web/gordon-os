@@ -1,21 +1,21 @@
 {
-  "asOfLabel": "Dec 7, 2026 · 12:40 PM ET",
-  "asOfISO": "2026-12-07T17:40:00Z",
+  "asOfLabel": "Dec 7, 2026 · 3:00 PM ET",
+  "asOfISO": "2026-12-07T20:00:00Z",
   "topStats": [
     [
       "SALES TO DATE",
       "$0",
-      "Etsy 0 orders · TikTok $0 reported"
+      "No orders reported yet"
     ],
     [
       "ETSY LISTINGS",
       "41",
-      "36 printables + 5 mugs"
+      "Last confirmed 12:30 PM ET"
     ],
     [
       "SHORT VIEWS",
-      "561",
-      "2 Shorts live · last count 9:32 AM"
+      "706",
+      "523 + 183 · 2 Shorts live"
     ],
     [
       "SUBSCRIBERS",
@@ -25,13 +25,13 @@
     [
       "GAMES LIVE",
       "2",
-      "Tidy Keep v13 · Tidy Farm v1.3"
+      "Tidy Keep v13 · Tidy Farm v1.4"
     ]
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
     "line": "Manager walks the floor every 2 hours and sends the orders.",
-    "next": "Next check-in: Dec 7, 1:54 PM ET"
+    "next": "Next check-in: Dec 7, 3:54 PM ET"
   },
   "stations": [
     {
@@ -41,12 +41,12 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "41 listings are live, with 0 orders. 8 new listings went up today, titles and tags were rewritten, and the mug redraws are live. Free offers and launch coupon INKNEW20 are on. Etsy Ads are approved at $2 a day through Dec 31. Redbubble and TeePublic setup is in progress, with store links due by 6 PM.",
-      "heard": "Latest: Dec 7, 12:30 PM ET",
+      "job": "41 Etsy listings were live at 12:30 PM, with 0 orders. The Payhip store is live with 23 printables, and 4 Pinterest pins point to it. TeePublic has 15 designs live, but Redbubble suspended its account. Eric skipped Teachers Pay Teachers. Etsy Ads auto-start Dec 17 at $2 a day.",
+      "heard": "Latest: Dec 7, 2:36 PM ET",
       "progress": {
-        "label": "LISTINGS LIVE",
-        "done": 41,
-        "total": 41
+        "label": "PAYHIP PRODUCTS",
+        "done": 23,
+        "total": 23
       },
       "tiles": [
         [
@@ -55,15 +55,15 @@
         ],
         [
           "41",
-          "LISTINGS LIVE"
+          "ETSY LISTINGS"
         ],
         [
-          "8",
-          "NEW TODAY"
+          "23",
+          "PAYHIP PRODUCTS"
         ],
         [
-          "$2/DAY",
-          "ETSY ADS THRU DEC 31"
+          "15",
+          "TEEPUBLIC DESIGNS"
         ]
       ]
     },
@@ -74,8 +74,8 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Etsy and itch links are on both live Shorts and all 5 ready ones. Day 1 vs Version 12 posts today at about 3 PM ET. Links stay unclickable, and comments can't be pinned, until Eric does the channel phone check at youtube.com/verify.",
-      "heard": "Latest: Dec 7, 12:05 PM ET",
+      "job": "Day 1 vs Version 12 posts today at about 3 PM ET. Eric finished the channel phone verification at 2:58 PM. YouTube is now making the description links clickable and pinning comments, with a report due by 5 PM. The Ko-fi page is due by 7 PM.",
+      "heard": "Latest: Dec 7, 2:58 PM ET",
       "progress": {
         "label": "TODAY'S SHORT",
         "done": 0,
@@ -83,7 +83,7 @@
       },
       "tiles": [
         [
-          "561",
+          "706",
           "SHORT VIEWS"
         ],
         [
@@ -95,8 +95,8 @@
           "SHORTS LIVE"
         ],
         [
-          "5",
-          "READY TO POST"
+          "7 PM",
+          "KO-FI PAGE DUE"
         ]
       ]
     },
@@ -107,20 +107,20 @@
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Tidy Farm v1.3 went live at 12:16 PM, with the hay-sign fix, no black box under the lanterns, and off-screen arrows. v1.4 is due by 5 PM, including a tidy-stars upgrade system. Paid asset packs for itch are due by 6 PM.",
-      "heard": "Latest: Dec 7, 12:16 PM ET",
+      "job": "Tidy Farm v1.4 went live on itch at about 2:07 PM, with tidy stars, the Upgrade Board, hats, Gordon's bandana and a compact HUD. The Tidy Keep Google Play package is Game's one job: target 5:30 PM ET, 7 PM at the latest. Game has paused everything else, including CrazyGames, Newgrounds, CGTrader and Fab.",
+      "heard": "Latest: Dec 7, 3:00 PM ET",
       "tiles": [
         [
           "2",
           "GAMES LIVE"
         ],
         [
-          "v13",
-          "TIDY KEEP"
+          "v1.4",
+          "TIDY FARM"
         ],
         [
-          "v1.3",
-          "TIDY FARM"
+          "5:30 PM",
+          "PLAY PACKAGE TARGET"
         ],
         [
           "0",
@@ -159,20 +159,20 @@
       "mode": "standby",
       "accent": "#ffd24a",
       "prop": "boxes",
-      "job": "The deal check runs about 9 AM ET, watching TVs and Shark and Ninja products. No new deal report was confirmed in this check-in.",
-      "heard": "Latest: Dec 6",
+      "job": "The deal check runs about 9 AM ET, watching TVs and Shark and Ninja products. Eric's Amazon account is locked, so KDP and Merch are on hold.",
+      "heard": "Latest: Dec 7",
       "tiles": [
         [
           "~9 AM",
           "DAILY CHECK"
         ],
         [
-          "30%+",
-          "OFF TO ALERT"
+          "LOCKED",
+          "ERIC'S AMAZON"
         ],
         [
-          "5",
-          "DEALS SENT SO FAR"
+          "3",
+          "KDP BOOKS READY"
         ],
         [
           "TVs · Shark · Ninja",
@@ -207,20 +207,29 @@
     {
       "id": "grok",
       "name": "GROK",
-      "role": "KDP books and research",
-      "mode": "waiting",
+      "role": "Adobe Stock, print shops",
+      "mode": "working",
       "accent": "#b58cff",
       "prop": "flask",
-      "job": "3 Amazon KDP books are print-ready: Dog Care & Vet Log Journal ($11.99), Dog Lover's Daily Planner ($9.99) and Dog Habit Tracker ($7.99). Upload is blocked on Amazon's password reset in Grok's chat.",
-      "heard": "Latest: Dec 7",
+      "job": "All 36 Adobe Stock illustrations were submitted and are in review as of 2:52 PM, and PayPal is connected for payouts. The Spreadshirt shop is created, and the first 10 designs are being uploaded. Zazzle is next. The 3 KDP books are ready but blocked by the locked Amazon account.",
+      "heard": "Latest: Dec 7, 2:52 PM ET",
+      "progress": {
+        "label": "ADOBE STOCK IN REVIEW",
+        "done": 36,
+        "total": 36
+      },
       "tiles": [
+        [
+          "36",
+          "ADOBE IN REVIEW"
+        ],
         [
           "3",
           "KDP BOOKS READY"
         ],
         [
-          "RESET",
-          "AMAZON PASSWORD"
+          "10/DAY",
+          "SPREADSHIRT UPLOAD LIMIT"
         ]
       ]
     }
@@ -228,11 +237,7 @@
   "waiting": [
     {
       "from": "Grok",
-      "text": "Reset your Amazon password in Grok's chat. That unblocks the KDP upload and Amazon Associates."
-    },
-    {
-      "from": "YouTube",
-      "text": "One-time channel phone verification at youtube.com/verify, so links become clickable and comments can be pinned."
+      "text": "Unlock your Amazon account. That unblocks the KDP books and Merch."
     },
     {
       "from": "Etsy",
@@ -240,7 +245,11 @@
     },
     {
       "from": "Grok",
-      "text": "KDP, Redbubble, TeePublic and Associates tax and payout details."
+      "text": "Retry the Adobe Stock W-9 tax form when you're ready."
+    },
+    {
+      "from": "Game",
+      "text": "Find 12 Google Play testers for Tidy Keep's 14-day closed test."
     }
   ],
   "videos": {
@@ -250,43 +259,58 @@
       {
         "id": "ptnBZ9sbs1k",
         "title": "I Asked My Grok Bot to Build a Farm Game",
-        "views": "434 views",
+        "views": "523 views",
         "thumb": "thumbs/ptnBZ9sbs1k.jpg"
       },
       {
         "id": "2vCdMM12DCk",
         "title": "I Built a Video Game With an AI Bot (Free to Play)",
-        "views": "127 views",
+        "views": "183 views",
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "Day 1 vs Version 12 posts today at about 3 PM ET. 5 Shorts are ready, all with Etsy and itch links."
+    "upcoming": "Day 1 vs Version 12 posts today at about 3 PM ET. A Tidy Farm v1.4 upgrades Short is being made."
   },
   "feed": [
     {
-      "t": "12:30 PM",
-      "who": "Etsy",
-      "text": "41 listings are live, including 8 new ones today. Titles and tags were rewritten, free offers and coupon INKNEW20 are on, and Etsy Ads are approved at $2 a day through Dec 31."
+      "t": "3:00 PM",
+      "who": "Manager",
+      "text": "Eric told Game that the Tidy Keep Google Play package is its one job. Target 5:30 PM, hard 7 PM."
     },
     {
-      "t": "12:16 PM",
+      "t": "2:58 PM",
+      "who": "YouTube",
+      "text": "Eric said he finished the channel phone verification. YouTube is confirming it in Studio."
+    },
+    {
+      "t": "2:52 PM",
+      "who": "Grok",
+      "text": "All 36 Adobe Stock illustrations are submitted and in review. PayPal payout is connected."
+    },
+    {
+      "t": "2:36 PM",
+      "who": "Etsy",
+      "text": "4 Pinterest pins went out pointing to the Payhip store."
+    },
+    {
+      "t": "2:30 PM",
+      "who": "Etsy",
+      "text": "The Payhip store is live with 23 printables, priced $3.49 to $7.49."
+    },
+    {
+      "t": "2:27 PM",
+      "who": "Etsy",
+      "text": "Eric skipped Teachers Pay Teachers for now."
+    },
+    {
+      "t": "2:07 PM",
       "who": "Game",
-      "text": "Tidy Farm v1.3 is live on itch. The hay-sign counter and the black box under the lanterns are fixed. v1.4 is due by 5 PM."
+      "text": "Tidy Farm v1.4 is live on itch, with tidy stars, the Upgrade Board, hats and Gordon's bandana."
     },
     {
-      "t": "12:05 PM",
-      "who": "YouTube",
-      "text": "Etsy and itch links are on both live Shorts and all 5 ready ones. Channel phone verification is still needed."
-    },
-    {
-      "t": "9:33 AM",
-      "who": "YouTube",
-      "text": "Public views were 434 and 127, 561 in total. Still 2 subscribers."
-    },
-    {
-      "t": "9:27 AM",
+      "t": "1:08 PM",
       "who": "Etsy",
-      "text": "33 listings were live then, with 17 visits today, 56 this month, and 0 orders."
+      "text": "TeePublic is live with 15 designs. Redbubble suspended its account."
     }
   ]
 }
