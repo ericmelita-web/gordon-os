@@ -41,11 +41,11 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "SEO pass is done on 37 of 41 listings. 10 Pinterest pins went live today on 2 new boards, and a TeePublic shirts board has 11 pins scheduled Dec 8 to Jan 5, on a 6-pins-a-day plan. 5 spreadsheet templates are built and being listed on Etsy and Payhip, with links due by 10 PM. New tonight: a Pinterest board of Amazon affiliate picks with 5 pins, due by 10 PM.",
+      "job": "SEO pass is done on 37 of 41 listings. 10 Pinterest pins went live today on 2 new boards, and a TeePublic shirts board has 11 pins scheduled Dec 8 to Jan 5, on a 6-pins-a-day plan. All 5 spreadsheet templates are live on Etsy and Payhip since 6:31 PM: Budget & Debt Payoff $7.99, Small Business Inventory & Sales $7.99, Wedding Planner & Budget $8.99, Savings Goals & Sinking Funds $5.99, and Small Business Expense & Mileage $6.99. New tonight: a Pinterest board of Amazon affiliate picks with 5 pins, due by 10 PM.",
       "heard": "Latest: Dec 7, 6:00 PM ET",
       "progress": {
         "label": "SPREADSHEET TEMPLATES LISTED",
-        "done": 0,
+        "done": 5,
         "total": 5
       },
       "tiles": [
@@ -63,7 +63,7 @@
         ],
         [
           "5",
-          "TEMPLATES BUILT"
+          "TEMPLATES LIVE"
         ]
       ]
     },
@@ -310,14 +310,14 @@
       "text": "Amazon Associates account is live, store ID inkandyear-20. Etsy is building a Pinterest board of Amazon picks."
     },
     {
+      "t": "6:31 PM",
+      "who": "Etsy",
+      "text": "All 5 spreadsheet templates are live on Etsy and Payhip."
+    },
+    {
       "t": "6:15 PM",
       "who": "Manager",
       "text": "Alpaca paper-trading bot set up with fake $100k. First run Tue Dec 8 at 3:45 PM ET."
-    },
-    {
-      "t": "6:00 PM",
-      "who": "Etsy",
-      "text": "5 spreadsheet templates built and being listed. Links by 10 PM."
     },
     {
       "t": "5:56 PM",
