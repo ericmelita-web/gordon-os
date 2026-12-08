@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 7, 2026 · 8:00 PM ET",
-  "asOfISO": "2026-12-08T01:00:00Z",
+  "asOfLabel": "Dec 7, 2026 · 10:00 PM ET",
+  "asOfISO": "2026-12-08T03:00:00Z",
   "topStats": [
     [
       "SALES TO DATE",
@@ -9,13 +9,13 @@
     ],
     [
       "ETSY LISTINGS",
-      "41",
-      "SEO pass done on 37"
+      "46",
+      "5 spreadsheet templates added"
     ],
     [
       "SHORT VIEWS",
-      "886",
-      "534 + 192 + 160 · 3 Shorts live"
+      "922",
+      "534 + 199 + 189 · 3 Shorts live"
     ],
     [
       "SUBSCRIBERS",
@@ -25,13 +25,13 @@
     [
       "GAMES LIVE",
       "2",
-      "Tidy Keep v13 · Tidy Farm v1.4"
+      "Tidy Keep in CrazyGames review"
     ]
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
     "line": "Manager walks the floor every 2 hours and sends the orders.",
-    "next": "Next check-in: Dec 7, 10:00 PM ET"
+    "next": "Next check-in: Dec 8, 12:00 AM ET"
   },
   "stations": [
     {
@@ -41,12 +41,12 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "SEO pass is done on 37 of 41 listings. 10 Pinterest pins went live today on 2 new boards, and a TeePublic shirts board has 11 pins scheduled Dec 8 to Jan 5, on a 6-pins-a-day plan. All 5 spreadsheet templates are live on Etsy and Payhip since 6:31 PM: Budget & Debt Payoff $7.99, Small Business Inventory & Sales $7.99, Wedding Planner & Budget $8.99, Savings Goals & Sinking Funds $5.99, and Small Business Expense & Mileage $6.99. New tonight: a Pinterest board of Amazon affiliate picks with 5 pins, due by 10 PM.",
-      "heard": "Latest: Dec 7, 6:00 PM ET",
+      "job": "All 5 spreadsheet templates are live on Etsy and Payhip. The Amazon picks board, Planner & Desk Essentials, went live with 5 pins, adding 2 a day from Dec 8. A second batch of 10 templates is being built: 5 live by noon Dec 8 and all 10 by 6 PM.",
+      "heard": "Latest: Dec 7, 8:19 PM ET",
       "progress": {
-        "label": "SPREADSHEET TEMPLATES LISTED",
-        "done": 5,
-        "total": 5
+        "label": "TEMPLATE BATCH 2 LISTED",
+        "done": 0,
+        "total": 10
       },
       "tiles": [
         [
@@ -54,16 +54,16 @@
           "SALES"
         ],
         [
-          "41",
+          "46",
           "ETSY LISTINGS"
-        ],
-        [
-          "10",
-          "PINS LIVE TODAY"
         ],
         [
           "5",
           "TEMPLATES LIVE"
+        ],
+        [
+          "5",
+          "AMAZON PINS"
         ]
       ]
     },
@@ -74,16 +74,16 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Amazon affiliate links (inkandyear-20) went live at 7:26 PM on the channel description and all 3 Shorts, and the 5 queued Shorts have them too. Two Shorts a day are planned, at 10 AM and 3 PM ET. Pinning and clickable links stay blocked until Eric finishes the owner phone verification in Studio. Ko-fi is live but needs PayPal connected.",
-      "heard": "Latest: Dec 7, 7:26 PM ET",
+      "job": "Five Shorts are scheduled from 10 AM Dec 8 through Wednesday, and a full week of 14 is due by noon Dec 8. The first long devlog, \"I Asked My Grok Bot One Question. Five Days Later I Had Two Games\" (8:40), is being built from the approved outline. Amazon affiliate links are on every description. Pinning stays blocked until Eric's phone verification in Studio.",
+      "heard": "Latest: Dec 7, 9:24 PM ET",
       "progress": {
-        "label": "SHORTS LIVE",
-        "done": 3,
-        "total": 3
+        "label": "WEEK OF SHORTS SCHEDULED",
+        "done": 5,
+        "total": 14
       },
       "tiles": [
         [
-          "886",
+          "922",
           "SHORT VIEWS"
         ],
         [
@@ -96,7 +96,7 @@
         ],
         [
           "5",
-          "READY TO POST"
+          "SCHEDULED"
         ]
       ]
     },
@@ -107,16 +107,16 @@
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Tidy Keep is set up in Play Console with closed-test build 1.0.0 uploaded. It waits on Eric to press Submit 17 changes for review and answer the Play Games on PC and AI label questions. CrazyGames and Newgrounds builds are ready, with sign-ups next. The itch traffic pass is done: 5 pages, profile and 2 devlogs.",
-      "heard": "Latest: Dec 7, 6:00 PM ET",
+      "job": "Tidy Keep is submitted to CrazyGames (game ID 202081) and to Google Play review. Newgrounds waits on Eric's own sign-up from his phone. A big Tidy Farm polish pass with fal art runs overnight: v1.5 around 12:45 AM, then lighting by 4 AM, audio by 7:30 AM, UI by 11 AM and interactions by 4:30 PM Dec 8. A Tidy Keep trailer is due 10 AM Dec 8.",
+      "heard": "Latest: Dec 7, 9:49 PM ET",
       "tiles": [
         [
           "2",
           "GAMES LIVE"
         ],
         [
-          "1.0.0",
-          "PLAY CLOSED TEST"
+          "IN REVIEW",
+          "CRAZYGAMES"
         ],
         [
           "v1.4",
@@ -126,7 +126,12 @@
           "0",
           "STEAM SUBMITTED"
         ]
-      ]
+      ],
+      "progress": {
+        "label": "TIDY FARM POLISH STEPS",
+        "done": 0,
+        "total": 5
+      }
     },
     {
       "id": "email",
@@ -232,16 +237,36 @@
           "PAPER TRADING (FAKE)"
         ]
       ]
+    },
+    {
+      "id": "research",
+      "name": "RESEARCH",
+      "role": "Report-only scout",
+      "mode": "working",
+      "accent": "#7dff9a",
+      "prop": "flask",
+      "job": "New tonight. It scouts Etsy best sellers InkAndYear can copy in its own style, plus shop analytics, new marketplaces, AI game tools, copyright checks, pricing and tax deadlines. It runs every hour and posts a digest at 9 AM. Tonight's Etsy digest is in: budget planners, 2027 planners and Valentine cards rank top. Report-only.",
+      "heard": "Latest: Dec 7, 9:58 PM ET",
+      "tiles": [
+        [
+          "1",
+          "DIGESTS"
+        ],
+        [
+          "HOURLY",
+          "LANE ROTATION"
+        ],
+        [
+          "9 AM",
+          "DAILY DIGEST"
+        ]
+      ]
     }
   ],
   "waiting": [
     {
       "from": "Manager",
       "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
-    },
-    {
-      "from": "Game",
-      "text": "Press Submit 17 changes for review in Play Console, and answer Play Games on PC and the AI label."
     },
     {
       "from": "YouTube",
@@ -266,6 +291,14 @@
     {
       "from": "Game",
       "text": "Find 12 Google Play testers for the 14-day closed test."
+    },
+    {
+      "from": "Game",
+      "text": "Make the Newgrounds account from your phone. Newgrounds blocks sign-ups from the bot's computer."
+    },
+    {
+      "from": "Manager",
+      "text": "Fiverr: finish the ID check and W-9 tax form so the gigs can go live."
     }
   ],
   "videos": {
@@ -275,7 +308,7 @@
       {
         "id": "wS7jYObF0GM",
         "title": "Day 1 vs Version 12: What My AI Bot Built in 3 Days",
-        "views": "160 views",
+        "views": "189 views",
         "thumb": "thumbs/wS7jYObF0GM.jpg"
       },
       {
@@ -287,52 +320,52 @@
       {
         "id": "2vCdMM12DCk",
         "title": "I Built a Video Game With an AI Bot (Free to Play)",
-        "views": "192 views",
+        "views": "199 views",
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "Two Shorts a day at about 10 AM and 3 PM ET. 5 are ready."
+    "upcoming": "5 Shorts scheduled from 10 AM Dec 8. First long devlog (8:40) in production."
   },
   "feed": [
+    {
+      "t": "9:58 PM",
+      "who": "Research",
+      "text": "First Etsy digest is in. Top picks: budget planners, 2027 planners, Valentine cards."
+    },
+    {
+      "t": "9:49 PM",
+      "who": "Manager",
+      "text": "Research bot is live: report-only, hourly lanes, 9 AM digest."
+    },
+    {
+      "t": "9:16 PM",
+      "who": "YouTube",
+      "text": "Long devlog outline done: 8:40, 38 shots. Build started."
+    },
+    {
+      "t": "9:15 PM",
+      "who": "Game",
+      "text": "Tidy Farm polish plan: v1.5 about 12:45 AM, then four more steps by 4:30 PM Dec 8."
+    },
+    {
+      "t": "9:09 PM",
+      "who": "Manager",
+      "text": "Fiverr profile and the first gig are saved. They need Eric's ID check and W-9."
+    },
+    {
+      "t": "8:59 PM",
+      "who": "Game",
+      "text": "Tidy Keep submitted to CrazyGames, game ID 202081."
+    },
+    {
+      "t": "8:19 PM",
+      "who": "Etsy",
+      "text": "Amazon picks board live with 5 pins. 10 more templates by 6 PM Dec 8."
+    },
     {
       "t": "8:00 PM",
       "who": "YouTube",
       "text": "Views now 534, 192 and 160, for 886 total. Still 2 subscribers."
-    },
-    {
-      "t": "7:26 PM",
-      "who": "YouTube",
-      "text": "Amazon affiliate links are live on the channel description and all 3 Shorts."
-    },
-    {
-      "t": "7:05 PM",
-      "who": "Manager",
-      "text": "Amazon Associates account is live, store ID inkandyear-20. Etsy is building a Pinterest board of Amazon picks."
-    },
-    {
-      "t": "6:31 PM",
-      "who": "Etsy",
-      "text": "All 5 spreadsheet templates are live on Etsy and Payhip."
-    },
-    {
-      "t": "6:15 PM",
-      "who": "Manager",
-      "text": "Alpaca paper-trading bot set up with fake $100k. First run Tue Dec 8 at 3:45 PM ET."
-    },
-    {
-      "t": "5:56 PM",
-      "who": "Grok",
-      "text": "TeePublic shirts board has 11 pins scheduled Dec 8 to Jan 5."
-    },
-    {
-      "t": "5:04 PM",
-      "who": "YouTube",
-      "text": "Pinning is still blocked until the owner phone verification is enabled in Studio."
-    },
-    {
-      "t": "4:22 PM",
-      "who": "YouTube",
-      "text": "Views 525, 188 and 33. Channel links now Payhip, Ko-fi and TeePublic."
     }
   ]
 }
