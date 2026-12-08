@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 8, 2026 · 5:00 AM ET",
-  "asOfISO": "2026-12-08T10:00:00Z",
+  "asOfLabel": "Dec 8, 2026 · 8:09 AM ET",
+  "asOfISO": "2026-12-08T13:09:00Z",
   "topStats": [
     [
       "SALES TO DATE",
@@ -14,8 +14,8 @@
     ],
     [
       "SHORT VIEWS",
-      "1,002",
-      "556 + 244 + 202 · 3 Shorts live"
+      "1,017",
+      "562 + 251 + 204 · 3 Shorts live"
     ],
     [
       "SUBSCRIBERS",
@@ -30,19 +30,19 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "Manager walks the floor every 2 hours and sends the orders. The bots are at a light pace after the overnight push.",
-    "next": "Next check-in: Dec 8, 6:54 AM ET"
+    "line": "All bots are paused. At 6:19 AM ET, Eric asked every bot to reach a stopping point and pause, and they wait for him to say go. Manager's 2-hour check-ins are paused too.",
+    "next": "Paused until Eric says go"
   },
   "stations": [
     {
       "id": "etsy",
       "name": "ETSY",
       "role": "InkAndYear shop",
-      "mode": "working",
+      "mode": "paused",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "Overnight, InkAndYear published the 2027 calendar variants (01 to 05 and C12 to C15), Space Classroom Valentine Cards ($4.49 on Etsy, $3.99 on Payhip) and the V7 Football Valentine Game Pack, plus the trademark tag fixes. The 2027 calendar price test is live at $4.99. The last full count was 56 active listings in the Dec 7, 10:25 PM export, and more went live overnight. Etsy is at a light pace now.",
-      "heard": "Latest: Dec 8, 3:40 AM ET",
+      "job": "Paused cleanly, with nothing half-done on Etsy or Payhip. In batch 8, only V36, the Valentine Reasons Booklet, is live (Etsy 4635181703, Payhip DEstw); 7 more items are built but not listed. The Youth Sports certificates relist (4630710311) is rebuilt but not uploaded. Eric chose to keep auto-publishing, and every listing previews the real file and discloses AI art.",
+      "heard": "Paused: Dec 8, 6:19 AM ET",
       "tiles": [
         [
           "$0",
@@ -66,11 +66,11 @@
       "id": "youtube",
       "name": "YOUTUBE",
       "role": "Building Games With AI",
-      "mode": "working",
+      "mode": "paused",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "All 14 Shorts are scheduled for Dec 8 to 14, at 10 AM and 3 PM ET daily. Six more for Dec 15 to 17 are done and being uploaded. Devlog #2, \"My AI Built Tidy Farm in 36 Hours, Then Updated It Four Times in One Day,\" is scheduled to go public Thu Dec 11 at 6 PM ET. Devlog #1 publishes once Game's new trailer lands. These are scheduled, not live yet.",
-      "heard": "Latest: Dec 8, 4:53 AM ET",
+      "job": "Paused. The 14 Shorts through Dec 14 and devlog #2 (Thu Dec 11, 6 PM ET) stay scheduled. Eric said devlog #2 can go out before devlog #1. The Dec 15 to 17 uploads and the devlog #1 trailer swap are on hold.",
+      "heard": "Paused: Dec 8, 6:19 AM ET",
       "progress": {
         "label": "WEEK OF SHORTS SCHEDULED",
         "done": 14,
@@ -78,7 +78,7 @@
       },
       "tiles": [
         [
-          "1,002",
+          "1,017",
           "SHORT VIEWS"
         ],
         [
@@ -99,11 +99,11 @@
       "id": "game",
       "name": "GAME",
       "role": "Tidy Keep and Tidy Barn",
-      "mode": "working",
+      "mode": "paused",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Tidy Farm is now Tidy Barn. Version 1.5 went live on itch at 5:01 AM ET (same page address, free or donate), with the tractor model fix, a softer vignette, smoother sky and hills, and the three.js MIT notice. The itch AI disclosure is set on Tidy Barn and Tidy Keep. Tidy Keep is under review on CrazyGames. The pixel shop game, Gordon's crafting shop, is in progress, with a preview due around 10 AM Dec 8.",
-      "heard": "Latest: Dec 8, 5:01 AM ET",
+      "job": "Paused, with a checkpoint saved. The Tidy Keep trailer is done, in 16:9 and 9:16 cuts of 35.6 s each. Tidy Barn v1.5 is live on itch, and Tidy Keep is under review on CrazyGames. In Moonlit Wares, the pixel shop game, Eric approved Gordon walking around the shop while customers shop.",
+      "heard": "Paused: Dec 8, 6:20 AM ET",
       "tiles": [
         [
           "2",
@@ -132,14 +132,14 @@
       "id": "email",
       "name": "EMAIL",
       "role": "Steam mail watch",
-      "mode": "watching",
+      "mode": "paused",
       "accent": "#29e6ff",
       "prop": "mail",
-      "job": "Watching Gmail, Spam included, for Steam and Steamworks mail. Read-only: it never replies or clicks.",
-      "heard": "Watch set up Dec 5",
+      "job": "Paused. The Steam mail watch is stopped until Eric says go.",
+      "heard": "Paused: Dec 8, 6:19 AM ET",
       "tiles": [
         [
-          "ON",
+          "PAUSED",
           "STEAM WATCH"
         ],
         [
@@ -156,14 +156,14 @@
       "id": "amazon",
       "name": "AMAZON",
       "role": "Deal alerts",
-      "mode": "standby",
+      "mode": "paused",
       "accent": "#ffd24a",
       "prop": "boxes",
-      "job": "The deal check runs about 9 AM ET, watching TVs and Shark and Ninja products. Eric's new Amazon Associates account is live (store ID inkandyear-20), with $0 so far; 3 sales are needed within 180 days. Eric's Amazon seller account is locked, so KDP and Merch are on hold.",
-      "heard": "Latest: Dec 7",
+      "job": "Paused, and the deal alerts are stopped. Nothing was bought. Eric's Amazon Associates account is live (store ID inkandyear-20), with $0 so far. Eric's Amazon seller account is locked, so KDP and Merch are on hold.",
+      "heard": "Paused: Dec 8, 6:19 AM ET",
       "tiles": [
         [
-          "~9 AM",
+          "PAUSED",
           "DAILY CHECK"
         ],
         [
@@ -188,7 +188,7 @@
       "accent": "#29e6ff",
       "prop": "shop",
       "job": "Paused at Eric's request. The NookAndNap shop is healthy. No filming until he says go.",
-      "heard": "Paused Dec 6",
+      "heard": "Paused Dec 6; all bots paused Dec 8",
       "tiles": [
         [
           "$0",
@@ -208,11 +208,11 @@
       "id": "grok",
       "name": "GROK",
       "role": "Adobe Stock, print shops",
-      "mode": "working",
+      "mode": "paused",
       "accent": "#b58cff",
       "prop": "flask",
-      "job": "All 15 TeePublic designs got new titles, tags and descriptions, with 0 sales so far. New tags and a profile link wait on Eric's OK. 36 Adobe Stock images are in review. New: an Alpaca paper-trading bot with fake $100k, first run Tue Dec 8 at 3:45 PM ET.",
-      "heard": "Latest: Dec 7, 5:56 PM ET",
+      "job": "Paused. All 15 TeePublic designs got new titles, tags and descriptions, with 0 sales so far, and 36 Adobe Stock images are in review. The Alpaca paper-trading bot uses fake $100k only.",
+      "heard": "Paused: Dec 8, 6:19 AM ET",
       "progress": {
         "label": "TEEPUBLIC DESIGNS RE-SEO'D",
         "done": 15,
@@ -237,22 +237,22 @@
       "id": "research",
       "name": "RESEARCH",
       "role": "Report-only scout",
-      "mode": "working",
+      "mode": "paused",
       "accent": "#7dff9a",
       "prop": "flask",
-      "job": "Report-only scout. It runs its lanes every hour and posts a digest at 9 AM. Tonight's Etsy digest is done. Overnight it wrote and cleared design briefs that Etsy turned into new listings, including 2027 calendar variants and Valentine printables. It is at a light pace now, and the 9 AM digest includes a few questions for Eric.",
-      "heard": "Latest: Dec 8, 4:25 AM ET",
+      "job": "Paused, with all 3 routines stopped, and the 9 AM digest is held. Overnight it wrote 8 batches of design briefs, which Etsy used for new listings. Report-only.",
+      "heard": "Paused: Dec 8, 6:20 AM ET",
       "tiles": [
         [
           "1",
           "DIGESTS"
         ],
         [
-          "HOURLY",
+          "PAUSED",
           "LANE ROTATION"
         ],
         [
-          "9 AM",
+          "HELD",
           "DAILY DIGEST"
         ]
       ]
@@ -303,25 +303,30 @@
       {
         "id": "wS7jYObF0GM",
         "title": "Day 1 vs Version 12: What My AI Bot Built in 3 Days",
-        "views": "244 views",
+        "views": "251 views",
         "thumb": "thumbs/wS7jYObF0GM.jpg"
       },
       {
         "id": "ptnBZ9sbs1k",
         "title": "I Asked My Grok Bot to Build a Farm Game",
-        "views": "556 views",
+        "views": "562 views",
         "thumb": "thumbs/ptnBZ9sbs1k.jpg"
       },
       {
         "id": "2vCdMM12DCk",
         "title": "I Built a Video Game With an AI Bot (Free to Play)",
-        "views": "202 views",
+        "views": "204 views",
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
     "upcoming": "14 Shorts scheduled for Dec 8 to 14, at 10 AM and 3 PM ET daily. Devlog #2 is scheduled for Thu Dec 11 at 6 PM ET."
   },
   "feed": [
+    {
+      "t": "6:19 AM",
+      "who": "Manager",
+      "text": "Eric: \"Tell bots to get to a place where they can pause.\" All bots reached a stopping point and paused."
+    },
     {
       "t": "5:01 AM",
       "who": "Game",
