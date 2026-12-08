@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 7, 2026 · 6:30 PM ET",
-  "asOfISO": "2026-12-07T23:30:00Z",
+  "asOfLabel": "Dec 7, 2026 · 8:00 PM ET",
+  "asOfISO": "2026-12-08T01:00:00Z",
   "topStats": [
     [
       "SALES TO DATE",
@@ -14,8 +14,8 @@
     ],
     [
       "SHORT VIEWS",
-      "746",
-      "525 + 188 + 33 · 3 Shorts live"
+      "886",
+      "534 + 192 + 160 · 3 Shorts live"
     ],
     [
       "SUBSCRIBERS",
@@ -31,7 +31,7 @@
   "foreman": {
     "title": "FOREMAN GORDON",
     "line": "Manager walks the floor every 2 hours and sends the orders.",
-    "next": "Next check-in: Dec 7, 8:00 PM ET"
+    "next": "Next check-in: Dec 7, 10:00 PM ET"
   },
   "stations": [
     {
@@ -41,7 +41,7 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "SEO pass is done on 37 of 41 listings. 10 Pinterest pins went live today on 2 new boards, and a TeePublic shirts board has 11 pins scheduled Dec 8 to Jan 5, on a 6-pins-a-day plan. 5 spreadsheet templates are built and being listed on Etsy and Payhip, with links due by 10 PM.",
+      "job": "SEO pass is done on 37 of 41 listings. 10 Pinterest pins went live today on 2 new boards, and a TeePublic shirts board has 11 pins scheduled Dec 8 to Jan 5, on a 6-pins-a-day plan. 5 spreadsheet templates are built and being listed on Etsy and Payhip, with links due by 10 PM. New tonight: a Pinterest board of Amazon affiliate picks with 5 pins, due by 10 PM.",
       "heard": "Latest: Dec 7, 6:00 PM ET",
       "progress": {
         "label": "SPREADSHEET TEMPLATES LISTED",
@@ -74,8 +74,8 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Channel links are now Payhip, Ko-fi and TeePublic. Two Shorts a day are planned, at 10 AM and 3 PM ET. Pinning and clickable links stay blocked until Eric finishes the owner phone verification in Studio, under Feature eligibility. Ko-fi is live but needs PayPal connected.",
-      "heard": "Latest: Dec 7, 5:04 PM ET",
+      "job": "Amazon affiliate links (inkandyear-20) went live at 7:26 PM on the channel description and all 3 Shorts, and the 5 queued Shorts have them too. Two Shorts a day are planned, at 10 AM and 3 PM ET. Pinning and clickable links stay blocked until Eric finishes the owner phone verification in Studio. Ko-fi is live but needs PayPal connected.",
+      "heard": "Latest: Dec 7, 7:26 PM ET",
       "progress": {
         "label": "SHORTS LIVE",
         "done": 3,
@@ -83,7 +83,7 @@
       },
       "tiles": [
         [
-          "746",
+          "886",
           "SHORT VIEWS"
         ],
         [
@@ -159,7 +159,7 @@
       "mode": "standby",
       "accent": "#ffd24a",
       "prop": "boxes",
-      "job": "The deal check runs about 9 AM ET, watching TVs and Shark and Ninja products. Eric's Amazon account is locked, so KDP and Merch are on hold.",
+      "job": "The deal check runs about 9 AM ET, watching TVs and Shark and Ninja products. Eric's new Amazon Associates account is live (store ID inkandyear-20), with $0 so far; 3 sales are needed within 180 days. Eric's Amazon seller account is locked, so KDP and Merch are on hold.",
       "heard": "Latest: Dec 7",
       "tiles": [
         [
@@ -167,8 +167,8 @@
           "DAILY CHECK"
         ],
         [
-          "LOCKED",
-          "ERIC'S AMAZON"
+          "LIVE",
+          "ASSOCIATES"
         ],
         [
           "3",
@@ -236,6 +236,10 @@
   ],
   "waiting": [
     {
+      "from": "Manager",
+      "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
+    },
+    {
       "from": "Game",
       "text": "Press Submit 17 changes for review in Play Console, and answer Play Games on PC and the AI label."
     },
@@ -271,25 +275,40 @@
       {
         "id": "wS7jYObF0GM",
         "title": "Day 1 vs Version 12: What My AI Bot Built in 3 Days",
-        "views": "33 views",
+        "views": "160 views",
         "thumb": "thumbs/wS7jYObF0GM.jpg"
       },
       {
         "id": "ptnBZ9sbs1k",
         "title": "I Asked My Grok Bot to Build a Farm Game",
-        "views": "525 views",
+        "views": "534 views",
         "thumb": "thumbs/ptnBZ9sbs1k.jpg"
       },
       {
         "id": "2vCdMM12DCk",
         "title": "I Built a Video Game With an AI Bot (Free to Play)",
-        "views": "188 views",
+        "views": "192 views",
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
     "upcoming": "Two Shorts a day at about 10 AM and 3 PM ET. 5 are ready."
   },
   "feed": [
+    {
+      "t": "8:00 PM",
+      "who": "YouTube",
+      "text": "Views now 534, 192 and 160, for 886 total. Still 2 subscribers."
+    },
+    {
+      "t": "7:26 PM",
+      "who": "YouTube",
+      "text": "Amazon affiliate links are live on the channel description and all 3 Shorts."
+    },
+    {
+      "t": "7:05 PM",
+      "who": "Manager",
+      "text": "Amazon Associates account is live, store ID inkandyear-20. Etsy is building a Pinterest board of Amazon picks."
+    },
     {
       "t": "6:15 PM",
       "who": "Manager",
@@ -314,21 +333,6 @@
       "t": "4:22 PM",
       "who": "YouTube",
       "text": "Views 525, 188 and 33. Channel links now Payhip, Ko-fi and TeePublic."
-    },
-    {
-      "t": "3:55 PM",
-      "who": "Grok",
-      "text": "All 15 TeePublic designs got new titles, tags and descriptions."
-    },
-    {
-      "t": "3:57 PM",
-      "who": "YouTube",
-      "text": "The TeePublic link is on the channel page, next to Payhip and Ko-fi."
-    },
-    {
-      "t": "3:55 PM",
-      "who": "Grok",
-      "text": "SEO pass finished on all 15 TeePublic designs. Next: Pinterest pins for them."
     }
   ]
 }
