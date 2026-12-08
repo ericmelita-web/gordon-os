@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 7, 2026 · 10:00 PM ET",
-  "asOfISO": "2026-12-08T03:00:00Z",
+  "asOfLabel": "Dec 8, 2026 · 5:00 AM ET",
+  "asOfISO": "2026-12-08T10:00:00Z",
   "topStats": [
     [
       "SALES TO DATE",
@@ -9,13 +9,13 @@
     ],
     [
       "ETSY LISTINGS",
-      "46",
-      "5 spreadsheet templates added"
+      "56",
+      "Active in the Dec 7, 10:25 PM export; more added overnight"
     ],
     [
       "SHORT VIEWS",
-      "922",
-      "534 + 199 + 189 · 3 Shorts live"
+      "1,002",
+      "556 + 244 + 202 · 3 Shorts live"
     ],
     [
       "SUBSCRIBERS",
@@ -25,13 +25,13 @@
     [
       "GAMES LIVE",
       "2",
-      "Tidy Keep in CrazyGames review"
+      "Tidy Barn v1.5 live on itch; Tidy Keep in CrazyGames review"
     ]
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "Manager walks the floor every 2 hours and sends the orders.",
-    "next": "Next check-in: Dec 8, 12:00 AM ET"
+    "line": "Manager walks the floor every 2 hours and sends the orders. The bots are at a light pace after the overnight push.",
+    "next": "Next check-in: Dec 8, 6:54 AM ET"
   },
   "stations": [
     {
@@ -41,29 +41,24 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "All 5 spreadsheet templates are live on Etsy and Payhip. The Amazon picks board, Planner & Desk Essentials, went live with 5 pins, adding 2 a day from Dec 8. A second batch of 10 templates is being built: 5 live by noon Dec 8 and all 10 by 6 PM.",
-      "heard": "Latest: Dec 7, 8:19 PM ET",
-      "progress": {
-        "label": "TEMPLATE BATCH 2 LISTED",
-        "done": 0,
-        "total": 10
-      },
+      "job": "Overnight, InkAndYear published the 2027 calendar variants (01 to 05 and C12 to C15), Space Classroom Valentine Cards ($4.49 on Etsy, $3.99 on Payhip) and the V7 Football Valentine Game Pack, plus the trademark tag fixes. The 2027 calendar price test is live at $4.99. The last full count was 56 active listings in the Dec 7, 10:25 PM export, and more went live overnight. Etsy is at a light pace now.",
+      "heard": "Latest: Dec 8, 3:40 AM ET",
       "tiles": [
         [
           "$0",
           "SALES"
         ],
         [
-          "46",
-          "ETSY LISTINGS"
+          "56",
+          "ETSY LISTINGS (LAST FULL COUNT)"
         ],
         [
-          "5",
-          "TEMPLATES LIVE"
+          "$4.99",
+          "2027 CALENDAR PRICE TEST"
         ],
         [
-          "5",
-          "AMAZON PINS"
+          "DONE",
+          "TRADEMARK TAG FIXES"
         ]
       ]
     },
@@ -74,16 +69,16 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Five Shorts are scheduled from 10 AM Dec 8 through Wednesday, and a full week of 14 is due by noon Dec 8. The first long devlog, \"I Asked My Grok Bot One Question. Five Days Later I Had Two Games\" (8:40), is being built from the approved outline. Amazon affiliate links are on every description. Pinning stays blocked until Eric's phone verification in Studio.",
-      "heard": "Latest: Dec 7, 9:24 PM ET",
+      "job": "All 14 Shorts are scheduled for Dec 8 to 14, at 10 AM and 3 PM ET daily. Six more for Dec 15 to 17 are done and being uploaded. Devlog #2, \"My AI Built Tidy Farm in 36 Hours, Then Updated It Four Times in One Day,\" is scheduled to go public Thu Dec 11 at 6 PM ET. Devlog #1 publishes once Game's new trailer lands. These are scheduled, not live yet.",
+      "heard": "Latest: Dec 8, 4:53 AM ET",
       "progress": {
         "label": "WEEK OF SHORTS SCHEDULED",
-        "done": 5,
+        "done": 14,
         "total": 14
       },
       "tiles": [
         [
-          "922",
+          "1,002",
           "SHORT VIEWS"
         ],
         [
@@ -95,20 +90,20 @@
           "SHORTS LIVE"
         ],
         [
-          "5",
-          "SCHEDULED"
+          "14",
+          "SHORTS SCHEDULED"
         ]
       ]
     },
     {
       "id": "game",
       "name": "GAME",
-      "role": "Tidy Keep and Tidy Farm",
+      "role": "Tidy Keep and Tidy Barn",
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Tidy Keep is submitted to CrazyGames (game ID 202081) and to Google Play review. Newgrounds waits on Eric's own sign-up from his phone. A big Tidy Farm polish pass with fal art runs overnight: v1.5 around 12:45 AM, then lighting by 4 AM, audio by 7:30 AM, UI by 11 AM and interactions by 4:30 PM Dec 8. A Tidy Keep trailer is due 10 AM Dec 8.",
-      "heard": "Latest: Dec 7, 9:49 PM ET",
+      "job": "Tidy Farm is now Tidy Barn. Version 1.5 went live on itch at 5:01 AM ET (same page address, free or donate), with the tractor model fix, a softer vignette, smoother sky and hills, and the three.js MIT notice. The itch AI disclosure is set on Tidy Barn and Tidy Keep. Tidy Keep is under review on CrazyGames. The pixel shop game, Gordon's crafting shop, is in progress, with a preview due around 10 AM Dec 8.",
+      "heard": "Latest: Dec 8, 5:01 AM ET",
       "tiles": [
         [
           "2",
@@ -119,8 +114,8 @@
           "CRAZYGAMES"
         ],
         [
-          "v1.4",
-          "TIDY FARM"
+          "v1.5",
+          "TIDY BARN"
         ],
         [
           "0",
@@ -128,8 +123,8 @@
         ]
       ],
       "progress": {
-        "label": "TIDY FARM POLISH STEPS",
-        "done": 0,
+        "label": "TIDY BARN POLISH STEPS",
+        "done": 1,
         "total": 5
       }
     },
@@ -245,8 +240,8 @@
       "mode": "working",
       "accent": "#7dff9a",
       "prop": "flask",
-      "job": "New tonight. It scouts Etsy best sellers InkAndYear can copy in its own style, plus shop analytics, new marketplaces, AI game tools, copyright checks, pricing and tax deadlines. It runs every hour and posts a digest at 9 AM. Tonight's Etsy digest is in: budget planners, 2027 planners and Valentine cards rank top. Etsy will ship classroom Valentine cards Dec 10, niche budget planners Dec 12, 2027 planner and tracker bundles Dec 14, and Big Game games Dec 17. Report-only.",
-      "heard": "Latest: Dec 7, 9:58 PM ET",
+      "job": "Report-only scout. It runs its lanes every hour and posts a digest at 9 AM. Tonight's Etsy digest is done. Overnight it wrote and cleared design briefs that Etsy turned into new listings, including 2027 calendar variants and Valentine printables. It is at a light pace now, and the 9 AM digest includes a few questions for Eric.",
+      "heard": "Latest: Dec 8, 4:25 AM ET",
       "tiles": [
         [
           "1",
@@ -308,25 +303,55 @@
       {
         "id": "wS7jYObF0GM",
         "title": "Day 1 vs Version 12: What My AI Bot Built in 3 Days",
-        "views": "189 views",
+        "views": "244 views",
         "thumb": "thumbs/wS7jYObF0GM.jpg"
       },
       {
         "id": "ptnBZ9sbs1k",
         "title": "I Asked My Grok Bot to Build a Farm Game",
-        "views": "534 views",
+        "views": "556 views",
         "thumb": "thumbs/ptnBZ9sbs1k.jpg"
       },
       {
         "id": "2vCdMM12DCk",
         "title": "I Built a Video Game With an AI Bot (Free to Play)",
-        "views": "199 views",
+        "views": "202 views",
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "5 Shorts scheduled from 10 AM Dec 8. First long devlog (8:40) in production."
+    "upcoming": "14 Shorts scheduled for Dec 8 to 14, at 10 AM and 3 PM ET daily. Devlog #2 is scheduled for Thu Dec 11 at 6 PM ET."
   },
   "feed": [
+    {
+      "t": "5:01 AM",
+      "who": "Game",
+      "text": "Tidy Barn v1.5 is live on itch, with the tractor fix, softer vignette, smoother sky and hills, and the three.js MIT notice."
+    },
+    {
+      "t": "4:53 AM",
+      "who": "Manager",
+      "text": "Eric: \"Alright everyone take it easy.\" The overnight push is over, and the bots are at a light pace."
+    },
+    {
+      "t": "4:53 AM",
+      "who": "YouTube",
+      "text": "All 14 Shorts are scheduled for Dec 8 to 14. Devlog #2 is scheduled for Thu Dec 11 at 6 PM ET."
+    },
+    {
+      "t": "3:40 AM",
+      "who": "Etsy",
+      "text": "More overnight printables are live, including Valentine, Easter, St. Patrick's Day and 2027 calendar items."
+    },
+    {
+      "t": "2:15 AM",
+      "who": "Etsy",
+      "text": "Five 2027 calendar variants (one-page, monthly, bird art desk, family, kids' ocean tracing) are live."
+    },
+    {
+      "t": "12:30 AM",
+      "who": "Etsy",
+      "text": "V7 Football Valentine Game Pack is live on Etsy and Payhip."
+    },
     {
       "t": "9:58 PM",
       "who": "Research",
@@ -346,26 +371,6 @@
       "t": "9:15 PM",
       "who": "Game",
       "text": "Tidy Farm polish plan: v1.5 about 12:45 AM, then four more steps by 4:30 PM Dec 8."
-    },
-    {
-      "t": "9:09 PM",
-      "who": "Manager",
-      "text": "Fiverr profile and the first gig are saved. They need Eric's ID check and W-9."
-    },
-    {
-      "t": "8:59 PM",
-      "who": "Game",
-      "text": "Tidy Keep submitted to CrazyGames, game ID 202081."
-    },
-    {
-      "t": "8:19 PM",
-      "who": "Etsy",
-      "text": "Amazon picks board live with 5 pins. 10 more templates by 6 PM Dec 8."
-    },
-    {
-      "t": "8:00 PM",
-      "who": "YouTube",
-      "text": "Views now 534, 192 and 160, for 886 total. Still 2 subscribers."
     }
   ]
 }
