@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 8, 2026 · 8:09 AM ET",
-  "asOfISO": "2026-12-08T13:09:00Z",
+  "asOfLabel": "Dec 8, 2026 · 2:55 PM ET",
+  "asOfISO": "2026-12-08T19:55:00Z",
   "topStats": [
     [
       "SALES TO DATE",
@@ -14,8 +14,8 @@
     ],
     [
       "SHORT VIEWS",
-      "1,017",
-      "562 + 251 + 204 · 3 Shorts live"
+      "1,067",
+      "584 + 263 + 208 + 12 · 4 Shorts live"
     ],
     [
       "SUBSCRIBERS",
@@ -30,8 +30,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "All bots are paused. At 6:19 AM ET, Eric asked every bot to reach a stopping point and pause, and they wait for him to say go. Manager's 2-hour check-ins are paused too.",
-    "next": "Paused until Eric says go"
+    "line": "All bots are still paused. Eric says to wait for his Grok Bot usage reset tomorrow, Dec 9, before resuming. Next priority after the resume: the traffic push.",
+    "next": "After the resume: Pinterest pins for Etsy listings, sharpening the top listings, Etsy Ads at $2/day after the listing cleanup, YouTube owner verification for clickable links (Eric's to-do), and game community posts."
   },
   "stations": [
     {
@@ -41,8 +41,8 @@
       "mode": "paused",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "Paused cleanly, with nothing half-done on Etsy or Payhip. In batch 8, only V36, the Valentine Reasons Booklet, is live (Etsy 4635181703, Payhip DEstw); 7 more items are built but not listed. The Youth Sports certificates relist (4630710311) is rebuilt but not uploaded. Eric chose to keep auto-publishing, and every listing previews the real file and discloses AI art.",
-      "heard": "Paused: Dec 8, 6:19 AM ET",
+      "job": "Paused until Eric's usage reset tomorrow, Dec 9. Still 0 sales on record. New plan, approved by Eric at 2:53 PM: an Etsy Ads test at $2 a day, starting only after a listing cleanup in which Research picks the 10 or so best listings and Etsy redoes their thumbnails, titles and tags. It is queued for after the resume.",
+      "heard": "Latest: Dec 8, 2:53 PM ET",
       "tiles": [
         [
           "$0",
@@ -69,8 +69,8 @@
       "mode": "paused",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Paused. The 14 Shorts through Dec 14 and devlog #2 (Thu Dec 11, 6 PM ET) stay scheduled. Eric said devlog #2 can go out before devlog #1. The Dec 15 to 17 uploads and the devlog #1 trailer swap are on hold.",
-      "heard": "Paused: Dec 8, 6:19 AM ET",
+      "job": "Paused, but Eric let today's scheduled Shorts drop. The 10 AM Short, \"My AI Bot Built a Farm Game With a Mischievous Goat,\" is live. The 3 PM ET Short is still scheduled. The rest of the 14 Shorts through Dec 14 and devlog #2 (Thu Dec 11, 6 PM ET) stay scheduled. The Dec 15 to 17 uploads and the devlog #1 trailer swap are on hold.",
+      "heard": "Latest: Dec 8, 2:54 PM ET",
       "progress": {
         "label": "WEEK OF SHORTS SCHEDULED",
         "done": 14,
@@ -78,7 +78,7 @@
       },
       "tiles": [
         [
-          "1,017",
+          "1,067",
           "SHORT VIEWS"
         ],
         [
@@ -86,12 +86,12 @@
           "SUBSCRIBERS"
         ],
         [
-          "3",
+          "4",
           "SHORTS LIVE"
         ],
         [
-          "14",
-          "SHORTS SCHEDULED"
+          "13",
+          "STILL SCHEDULED"
         ]
       ]
     },
@@ -301,27 +301,43 @@
     "handle": "@BuildingGamesWithGrokBot",
     "clips": [
       {
+        "id": "YJqO578-WFM",
+        "title": "My AI Bot Built a Farm Game With a Mischievous Goat",
+        "views": "12 views",
+        "thumb": "thumbs/YJqO578-WFM.jpg"
+      },
+      {
         "id": "wS7jYObF0GM",
         "title": "Day 1 vs Version 12: What My AI Bot Built in 3 Days",
-        "views": "251 views",
+        "views": "263 views",
         "thumb": "thumbs/wS7jYObF0GM.jpg"
       },
       {
         "id": "ptnBZ9sbs1k",
         "title": "I Asked My Grok Bot to Build a Farm Game",
-        "views": "562 views",
+        "views": "584 views",
         "thumb": "thumbs/ptnBZ9sbs1k.jpg"
       },
       {
         "id": "2vCdMM12DCk",
         "title": "I Built a Video Game With an AI Bot (Free to Play)",
-        "views": "204 views",
+        "views": "208 views",
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "14 Shorts scheduled for Dec 8 to 14, at 10 AM and 3 PM ET daily. Devlog #2 is scheduled for Thu Dec 11 at 6 PM ET."
+    "upcoming": "The 3 PM ET Short today is scheduled, along with the rest of the Shorts through Dec 14. Devlog #2 is scheduled for Thu Dec 11 at 6 PM ET."
   },
   "feed": [
+    {
+      "t": "2:53 PM",
+      "who": "Etsy",
+      "text": "Eric approved an Etsy Ads test at $2 a day, starting only after the listing cleanup. Queued for after the resume."
+    },
+    {
+      "t": "10:00 AM",
+      "who": "YouTube",
+      "text": "The 10 AM Short, \"My AI Bot Built a Farm Game With a Mischievous Goat,\" went live on schedule."
+    },
     {
       "t": "6:19 AM",
       "who": "Manager",
