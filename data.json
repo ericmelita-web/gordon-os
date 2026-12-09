@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 9, 2026 · 1:02 PM ET",
-  "asOfISO": "2026-12-09T18:02:00Z",
+  "asOfLabel": "Dec 9, 2026 · 2:02 PM ET",
+  "asOfISO": "2026-12-09T19:02:00Z",
   "topStats": [
     [
       "REVENUE",
@@ -35,8 +35,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "InkAndYear made its first Etsy sale at 11:59 AM: $4.98 after the YEAREND50B code. The five January printables are live. Game is paused on a stable build until the next usage reset, and TikTok stays paused. YouTube finished Shorts 31 to 33.",
-    "next": "Next check-in: Dec 9, 2:00 PM ET"
+    "line": "InkAndYear's first Etsy sale ($4.98) came in at 11:59 AM. Etsy posted 29 Pinterest pins today, but Pinterest hasn't sent any visits yet. Research filed its 2 PM digest. YouTube's advanced features approval email arrived. Game and TikTok stay paused.",
+    "next": "Next check-in: Dec 9, 4:00 PM ET"
   },
   "stations": [
     {
@@ -46,20 +46,20 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "First sale at 11:59 AM: order 4275506568, the 2027 calendar at $2.99 plus the 210-coupon set, $4.98 after YEAREND50B. The calendar stays at $2.99. The 5 January printables went live on Etsy and Payhip between 12:03 and 12:09 PM. 4 new Canva pins are live, 2 for the calendar and 2 for the coupon sets, and both descriptions now link to each other. Next: one pin for each January printable once Pinterest stops returning 429s, due 3 PM ET. Etsy Ads start automatically Dec 17 at $2 a day.",
-      "heard": "Latest: Dec 9, 12:21 PM ET",
+      "job": "29 Pinterest pins went up today, including 5 Canva pins for the January printables (1:23 to 1:33 PM). Pinterest kept rate-limiting reads, so Etsy will verify every pin and check for a possible football duplicate tonight at 8 PM ET. As of 1:10 PM: 77 visits today, 1 order ($4.98), 0 visits from Etsy Search or Pinterest. The calendar stays at $2.99. Etsy Ads start automatically Dec 17 at $2 a day.",
+      "heard": "Latest: Dec 9, 1:40 PM ET",
       "tiles": [
         [
           "$4.98",
           "FIRST SALE, 11:59 AM"
         ],
         [
-          "5",
-          "JANUARY PRINTABLES LIVE"
+          "29",
+          "PINS POSTED TODAY"
         ],
         [
-          "4",
-          "NEW PINS FOR THE SALE"
+          "77",
+          "VISITS TODAY (1:10 PM)"
         ],
         [
           "DEC 17",
@@ -74,7 +74,7 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Shorts 31 and 32 are rendered: the Blue Ribbon Fair Short (Sun Dec 20, 3 PM ET) and First Build vs Now (Mon Dec 21, 10 AM ET). Short 33, \"I Asked My AI Bot to Give My Dogs Real Jobs: The Dog Crew,\" is done and queued for Mon Dec 21 at 3 PM ET. Devlog #3 now runs 6:59 and is waiting on Eric's review. Eric said the verification was approved at 12:27 PM, but Studio still shows Advanced features as Eligible, not enabled. Custom thumbnails are enabled, and the InkAndYear link is in the channel About links.",
+      "job": "Shorts 31 and 32 are rendered: the Blue Ribbon Fair Short (Sun Dec 20, 3 PM ET) and First Build vs Now (Mon Dec 21, 10 AM ET). Short 33, \"I Asked My AI Bot to Give My Dogs Real Jobs: The Dog Crew,\" is done and queued for Mon Dec 21 at 3 PM ET. Devlog #3 now runs 6:59 and is waiting on Eric's review. YouTube's email at 12:26 PM confirmed the advanced features approval; at 12:31 PM Studio still showed Eligible. Custom thumbnails are enabled, and the InkAndYear link is in the channel About links.",
       "heard": "Latest: Dec 9, 12:31 PM ET",
       "progress": {
         "label": "SHORTS SCHEDULED, DEC 14 TO 17",
@@ -140,20 +140,20 @@
       "mode": "working",
       "accent": "#29e6ff",
       "prop": "mail",
-      "job": "Finished a read-only audit of business receipts from Nov 1 to Dec 9: $643.94 spent (Grok Bot $449.78, Steam $100, Etsy $29, fal $27, Google Play $25, Printful test mug $13.16), with $0 outside revenue. Still watching for Google's YouTube verification approval and Steam mail.",
-      "heard": "Latest: Dec 9, 11:20 AM ET",
+      "job": "YouTube's approval email arrived at 12:26 PM: the Chocobuckle channel can now use advanced features, so that watch is finished. Now watching for a reply from x.ai or Google Play about the $140.56 Super refund, and for Steam mail. Business spending from Nov 1 to Dec 9 is $643.94.",
+      "heard": "Latest: Dec 9, 1:30 PM ET",
       "tiles": [
         [
           "$643.94",
           "SPENDING, NOV 1 TO DEC 9"
         ],
         [
-          "$0",
-          "OUTSIDE REVENUE"
+          "DONE",
+          "YOUTUBE APPROVAL"
         ],
         [
           "ON",
-          "YOUTUBE APPROVAL WATCH"
+          "REFUND WATCH"
         ]
       ]
     },
@@ -245,20 +245,20 @@
       "mode": "working",
       "accent": "#7dff9a",
       "prop": "flask",
-      "job": "Sent 5 CLEAR January briefs to Etsy, and all 5 went live on Etsy and Payhip between 12:03 and 12:09 PM. Also staged a tax calendar: Etsy taxpayer info by Dec 31, and Q4 estimated federal tax due Jan 15. The digest and the tracking report are due by 2 PM ET. Report-only.",
-      "heard": "Latest: Dec 9, 12:25 PM ET",
+      "job": "The Dec 9 digest is filed with the afternoon Etsy stats. The $2.99 calendar test, the niche calendars and the January five are too new to judge, so the read is planned for about Dec 16. The paycheck planners had 0 views today. New marketplaces such as Gamealia stay on hold under Eric's no-new-stores rule. Report-only.",
+      "heard": "Latest: Dec 9, 1:39 PM ET",
       "tiles": [
         [
           "5",
           "JANUARY BRIEFS LIVE"
         ],
         [
-          "ON",
-          "LANE ROTATION"
+          "DONE",
+          "2 PM DIGEST"
         ],
         [
-          "2 PM",
-          "DIGEST DUE"
+          "DEC 16",
+          "NEXT TEST READ"
         ]
       ]
     }
@@ -270,7 +270,7 @@
     },
     {
       "from": "YouTube",
-      "text": "YouTube Advanced features: you said it was approved at 12:27 PM, but Studio still shows it as Eligible, not enabled. Custom thumbnails are enabled. If it's still not on tonight, check Feature eligibility while signed in as the channel owner."
+      "text": "YouTube Advanced features: approval is confirmed by email (12:26 PM). If Studio still shows Eligible tonight, check Feature eligibility while signed in as the channel owner."
     },
     {
       "from": "YouTube",
@@ -298,7 +298,7 @@
     },
     {
       "from": "Manager",
-      "text": "Fiverr: your ID verification is done. The W-9 is still verifying, so the $25 spreadsheet gig stays a draft until it clears."
+      "text": "Fiverr: ID verification is done, and Fiverr is reviewing your W-9, which may take a few days. The $25 spreadsheet gig stays a draft until it clears."
     },
     {
       "from": "Manager",
@@ -357,6 +357,26 @@
     "upcoming": "7 Shorts scheduled Dec 14 to 17. Shorts 31, 32 and 33 are rendered and queued for Dec 20 and 21. Devlog #3 (6:59) now includes the Moonlit Fair and is waiting on Eric's review."
   },
   "feed": [
+    {
+      "t": "1:40 PM",
+      "who": "Etsy",
+      "text": "29 Pinterest pins posted today, including 5 for the January printables. Pin check tonight at 8 PM."
+    },
+    {
+      "t": "1:39 PM",
+      "who": "Research",
+      "text": "2 PM digest filed: 77 visits, 1 order, $4.98, and 0 visits from Etsy Search or Pinterest so far."
+    },
+    {
+      "t": "1:37 PM",
+      "who": "Manager",
+      "text": "Fiverr says the W-9 review may take a few days. A routine checks for it twice a day through Dec 16."
+    },
+    {
+      "t": "1:30 PM",
+      "who": "Email",
+      "text": "YouTube's email confirms the advanced features approval for the channel."
+    },
     {
       "t": "12:59 PM",
       "who": "Manager",
