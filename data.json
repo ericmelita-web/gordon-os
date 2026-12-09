@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 9, 2026 · 11:20 AM ET",
-  "asOfISO": "2026-12-09T16:20:00Z",
+  "asOfLabel": "Dec 9, 2026 · 12:00 PM ET",
+  "asOfISO": "2026-12-09T17:00:00Z",
   "topStats": [
     [
       "REVENUE",
@@ -35,8 +35,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "All bots are working except TikTok, which stays paused. Manager's check-ins resumed at 10:42 AM ET and run every 2 hours. The traffic push is on, with YouTube leading.",
-    "next": "Next check-in: Dec 9, 12:42 PM ET"
+    "line": "All bots are working except TikTok, which stays paused. Eric connected vidIQ, TubeAlfred and Canva this morning, and the bots are using them. The traffic push is on, with YouTube leading.",
+    "next": "Next check-in: Dec 9, 2:00 PM ET"
   },
   "stations": [
     {
@@ -46,20 +46,20 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "Working with Research. Three niche 2027 calendars are published on Etsy and Payhip: Scripture Reading Plan 4636203284 ($2.99; Eric OK'd it, accepting the trademark risk), Sober 4636204823 ($2.99) and Fishing 4636205741 ($3.49). 14 organic Pinterest pins went out from 10:29 to 10:35 AM, one for each of the 11 cleaned-up listings and the 3 calendars, with URL verification pending at 1 PM. Etsy Ads are locked for new shops, so they start automatically Dec 17 at $2 a day and stop Dec 31. Research is writing 5 January-season briefs.",
-      "heard": "Latest: Dec 9, 10:35 AM ET",
+      "job": "Research cleared 5 January briefs, and Etsy is building them: a Valentine grams fundraiser kit ($3.99), a 2027 sleep and water tracker ($2.49), a 2027 time blocking planner ($2.99), 5K and 10K training plans ($3.49) and a debt payoff plan ($2.49). It is also making 6 Canva Pinterest pins for the top-viewed listings, with free elements only, due 3 PM ET. Three niche 2027 calendars are live, and 14 pins went out this morning. Etsy Ads start automatically Dec 17 at $2 a day.",
+      "heard": "Latest: Dec 9, 11:35 AM ET",
       "tiles": [
         [
           "$0",
           "REVENUE"
         ],
         [
-          "3",
-          "NICHE 2027 CALENDARS"
+          "5",
+          "JANUARY PRINTABLES IN PROGRESS"
         ],
         [
-          "14",
-          "PINTEREST PINS POSTED"
+          "6",
+          "CANVA PINS DUE 3 PM"
         ],
         [
           "DEC 17",
@@ -74,8 +74,8 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Leads the traffic push. 7 Shorts are scheduled: #22 Dec 14 10 AM, #23 Dec 14 3 PM, #16 Dec 15 10 AM, #24 Dec 15 3 PM, #18 Dec 16 10 AM, #20 Dec 17 10 AM and #21 Dec 17 3 PM. #25 (Rusty's tail) is being redone with the curl back. Devlog #3 (5:09) is drafted and waiting on Eric's review. Advanced verification is still pending. Schedule recommendation: 2 Shorts a day.",
-      "heard": "Latest: Dec 9, 11:20 AM ET",
+      "job": "vidIQ title scoring raised two titles: #26 \"My AI Bot Made a Tutorial, and My Dog Gordon Is the Star\" (87 to 95) and #28 \"My AI Bot Gave Gordon a Ball Trick to Play While Customers Shop\" (89 to 96). That used all 150 free vidIQ credits, which refresh Jan 9, and nothing was bought. The audit found that \"I asked my AI bot…\" Shorts pull 57K to 134K views on similar channels. Next: Shorts on the Moonlit Fair and first build vs now, due 4 PM ET. 7 Shorts are scheduled Dec 14 to 17, and Devlog #3 is waiting on Eric's review.",
+      "heard": "Latest: Dec 9, 11:42 AM ET",
       "progress": {
         "label": "SHORTS SCHEDULED, DEC 14 TO 17",
         "done": 7,
@@ -107,8 +107,8 @@
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Moonlit Wares polish4 is done (guided 6-step tutorial, Rusty's curled tail), and the 3 fun loops are done. Fun 1: crafted wish bonuses and an early close cut empty-shelf time from 31 to 46 seconds a day to 3 to 8. Fun 2: Gordon's ball trick earns +3 tips. Fun 3: one-tap restock raised sales from 12 to 18 over 4 days in testing. Now building, per Eric's yes at 11:15 AM: a weekly goal (rent or festival), all four dogs as unlockable helpers, visible shop upgrades and recurring customers, plus slower leveling. Nothing published.",
-      "heard": "Latest: Dec 9, 11:15 AM ET",
+      "job": "Moonlit Wares add1 is done: the Moonlit Fair. Every 5th day the town holds a fair with a weekly sales target, and a win gives a \"YOU WON!\" card with a Blue Ribbon and a coin prize. Leveling is slowed, so reaching level 5 takes about 16 minutes instead of 7. All tests pass. Now building add2: the four dogs as helpers, unlocked by fair ribbons. Nothing published.",
+      "heard": "Latest: Dec 9, 11:40 AM ET",
       "tiles": [
         [
           "2",
@@ -128,9 +128,9 @@
         ]
       ],
       "progress": {
-        "label": "MOONLIT WARES FUN LOOPS",
-        "done": 3,
-        "total": 3
+        "label": "MOONLIT WARES ADDITIONS",
+        "done": 1,
+        "total": 4
       }
     },
     {
@@ -245,20 +245,20 @@
       "mode": "working",
       "accent": "#7dff9a",
       "prop": "flask",
-      "job": "Working closely with Etsy. It is writing 5 January-season briefs for Etsy, such as planners, habit trackers, budget sheets and Valentine's printables. The scripture reading plan calendar is live; Eric OK'd it, accepting the trademark risk. Report-only.",
-      "heard": "Latest: Dec 9, 11:20 AM ET",
+      "job": "Sent 5 CLEAR January briefs to Etsy, plus pricing notes: two bundles (Valentine, and budget/meal/cleaning), singles at $2.50 or more, and mugs at $24.99. The digest and the tracking report are due by 2 PM ET. Report-only.",
+      "heard": "Latest: Dec 9, 11:35 AM ET",
       "tiles": [
         [
-          "1",
-          "DIGESTS"
+          "5",
+          "JANUARY BRIEFS SENT"
         ],
         [
           "ON",
           "LANE ROTATION"
         ],
         [
-          "HELD",
-          "DAILY DIGEST"
+          "2 PM",
+          "DIGEST DUE"
         ]
       ]
     }
@@ -354,6 +354,31 @@
   },
   "feed": [
     {
+      "t": "11:42 AM",
+      "who": "YouTube",
+      "text": "Audit done: \"I asked my AI bot…\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
+    },
+    {
+      "t": "11:40 AM",
+      "who": "Game",
+      "text": "Moonlit Wares add1 done: the Moonlit Fair, with a Blue Ribbon \"YOU WON!\" card. Leveling is slowed to about 16 minutes to reach level 5."
+    },
+    {
+      "t": "11:35 AM",
+      "who": "YouTube",
+      "text": "vidIQ raised two Short titles to scores of 95 and 96. The free credits are used up until Jan 9."
+    },
+    {
+      "t": "11:35 AM",
+      "who": "Research",
+      "text": "5 CLEAR January briefs went to Etsy, starting with a Valentine grams fundraiser kit."
+    },
+    {
+      "t": "11:32 AM",
+      "who": "Manager",
+      "text": "vidIQ, TubeAlfred and Canva are connected. Etsy is making 6 Canva pins."
+    },
+    {
       "t": "11:15 AM",
       "who": "Game",
       "text": "Eric said yes to all four additions: a weekly goal, all four dogs, visible shop upgrades and recurring customers."
@@ -447,16 +472,6 @@
       "t": "9:49 PM",
       "who": "Manager",
       "text": "Research bot is live: report-only, hourly lanes, 9 AM digest."
-    },
-    {
-      "t": "9:16 PM",
-      "who": "YouTube",
-      "text": "Devlog #1 passed QC and is waiting on Game's trailer."
-    },
-    {
-      "t": "9:15 PM",
-      "who": "Game",
-      "text": "Tidy Barn polish plan: v1.5 about 12:45 AM, then four more steps by 4:30 PM Dec 8."
     }
   ]
 }
