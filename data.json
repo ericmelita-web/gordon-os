@@ -1,64 +1,64 @@
 {
-  "asOfLabel": "Dec 8, 2026 · 2:57 PM ET",
-  "asOfISO": "2026-12-08T19:55:00Z",
+  "asOfLabel": "Dec 9, 2026 · 10:20 AM ET",
+  "asOfISO": "2026-12-09T15:20:00Z",
   "topStats": [
     [
-      "SALES TO DATE",
+      "REVENUE",
       "$0",
-      "No orders reported yet"
+      "No sales on record yet"
     ],
     [
-      "ETSY LISTINGS",
-      "56",
-      "Active in the Dec 7, 10:25 PM export; more added overnight"
+      "ETSY TODAY",
+      "113",
+      "views · 41 visits (Eric, 9 AM)"
+    ],
+    [
+      "ETSY, 7 DAYS",
+      "163",
+      "visits · ~264 views · 0 orders · 0 from Etsy Search"
     ],
     [
       "SHORT VIEWS",
-      "1,067",
-      "584 + 263 + 208 + 12 · 4 Shorts live"
+      "1,701",
+      "633 + 342 + 276 + 231 + 216 + 3 · 6 Shorts live"
     ],
     [
       "SUBSCRIBERS",
       "2",
       "Building Games With AI"
-    ],
-    [
-      "GAMES LIVE",
-      "2",
-      "Tidy Barn v1.5 live on itch; Tidy Keep in CrazyGames review"
     ]
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "All bots are still paused. Eric says to wait for his Grok Bot usage reset tomorrow, Dec 9, before resuming. Next priority after the resume: the traffic push.",
-    "next": "After the resume: Pinterest pins for Etsy listings, sharpening the top listings, Etsy Ads at $2/day after the listing cleanup, YouTube owner verification for clickable links (Eric's to-do), and game community posts."
+    "line": "Usage reset at about 10:08 AM ET, and the bots are back to work. The traffic push is on, with YouTube leading.",
+    "next": "Today: YouTube's upload run at 10:30 AM, Etsy Ads at $2/day after the cleanup, then Pinterest pins. Game is doing 3 fun loops on Moonlit Wares."
   },
   "stations": [
     {
       "id": "etsy",
       "name": "ETSY",
       "role": "InkAndYear shop",
-      "mode": "paused",
+      "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "Paused until Eric's usage reset tomorrow, Dec 9. Still 0 sales on record. New plan, approved by Eric at 2:53 PM: an Etsy Ads test at $2 a day, starting only after a listing cleanup in which Research picks the 10 or so best listings and Etsy redoes their thumbnails, titles and tags. It is queued for after the resume.",
-      "heard": "Latest: Dec 8, 2:53 PM ET",
+      "job": "Back to work with Research. The cleanup of the 11 most-viewed listings is live: new titles and tags at 9:43 AM and new photos at 9:57 AM, built from Research's picks. Today Eric counted 41 visits and 113 views by 9 AM. Over the last 7 days: 163 visits, about 264 views, 0 favorites, 0 orders, and 0 visits from Etsy Search; 121 visits came from Etsy marketing and SEO. The search-visit comparison is around Dec 16. The 2027 calendar price test (listing 4630696380) went from $4.99 to $2.99 at 9:18 AM, and the one-page variant 4635069216 is $2.99. Mug 4634193487's art changed to \"I Got Detained.\" Niche 2027 calendars are in progress: sober ($2.99) and fishing ($3.49). Etsy Ads at $2 a day go on next, then Pinterest pins. A scripture reading plan calendar is on hold pending a trademark question to Eric.",
+      "heard": "Latest: Dec 9, 9:57 AM ET",
       "tiles": [
         [
           "$0",
-          "SALES"
+          "REVENUE"
         ],
         [
-          "56",
-          "ETSY LISTINGS (LAST FULL COUNT)"
+          "113",
+          "VIEWS TODAY"
         ],
         [
-          "$4.99",
+          "41",
+          "VISITS TODAY"
+        ],
+        [
+          "$2.99",
           "2027 CALENDAR PRICE TEST"
-        ],
-        [
-          "DONE",
-          "TRADEMARK TAG FIXES"
         ]
       ]
     },
@@ -66,19 +66,19 @@
       "id": "youtube",
       "name": "YOUTUBE",
       "role": "Building Games With AI",
-      "mode": "paused",
+      "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Paused, but Eric let today's scheduled Shorts drop. The 10 AM Short, \"My AI Bot Built a Farm Game With a Mischievous Goat,\" is live. The 3 PM ET Short is still scheduled. The rest of the 14 Shorts through Dec 14 and devlog #2 (Thu Dec 11, 6 PM ET) stay scheduled. The Dec 15 to 17 uploads and the devlog #1 trailer swap are on hold.",
-      "heard": "Latest: Dec 8, 2:54 PM ET",
+      "job": "Leads the traffic push. The upload run starts at 10:30 AM: 4 Moonlit Wares making-of Shorts (Dec 14 to 16) plus Tidy Keep Shorts 16, 18, 20 and 21 (Dec 15 to 17). The Tidy Farm Shorts are paused. Eric submitted the Advanced features identity or video verification at 11:59 PM Dec 8, and approval is pending; it unlocks pinned comments, clickable long-video links and a higher upload limit. Schedule recommendation: 2 Shorts a day.",
+      "heard": "Latest: Dec 9, 10:20 AM ET",
       "progress": {
-        "label": "WEEK OF SHORTS SCHEDULED",
-        "done": 14,
-        "total": 14
+        "label": "10:30 AM UPLOAD RUN (SHORTS)",
+        "done": 0,
+        "total": 8
       },
       "tiles": [
         [
-          "1,067",
+          "1,701",
           "SHORT VIEWS"
         ],
         [
@@ -86,24 +86,24 @@
           "SUBSCRIBERS"
         ],
         [
-          "4",
+          "6",
           "SHORTS LIVE"
         ],
         [
-          "13",
-          "STILL SCHEDULED"
+          "8",
+          "UPLOADS IN 10:30 RUN"
         ]
       ]
     },
     {
       "id": "game",
       "name": "GAME",
-      "role": "Tidy Keep and Tidy Barn",
-      "mode": "paused",
+      "role": "Moonlit Wares, Tidy Keep, Tidy Barn",
+      "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Paused, with a checkpoint saved. The Tidy Keep trailer is done, in 16:9 and 9:16 cuts of 35.6 s each. Tidy Barn v1.5 is live on itch, and Tidy Keep is under review on CrazyGames. In Moonlit Wares, the pixel shop game, Eric approved Gordon walking around the shop while customers shop.",
-      "heard": "Paused: Dec 8, 6:20 AM ET",
+      "job": "Doing 3 fun-focused polish loops on Moonlit Wares (working title), saving a before and after clip of each loop for YouTube. Nothing goes on itch until Eric sees it. Tidy Barn v1.5 is live on itch, and Tidy Keep is under review on CrazyGames.",
+      "heard": "Latest: Dec 9, 10:20 AM ET",
       "tiles": [
         [
           "2",
@@ -123,9 +123,9 @@
         ]
       ],
       "progress": {
-        "label": "TIDY BARN POLISH STEPS",
-        "done": 1,
-        "total": 5
+        "label": "MOONLIT WARES FUN LOOPS",
+        "done": 0,
+        "total": 3
       }
     },
     {
@@ -237,18 +237,18 @@
       "id": "research",
       "name": "RESEARCH",
       "role": "Report-only scout",
-      "mode": "paused",
+      "mode": "working",
       "accent": "#7dff9a",
       "prop": "flask",
-      "job": "Paused, with all 3 routines stopped, and the 9 AM digest is held. Overnight it wrote 8 batches of design briefs, which Etsy used for new listings. Report-only.",
-      "heard": "Paused: Dec 8, 6:20 AM ET",
+      "job": "Back to work, working closely with Etsy. It picked the 11 most-viewed listings for the cleanup, which is now live, and it is helping choose the niche 2027 calendars. The scripture reading plan calendar is on hold pending a trademark question to Eric. Report-only.",
+      "heard": "Latest: Dec 9, 10:20 AM ET",
       "tiles": [
         [
           "1",
           "DIGESTS"
         ],
         [
-          "PAUSED",
+          "ON",
           "LANE ROTATION"
         ],
         [
@@ -265,7 +265,7 @@
     },
     {
       "from": "YouTube",
-      "text": "Finish the owner phone verification in Studio: Settings, Channel, Feature eligibility, Verify phone number."
+      "text": "YouTube Advanced features verification: submitted at 11:59 PM Dec 8, approval pending. Google emails you when it's approved."
     },
     {
       "from": "YouTube",
@@ -301,33 +301,65 @@
     "handle": "@BuildingGamesWithGrokBot",
     "clips": [
       {
+        "id": "gpeZQd3E3iU",
+        "title": "I Told My AI Bot to Fix This (Before and After)",
+        "views": "3 views",
+        "thumb": "thumbs/gpeZQd3E3iU.jpg"
+      },
+      {
+        "id": "rSYDXU33gpI",
+        "title": "Can You Beat My AI-Built Game? The Golden Gordon Secret",
+        "views": "231 views",
+        "thumb": "thumbs/rSYDXU33gpI.jpg"
+      },
+      {
         "id": "YJqO578-WFM",
         "title": "My AI Bot Built a Farm Game With a Mischievous Goat",
-        "views": "12 views",
+        "views": "342 views",
         "thumb": "thumbs/YJqO578-WFM.jpg"
       },
       {
         "id": "wS7jYObF0GM",
         "title": "Day 1 vs Version 12: What My AI Bot Built in 3 Days",
-        "views": "263 views",
+        "views": "276 views",
         "thumb": "thumbs/wS7jYObF0GM.jpg"
       },
       {
         "id": "ptnBZ9sbs1k",
         "title": "I Asked My Grok Bot to Build a Farm Game",
-        "views": "584 views",
+        "views": "633 views",
         "thumb": "thumbs/ptnBZ9sbs1k.jpg"
       },
       {
         "id": "2vCdMM12DCk",
         "title": "I Built a Video Game With an AI Bot (Free to Play)",
-        "views": "208 views",
+        "views": "216 views",
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "The 3 PM ET Short today is scheduled, along with the rest of the Shorts through Dec 14. Devlog #2 is scheduled for Thu Dec 11 at 6 PM ET."
+    "upcoming": "Upload run at 10:30 AM: 4 Moonlit Wares making-of Shorts (Dec 14 to 16) and Tidy Keep Shorts 16, 18, 20 and 21 (Dec 15 to 17)."
   },
   "feed": [
+    {
+      "t": "10:08 AM",
+      "who": "Manager",
+      "text": "Usage reset. The bots are back to work, and the traffic push is on, with YouTube leading."
+    },
+    {
+      "t": "9:57 AM",
+      "who": "Etsy",
+      "text": "Cleanup of the 11 most-viewed listings is live: new titles and tags at 9:43 AM, new photos at 9:57 AM."
+    },
+    {
+      "t": "9:18 AM",
+      "who": "Etsy",
+      "text": "2027 calendar price test: listing 4630696380 went from $4.99 to $2.99."
+    },
+    {
+      "t": "9:00 AM",
+      "who": "Etsy",
+      "text": "Eric's count for today: 41 visits and 113 views."
+    },
     {
       "t": "2:53 PM",
       "who": "Etsy",
