@@ -1,11 +1,11 @@
 {
-  "asOfLabel": "Dec 9, 2026 · 12:00 PM ET",
-  "asOfISO": "2026-12-09T17:00:00Z",
+  "asOfLabel": "Dec 9, 2026 · 1:02 PM ET",
+  "asOfISO": "2026-12-09T18:02:00Z",
   "topStats": [
     [
       "REVENUE",
-      "$0",
-      "No sales on record yet"
+      "$4.98",
+      "First Etsy sale, 11:59 AM (1 order, after YEAREND50B)"
     ],
     [
       "ETSY TODAY",
@@ -15,7 +15,7 @@
     [
       "ETSY, 7 DAYS",
       "163",
-      "visits · ~264 views · 0 orders · 0 from Etsy Search"
+      "visits · ~264 views · 1 order · 0 from Etsy Search"
     ],
     [
       "SHORT VIEWS",
@@ -35,7 +35,7 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "All bots are working except TikTok, which stays paused. Eric connected vidIQ, TubeAlfred and Canva this morning, and the bots are using them. The traffic push is on, with YouTube leading.",
+    "line": "InkAndYear made its first Etsy sale at 11:59 AM: $4.98 after the YEAREND50B code. The five January printables are live. Game is paused on a stable build until the next usage reset, and TikTok stays paused. YouTube finished Shorts 31 to 33.",
     "next": "Next check-in: Dec 9, 2:00 PM ET"
   },
   "stations": [
@@ -46,20 +46,20 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "Research cleared 5 January briefs, and Etsy is building them: a Valentine grams fundraiser kit ($3.99), a 2027 sleep and water tracker ($2.49), a 2027 time blocking planner ($2.99), 5K and 10K training plans ($3.49) and a debt payoff plan ($2.49). It is also making 6 Canva Pinterest pins for the top-viewed listings, with free elements only, due 3 PM ET. Three niche 2027 calendars are live, and 14 pins went out this morning. Etsy Ads start automatically Dec 17 at $2 a day.",
-      "heard": "Latest: Dec 9, 11:35 AM ET",
+      "job": "First sale at 11:59 AM: order 4275506568, the 2027 calendar at $2.99 plus the 210-coupon set, $4.98 after YEAREND50B. The calendar stays at $2.99. The 5 January printables went live on Etsy and Payhip between 12:03 and 12:09 PM. 4 new Canva pins are live, 2 for the calendar and 2 for the coupon sets, and both descriptions now link to each other. Next: one pin for each January printable once Pinterest stops returning 429s, due 3 PM ET. Etsy Ads start automatically Dec 17 at $2 a day.",
+      "heard": "Latest: Dec 9, 12:21 PM ET",
       "tiles": [
         [
-          "$0",
-          "REVENUE"
+          "$4.98",
+          "FIRST SALE, 11:59 AM"
         ],
         [
           "5",
-          "JANUARY PRINTABLES IN PROGRESS"
+          "JANUARY PRINTABLES LIVE"
         ],
         [
-          "6",
-          "CANVA PINS DUE 3 PM"
+          "4",
+          "NEW PINS FOR THE SALE"
         ],
         [
           "DEC 17",
@@ -74,8 +74,8 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "vidIQ title scoring raised two titles: #26 \"My AI Bot Made a Tutorial, and My Dog Gordon Is the Star\" (87 to 95) and #28 \"My AI Bot Gave Gordon a Ball Trick to Play While Customers Shop\" (89 to 96). That used all 150 free vidIQ credits, which refresh Jan 9, and nothing was bought. The audit found that \"I asked my AI bot…\" Shorts pull 57K to 134K views on similar channels. Next: Shorts on the Moonlit Fair and first build vs now, due 4 PM ET. 7 Shorts are scheduled Dec 14 to 17, and Devlog #3 is waiting on Eric's review.",
-      "heard": "Latest: Dec 9, 11:42 AM ET",
+      "job": "Shorts 31 and 32 are rendered: the Blue Ribbon Fair Short (Sun Dec 20, 3 PM ET) and First Build vs Now (Mon Dec 21, 10 AM ET). Short 33, \"I Asked My AI Bot to Give My Dogs Real Jobs: The Dog Crew,\" is done and queued for Mon Dec 21 at 3 PM ET. Devlog #3 now runs 6:59 and is waiting on Eric's review. Eric said the verification was approved at 12:27 PM, but Studio still shows Advanced features as Eligible, not enabled. Custom thumbnails are enabled, and the InkAndYear link is in the channel About links.",
+      "heard": "Latest: Dec 9, 12:31 PM ET",
       "progress": {
         "label": "SHORTS SCHEDULED, DEC 14 TO 17",
         "done": 7,
@@ -104,11 +104,11 @@
       "id": "game",
       "name": "GAME",
       "role": "Moonlit Wares, Tidy Keep, Tidy Barn",
-      "mode": "working",
+      "mode": "paused",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Moonlit Wares add1 is done: the Moonlit Fair. Every 5th day the town holds a fair with a weekly sales target, and a win gives a \"YOU WON!\" card with a Blue Ribbon and a coin prize. Leveling is slowed, so reaching level 5 takes about 16 minutes instead of 7. All tests pass. Now building add2: the four dogs as helpers, unlocked by fair ribbons. Nothing published.",
-      "heard": "Latest: Dec 9, 11:40 AM ET",
+      "job": "Paused at Eric's request (12:32 PM) until the next usage reset. Moonlit Wares add2 is done: the four dogs are a ribbon-unlocked crew. The stable build has the playtest fixes, including saves that work all day and text overlaps fixed, and all tests pass. Moonlit Wares is not published. Next, when resumed: Days 2 to 8 content, shop upgrades and recurring customers.",
+      "heard": "Latest: Dec 9, 12:52 PM ET",
       "tiles": [
         [
           "2",
@@ -129,7 +129,7 @@
       ],
       "progress": {
         "label": "MOONLIT WARES ADDITIONS",
-        "done": 1,
+        "done": 2,
         "total": 4
       }
     },
@@ -213,11 +213,11 @@
       "id": "grok",
       "name": "GROK",
       "role": "Adobe Stock, print shops",
-      "mode": "waiting",
+      "mode": "working",
       "accent": "#b58cff",
       "prop": "flask",
-      "job": "Eric said at 10:50 AM that he didn't like the TeePublic shirts, so batch 2 and batch 3 were dropped and nothing went live. Grok is asking Eric what he wants it to work on instead.",
-      "heard": "Latest: Dec 9, 10:50 AM ET",
+      "job": "The Moonlit Wares itch.io launch kit is ready and refreshed on add2. It is prep only, and nothing is on itch. A USPTO search found no close \"Moonlit Wares\" mark in games. Grok playtested add2 for 22 minutes and sent the top fixes to Game. Eric said at 12:10 PM to keep the AI art.",
+      "heard": "Latest: Dec 9, 12:28 PM ET",
       "progress": {
         "label": "TEEPUBLIC DESIGNS RE-SEO'D",
         "done": 15,
@@ -245,12 +245,12 @@
       "mode": "working",
       "accent": "#7dff9a",
       "prop": "flask",
-      "job": "Sent 5 CLEAR January briefs to Etsy, plus pricing notes: two bundles (Valentine, and budget/meal/cleaning), singles at $2.50 or more, and mugs at $24.99. The digest and the tracking report are due by 2 PM ET. Report-only.",
-      "heard": "Latest: Dec 9, 11:35 AM ET",
+      "job": "Sent 5 CLEAR January briefs to Etsy, and all 5 went live on Etsy and Payhip between 12:03 and 12:09 PM. Also staged a tax calendar: Etsy taxpayer info by Dec 31, and Q4 estimated federal tax due Jan 15. The digest and the tracking report are due by 2 PM ET. Report-only.",
+      "heard": "Latest: Dec 9, 12:25 PM ET",
       "tiles": [
         [
           "5",
-          "JANUARY BRIEFS SENT"
+          "JANUARY BRIEFS LIVE"
         ],
         [
           "ON",
@@ -270,7 +270,7 @@
     },
     {
       "from": "YouTube",
-      "text": "YouTube Advanced features verification: submitted at 11:59 PM Dec 8, approval pending. Google emails you when it's approved."
+      "text": "YouTube Advanced features: you said it was approved at 12:27 PM, but Studio still shows it as Eligible, not enabled. Custom thumbnails are enabled. If it's still not on tonight, check Feature eligibility while signed in as the channel owner."
     },
     {
       "from": "YouTube",
@@ -298,7 +298,7 @@
     },
     {
       "from": "Manager",
-      "text": "Fiverr: finish the ID check and W-9 tax form so the gigs can go live."
+      "text": "Fiverr: your ID verification is done. The W-9 is still verifying, so the $25 spreadsheet gig stays a draft until it clears."
     },
     {
       "from": "Manager",
@@ -307,6 +307,10 @@
     {
       "from": "Manager",
       "text": "Optional: request a refund of the $130 Super plan charge (Google Play or support@x.ai)."
+    },
+    {
+      "from": "YouTube",
+      "text": "Review Devlog #3 (6:59). It stays unuploaded until you OK it."
     }
   ],
   "videos": {
@@ -350,9 +354,59 @@
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "7 Shorts scheduled Dec 14 to 17. #25 (Rusty's tail) is being redone with the curl back. Devlog #3 (5:09) is drafted and waiting on Eric's review."
+    "upcoming": "7 Shorts scheduled Dec 14 to 17. Shorts 31, 32 and 33 are rendered and queued for Dec 20 and 21. Devlog #3 (6:59) now includes the Moonlit Fair and is waiting on Eric's review."
   },
   "feed": [
+    {
+      "t": "12:59 PM",
+      "who": "Manager",
+      "text": "Eric says the Fiverr W-9 is verifying. I'll check hourly until 10 PM and publish the gig once it clears."
+    },
+    {
+      "t": "12:52 PM",
+      "who": "Manager",
+      "text": "Game is paused on a stable build until the next usage reset. Saves, prices and text overlaps are fixed, and all tests pass."
+    },
+    {
+      "t": "12:31 PM",
+      "who": "YouTube",
+      "text": "Studio still shows Advanced features as Eligible, not enabled. Custom thumbnails are on, and the Etsy link is in the channel About links."
+    },
+    {
+      "t": "12:30 PM",
+      "who": "YouTube",
+      "text": "Short 33, the Dog Crew, is done and queued for Mon Dec 21 at 3 PM ET. Devlog #3 now runs 6:59 and is waiting on Eric's review."
+    },
+    {
+      "t": "12:28 PM",
+      "who": "Grok",
+      "text": "Playtested add2 for 22 minutes. The top fix is mid-day saves, since a reload went back to Day 1."
+    },
+    {
+      "t": "12:21 PM",
+      "who": "Etsy",
+      "text": "5 January printables are live on Etsy and Payhip. 4 new Canva pins are live for the calendar and coupon sets."
+    },
+    {
+      "t": "12:17 PM",
+      "who": "Grok",
+      "text": "The itch.io kit is refreshed on add2. A USPTO search found no close \"Moonlit Wares\" mark in games."
+    },
+    {
+      "t": "12:12 PM",
+      "who": "Game",
+      "text": "add2 is done: the four dogs are a ribbon-unlocked crew."
+    },
+    {
+      "t": "12:04 PM",
+      "who": "YouTube",
+      "text": "Shorts 31 and 32 are rendered, 29 s each, and open on the payoff."
+    },
+    {
+      "t": "12:01 PM",
+      "who": "Etsy",
+      "text": "First Etsy sale at 11:59 AM: the 2027 calendar plus the 210-coupon set, $4.98 after YEAREND50B."
+    },
     {
       "t": "11:42 AM",
       "who": "YouTube",
