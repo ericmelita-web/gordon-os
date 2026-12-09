@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 9, 2026 · 10:20 AM ET",
-  "asOfISO": "2026-12-09T15:20:00Z",
+  "asOfLabel": "Dec 9, 2026 · 11:20 AM ET",
+  "asOfISO": "2026-12-09T16:20:00Z",
   "topStats": [
     [
       "REVENUE",
@@ -19,19 +19,24 @@
     ],
     [
       "SHORT VIEWS",
-      "1,701",
-      "633 + 342 + 276 + 231 + 216 + 3 · 6 Shorts live"
+      "1,758",
+      "633 + 397 + 276 + 231 + 216 + 5 · 6 Shorts live"
     ],
     [
       "SUBSCRIBERS",
       "2",
       "Building Games With AI"
+    ],
+    [
+      "SPENDING",
+      "$643.94",
+      "Business receipts, Nov 1 to Dec 9 (Email audit)"
     ]
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "Usage reset at about 10:08 AM ET, and the bots are back to work. The traffic push is on, with YouTube leading.",
-    "next": "Today: YouTube's upload run at 10:30 AM, Etsy Ads at $2/day after the cleanup, then Pinterest pins. Game is doing 3 fun loops on Moonlit Wares."
+    "line": "All bots are working except TikTok, which stays paused. Manager's check-ins resumed at 10:42 AM ET and run every 2 hours. The traffic push is on, with YouTube leading.",
+    "next": "Next check-in: Dec 9, 12:42 PM ET"
   },
   "stations": [
     {
@@ -41,24 +46,24 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "Back to work with Research. The cleanup of the 11 most-viewed listings is live: new titles and tags at 9:43 AM and new photos at 9:57 AM, built from Research's picks. Today Eric counted 41 visits and 113 views by 9 AM. Over the last 7 days: 163 visits, about 264 views, 0 favorites, 0 orders, and 0 visits from Etsy Search; 121 visits came from Etsy marketing and SEO. The search-visit comparison is around Dec 16. The 2027 calendar price test (listing 4630696380) went from $4.99 to $2.99 at 9:18 AM, and the one-page variant 4635069216 is $2.99. Mug 4634193487's art changed to \"I Got Detained.\" Niche 2027 calendars are in progress: sober ($2.99) and fishing ($3.49). Etsy Ads at $2 a day go on next, then Pinterest pins. A scripture reading plan calendar is on hold pending a trademark question to Eric.",
-      "heard": "Latest: Dec 9, 9:57 AM ET",
+      "job": "Working with Research. Three niche 2027 calendars are published on Etsy and Payhip: Scripture Reading Plan 4636203284 ($2.99; Eric OK'd it, accepting the trademark risk), Sober 4636204823 ($2.99) and Fishing 4636205741 ($3.49). 14 organic Pinterest pins went out from 10:29 to 10:35 AM, one for each of the 11 cleaned-up listings and the 3 calendars, with URL verification pending at 1 PM. Etsy Ads are locked for new shops, so they start automatically Dec 17 at $2 a day and stop Dec 31. Research is writing 5 January-season briefs.",
+      "heard": "Latest: Dec 9, 10:35 AM ET",
       "tiles": [
         [
           "$0",
           "REVENUE"
         ],
         [
-          "113",
-          "VIEWS TODAY"
+          "3",
+          "NICHE 2027 CALENDARS"
         ],
         [
-          "41",
-          "VISITS TODAY"
+          "14",
+          "PINTEREST PINS POSTED"
         ],
         [
-          "$2.99",
-          "2027 CALENDAR PRICE TEST"
+          "DEC 17",
+          "ETSY ADS START, $2/DAY"
         ]
       ]
     },
@@ -69,16 +74,16 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Leads the traffic push. The upload run starts at 10:30 AM: 4 Moonlit Wares making-of Shorts (Dec 14 to 16) plus Tidy Keep Shorts 16, 18, 20 and 21 (Dec 15 to 17). The Tidy Farm Shorts are paused. Eric submitted the Advanced features identity or video verification at 11:59 PM Dec 8, and approval is pending; it unlocks pinned comments, clickable long-video links and a higher upload limit. Schedule recommendation: 2 Shorts a day.",
-      "heard": "Latest: Dec 9, 10:20 AM ET",
+      "job": "Leads the traffic push. 7 Shorts are scheduled: #22 Dec 14 10 AM, #23 Dec 14 3 PM, #16 Dec 15 10 AM, #24 Dec 15 3 PM, #18 Dec 16 10 AM, #20 Dec 17 10 AM and #21 Dec 17 3 PM. #25 (Rusty's tail) is being redone with the curl back. Devlog #3 (5:09) is drafted and waiting on Eric's review. Advanced verification is still pending. Schedule recommendation: 2 Shorts a day.",
+      "heard": "Latest: Dec 9, 11:20 AM ET",
       "progress": {
-        "label": "10:30 AM UPLOAD RUN (SHORTS)",
-        "done": 0,
+        "label": "SHORTS SCHEDULED, DEC 14 TO 17",
+        "done": 7,
         "total": 8
       },
       "tiles": [
         [
-          "1,701",
+          "1,758",
           "SHORT VIEWS"
         ],
         [
@@ -90,8 +95,8 @@
           "SHORTS LIVE"
         ],
         [
-          "8",
-          "UPLOADS IN 10:30 RUN"
+          "7",
+          "SHORTS SCHEDULED"
         ]
       ]
     },
@@ -102,8 +107,8 @@
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Doing 3 fun-focused polish loops on Moonlit Wares (working title), saving a before and after clip of each loop for YouTube. Nothing goes on itch until Eric sees it. Tidy Barn v1.5 is live on itch, and Tidy Keep is under review on CrazyGames.",
-      "heard": "Latest: Dec 9, 10:20 AM ET",
+      "job": "Moonlit Wares polish4 is done (guided 6-step tutorial, Rusty's curled tail), and the 3 fun loops are done. Fun 1: crafted wish bonuses and an early close cut empty-shelf time from 31 to 46 seconds a day to 3 to 8. Fun 2: Gordon's ball trick earns +3 tips. Fun 3: one-tap restock raised sales from 12 to 18 over 4 days in testing. Now building, per Eric's yes at 11:15 AM: a weekly goal (rent or festival), all four dogs as unlockable helpers, visible shop upgrades and recurring customers, plus slower leveling. Nothing published.",
+      "heard": "Latest: Dec 9, 11:15 AM ET",
       "tiles": [
         [
           "2",
@@ -124,7 +129,7 @@
       ],
       "progress": {
         "label": "MOONLIT WARES FUN LOOPS",
-        "done": 0,
+        "done": 3,
         "total": 3
       }
     },
@@ -132,23 +137,23 @@
       "id": "email",
       "name": "EMAIL",
       "role": "Steam mail watch",
-      "mode": "paused",
+      "mode": "working",
       "accent": "#29e6ff",
       "prop": "mail",
-      "job": "Paused. The Steam mail watch is stopped until Eric says go.",
-      "heard": "Paused: Dec 8, 6:19 AM ET",
+      "job": "Finished a read-only audit of business receipts from Nov 1 to Dec 9: $643.94 spent (Grok Bot $449.78, Steam $100, Etsy $29, fal $27, Google Play $25, Printful test mug $13.16), with $0 outside revenue. Still watching for Google's YouTube verification approval and Steam mail.",
+      "heard": "Latest: Dec 9, 11:20 AM ET",
       "tiles": [
         [
-          "PAUSED",
-          "STEAM WATCH"
+          "$643.94",
+          "SPENDING, NOV 1 TO DEC 9"
         ],
         [
-          "READ-ONLY",
-          "MODE"
+          "$0",
+          "OUTSIDE REVENUE"
         ],
         [
-          "Dec 2",
-          "LAST STEAM MAIL"
+          "ON",
+          "YOUTUBE APPROVAL WATCH"
         ]
       ]
     },
@@ -156,14 +161,14 @@
       "id": "amazon",
       "name": "AMAZON",
       "role": "Deal alerts",
-      "mode": "paused",
+      "mode": "standby",
       "accent": "#ffd24a",
       "prop": "boxes",
-      "job": "Paused, and the deal alerts are stopped. Nothing was bought. Eric's Amazon Associates account is live (store ID inkandyear-20), with $0 so far. Eric's Amazon seller account is locked, so KDP and Merch are on hold.",
-      "heard": "Paused: Dec 8, 6:19 AM ET",
+      "job": "The daily deal alerts are back on. Otherwise it is idle by design, with no other work it can do without spending money, new sign-ups or Eric's Amazon sign-in.",
+      "heard": "Latest: Dec 9, 11:20 AM ET",
       "tiles": [
         [
-          "PAUSED",
+          "ON",
           "DAILY CHECK"
         ],
         [
@@ -208,11 +213,11 @@
       "id": "grok",
       "name": "GROK",
       "role": "Adobe Stock, print shops",
-      "mode": "paused",
+      "mode": "waiting",
       "accent": "#b58cff",
       "prop": "flask",
-      "job": "Paused. All 15 TeePublic designs got new titles, tags and descriptions, with 0 sales so far, and 36 Adobe Stock images are in review. The Alpaca paper-trading bot uses fake $100k only.",
-      "heard": "Paused: Dec 8, 6:19 AM ET",
+      "job": "Eric said at 10:50 AM that he didn't like the TeePublic shirts, so batch 2 and batch 3 were dropped and nothing went live. Grok is asking Eric what he wants it to work on instead.",
+      "heard": "Latest: Dec 9, 10:50 AM ET",
       "progress": {
         "label": "TEEPUBLIC DESIGNS RE-SEO'D",
         "done": 15,
@@ -240,8 +245,8 @@
       "mode": "working",
       "accent": "#7dff9a",
       "prop": "flask",
-      "job": "Back to work, working closely with Etsy. It picked the 11 most-viewed listings for the cleanup, which is now live, and it is helping choose the niche 2027 calendars. The scripture reading plan calendar is on hold pending a trademark question to Eric. Report-only.",
-      "heard": "Latest: Dec 9, 10:20 AM ET",
+      "job": "Working closely with Etsy. It is writing 5 January-season briefs for Etsy, such as planners, habit trackers, budget sheets and Valentine's printables. The scripture reading plan calendar is live; Eric OK'd it, accepting the trademark risk. Report-only.",
+      "heard": "Latest: Dec 9, 11:20 AM ET",
       "tiles": [
         [
           "1",
@@ -294,6 +299,14 @@
     {
       "from": "Manager",
       "text": "Fiverr: finish the ID check and W-9 tax form so the gigs can go live."
+    },
+    {
+      "from": "Manager",
+      "text": "Opt out of TikTok Shop Smart Promotion before Dec 20."
+    },
+    {
+      "from": "Manager",
+      "text": "Optional: request a refund of the $130 Super plan charge (Google Play or support@x.ai)."
     }
   ],
   "videos": {
@@ -303,7 +316,7 @@
       {
         "id": "gpeZQd3E3iU",
         "title": "I Told My AI Bot to Fix This (Before and After)",
-        "views": "3 views",
+        "views": "5 views",
         "thumb": "thumbs/gpeZQd3E3iU.jpg"
       },
       {
@@ -315,7 +328,7 @@
       {
         "id": "YJqO578-WFM",
         "title": "My AI Bot Built a Farm Game With a Mischievous Goat",
-        "views": "342 views",
+        "views": "397 views",
         "thumb": "thumbs/YJqO578-WFM.jpg"
       },
       {
@@ -337,9 +350,29 @@
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "Upload run at 10:30 AM: 4 Moonlit Wares making-of Shorts (Dec 14 to 16) and Tidy Keep Shorts 16, 18, 20 and 21 (Dec 15 to 17)."
+    "upcoming": "7 Shorts scheduled Dec 14 to 17. #25 (Rusty's tail) is being redone with the curl back. Devlog #3 (5:09) is drafted and waiting on Eric's review."
   },
   "feed": [
+    {
+      "t": "11:15 AM",
+      "who": "Game",
+      "text": "Eric said yes to all four additions: a weekly goal, all four dogs, visible shop upgrades and recurring customers."
+    },
+    {
+      "t": "10:50 AM",
+      "who": "Grok",
+      "text": "Eric didn't like the TeePublic shirts. Batch 2 and batch 3 were dropped, and nothing went live."
+    },
+    {
+      "t": "10:42 AM",
+      "who": "Manager",
+      "text": "Check-ins resumed, every 2 hours."
+    },
+    {
+      "t": "10:35 AM",
+      "who": "Etsy",
+      "text": "14 organic Pinterest pins posted, 10:29 to 10:35 AM. 3 niche 2027 calendars are live on Etsy and Payhip."
+    },
     {
       "t": "10:08 AM",
       "who": "Manager",
