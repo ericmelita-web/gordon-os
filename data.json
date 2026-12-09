@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 9, 2026 \u00b7 4:55 PM ET",
-  "asOfISO": "2026-12-09T21:55:00Z",
+  "asOfLabel": "Dec 9, 2026 · 6:02 PM ET",
+  "asOfISO": "2026-12-09T23:02:00Z",
   "topStats": [
     [
       "REVENUE",
@@ -10,17 +10,17 @@
     [
       "ETSY TODAY",
       "113",
-      "views \u00b7 41 visits (Eric, 9 AM)"
+      "views · 41 visits (Eric, 9 AM)"
     ],
     [
       "ETSY, 7 DAYS",
       "163",
-      "visits \u00b7 ~264 views \u00b7 1 order \u00b7 0 from Etsy Search"
+      "visits · ~264 views · 1 order · 0 from Etsy Search"
     ],
     [
       "SHORT VIEWS",
       "1,845",
-      "637 + 435 + 280 + 265 + 216 + 12 \u00b7 6 Shorts live"
+      "637 + 435 + 280 + 265 + 216 + 12 · 6 Shorts live"
     ],
     [
       "SUBSCRIBERS",
@@ -35,8 +35,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "Game finished the Tidy Keep v1.1.0 core build at 3:16 PM, well ahead of its 9 PM deadline: ads that stay family-safe, 15 Google Play achievements and icon A, signed and not uploaded. Tidy Keep v13.1 with the new Moonlit Wares ending line is now live on itch. Eric said yes to all the launch extras, due by about 3 PM tomorrow. Short views hold at 1,845, and InkAndYear's first sale is still $4.98.",
-    "next": "Next check-in: Dec 9, 5:00 PM ET"
+    "line": "Tidy Keep went live on Game Jolt at 4:12 PM. Newgrounds is published and being judged, CrazyGames is still in review, and Poki got its application at 4:01 PM. Grok finished the Tidy Keep store keyword pack (4:16 PM) and the trademark check (4:30 PM): both Tidy Keep and Moonlit Wares come out risky, with no direct conflict. Short views hold at 1,845, and InkAndYear's first sale is still $4.98.",
+    "next": "Next check-in: Dec 9, 7:00 PM ET"
   },
   "stations": [
     {
@@ -107,24 +107,24 @@
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "The Tidy Keep v1.1.0 core build finished at 3:16 PM, ahead of the 9 PM deadline (versionCode 10100): family-safe ads that only show after a finished run, 15 Google Play achievements with placeholder IDs, Gordon's \"See you in Moonlit Wares!\" ending and icon A. It's signed, all tests pass, and nothing is uploaded; Google's test ad IDs stay until Eric's AdMob setup. Tidy Keep v13.1 with the new ending line is live on itch. Eric said yes to all the extras: Remove ads ($2.99), the review prompt, leaderboards and cloud save, crash reports and the consent popup are due about 3 PM Dec 10, and the trailer by 10 AM. Screenshots, the feature graphic, the description and Eric's setup checklist come with the 9 PM report.",
-      "heard": "Latest: Dec 9, 3:16 PM ET",
+      "job": "Tidy Keep is live on Game Jolt as of 4:12 PM (free, All Ages, same v13.1 build as itch). Newgrounds is published and under judgment, CrazyGames is still in review, and the Poki application went in at 4:01 PM. GameDistribution needs Eric to sign up himself. The Galaxy Store build was in progress, with a full report due by 9 PM. The v1.1.0 core build (ads, 15 achievements, icon A) is signed and not uploaded.",
+      "heard": "Latest: Dec 9, 4:12 PM ET",
       "tiles": [
         [
-          "DONE",
-          "V1.1.0 CORE BUILD, 3:16 PM"
+          "LIVE",
+          "GAME JOLT, 4:12 PM"
         ],
         [
           "v13.1",
           "LIVE ON ITCH"
         ],
         [
-          "15",
-          "PLAY GAMES ACHIEVEMENTS"
+          "REVIEW",
+          "CRAZYGAMES, NEWGROUNDS"
         ],
         [
-          "DEC 10",
-          "EXTRAS DUE, ~3 PM"
+          "SENT",
+          "POKI, 4:01 PM"
         ]
       ],
       "progress": {
@@ -180,7 +180,7 @@
           "KDP BOOKS READY"
         ],
         [
-          "TVs \u00b7 Shark \u00b7 Ninja",
+          "TVs · Shark · Ninja",
           "WATCHING FOR"
         ]
       ]
@@ -216,8 +216,8 @@
       "mode": "working",
       "accent": "#b58cff",
       "prop": "flask",
-      "job": "The Moonlit Wares itch.io launch kit is ready and refreshed on add2. It is prep only, and nothing is on itch. A USPTO search found no close \"Moonlit Wares\" mark in games. Grok playtested add2 for 22 minutes and sent the top fixes to Game. Eric said at 12:10 PM to keep the AI art.",
-      "heard": "Latest: Dec 9, 12:28 PM ET",
+      "job": "The Tidy Keep store keyword pack is done (4:16 PM). Top title pick: \"Tidy Keep: Cozy Dungeon Sort.\" The trademark check is done (4:30 PM): Tidy Keep and Moonlit Wares both come out risky, with no direct conflict. USPTO has no TIDY KEEP mark, but the TIDY lead word is crowded with game marks. Nothing was filed, and Play Console wasn't touched.",
+      "heard": "Latest: Dec 9, 4:30 PM ET",
       "progress": {
         "label": "TEEPUBLIC DESIGNS RE-SEO'D",
         "done": 15,
@@ -225,16 +225,20 @@
       },
       "tiles": [
         [
+          "DONE",
+          "STORE KEYWORD PACK"
+        ],
+        [
+          "RISKY",
+          "TRADEMARK CHECK"
+        ],
+        [
           "15",
           "TEEPUBLIC DESIGNS"
         ],
         [
           "36",
           "ADOBE IN REVIEW"
-        ],
-        [
-          "$100K",
-          "PAPER TRADING (FAKE)"
         ]
       ]
     },
@@ -323,6 +327,10 @@
     {
       "from": "Game",
       "text": "Later: set up a Play payments profile (your bank and tax details) and create the $2.99 Remove ads product, so Tidy Keep's Remove ads purchase can go live."
+    },
+    {
+      "from": "Game",
+      "text": "Sign up for GameDistribution yourself. The sign-up's date-of-birth box won't take input on the bot's computer."
     }
   ],
   "videos": {
@@ -369,6 +377,31 @@
     "upcoming": "7 Shorts scheduled Dec 14 to 17. Shorts 31, 32 and 33 are rendered and queued for Dec 20 and 21. Devlog #3 (6:59) now includes the Moonlit Fair and is waiting on Eric's review."
   },
   "feed": [
+    {
+      "t": "4:30 PM",
+      "who": "Grok",
+      "text": "Trademark check done: Tidy Keep and Moonlit Wares are both risky, with no direct conflict. Nothing filed."
+    },
+    {
+      "t": "4:16 PM",
+      "who": "Grok",
+      "text": "Tidy Keep store keyword pack done. Top title pick: \"Tidy Keep: Cozy Dungeon Sort.\""
+    },
+    {
+      "t": "4:12 PM",
+      "who": "Game",
+      "text": "Tidy Keep is live on Game Jolt (free, All Ages, v13.1)."
+    },
+    {
+      "t": "4:05 PM",
+      "who": "Game",
+      "text": "Newgrounds is published and under judgment. CrazyGames is still in review. GameDistribution needs Eric to sign up."
+    },
+    {
+      "t": "4:01 PM",
+      "who": "Game",
+      "text": "Poki application submitted."
+    },
     {
       "t": "3:16 PM",
       "who": "Game",
@@ -502,7 +535,7 @@
     {
       "t": "11:42 AM",
       "who": "YouTube",
-      "text": "Audit done: \"I asked my AI bot\u2026\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
+      "text": "Audit done: \"I asked my AI bot…\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
     },
     {
       "t": "11:40 AM",
@@ -573,31 +606,6 @@
       "t": "10:00 AM",
       "who": "YouTube",
       "text": "The 10 AM Short, \"My AI Bot Built a Farm Game With a Mischievous Goat,\" went live on schedule."
-    },
-    {
-      "t": "6:19 AM",
-      "who": "Manager",
-      "text": "Eric: \"Tell bots to get to a place where they can pause.\" All bots reached a stopping point and paused."
-    },
-    {
-      "t": "5:01 AM",
-      "who": "Game",
-      "text": "Tidy Barn v1.5 is live on itch, with the tractor fix, softer vignette, smoother sky and hills, and the three.js MIT notice."
-    },
-    {
-      "t": "4:53 AM",
-      "who": "Manager",
-      "text": "Eric: \"Alright everyone take it easy.\" The overnight push is over, and the bots are at a light pace."
-    },
-    {
-      "t": "4:53 AM",
-      "who": "YouTube",
-      "text": "All 14 Shorts are scheduled for Dec 8 to 14. Devlog #2 is scheduled for Thu Dec 11 at 6 PM ET."
-    },
-    {
-      "t": "3:40 AM",
-      "who": "Etsy",
-      "text": "More overnight printables are live, including Valentine, Easter, St. Patrick's Day and 2027 calendar items."
     }
   ]
 }
