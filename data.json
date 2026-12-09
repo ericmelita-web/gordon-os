@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 9, 2026 · 4:04 PM ET",
-  "asOfISO": "2026-12-09T21:04:00Z",
+  "asOfLabel": "Dec 9, 2026 \u00b7 4:55 PM ET",
+  "asOfISO": "2026-12-09T21:55:00Z",
   "topStats": [
     [
       "REVENUE",
@@ -10,17 +10,17 @@
     [
       "ETSY TODAY",
       "113",
-      "views · 41 visits (Eric, 9 AM)"
+      "views \u00b7 41 visits (Eric, 9 AM)"
     ],
     [
       "ETSY, 7 DAYS",
       "163",
-      "visits · ~264 views · 1 order · 0 from Etsy Search"
+      "visits \u00b7 ~264 views \u00b7 1 order \u00b7 0 from Etsy Search"
     ],
     [
       "SHORT VIEWS",
       "1,845",
-      "637 + 435 + 280 + 265 + 216 + 12 · 6 Shorts live"
+      "637 + 435 + 280 + 265 + 216 + 12 \u00b7 6 Shorts live"
     ],
     [
       "SUBSCRIBERS",
@@ -180,7 +180,7 @@
           "KDP BOOKS READY"
         ],
         [
-          "TVs · Shark · Ninja",
+          "TVs \u00b7 Shark \u00b7 Ninja",
           "WATCHING FOR"
         ]
       ]
@@ -502,7 +502,7 @@
     {
       "t": "11:42 AM",
       "who": "YouTube",
-      "text": "Audit done: \"I asked my AI bot…\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
+      "text": "Audit done: \"I asked my AI bot\u2026\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
     },
     {
       "t": "11:40 AM",
