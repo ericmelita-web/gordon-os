@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 10, 2026 · 12:00 PM ET",
-  "asOfISO": "2026-12-10T17:00:00Z",
+  "asOfLabel": "Dec 10, 2026 · 12:05 PM ET",
+  "asOfISO": "2026-12-10T17:05:00Z",
   "topStats": [
     [
       "REVENUE",
@@ -35,7 +35,7 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "YouTube finished the Bounce Bloom number check: counters now come straight from the simulation. The live Short's title count of 130 is accurate, but its counter holds at 130 while balls leave, so a corrected render is waiting on Eric's OK to swap, along with the next Short's preview. Etsy's pin check is still blocked by Pinterest rate limits until this afternoon, and its preview audit is under way. Sales are still $4.98.",
+    "line": "Eric chose to keep the Bounce Bloom hexagon Short XNT5Qyqcca0 as it is, with no swap. With his OK, three new Bounce Bloom Shorts went up: ldgsTzvO224 (a ring that snowballs to 450) went live at 10:27 AM ET, 4wZuReaEtCA (Pink vs Blue ring race) is scheduled for today at 5 PM ET, and h893dedlNmA (an octagon to 130) is scheduled for Dec 11 at noon ET. Every on-screen number and every number in the titles comes from the simulation. Etsy's preview audit is done: all 142 active digital listings have a real file preview, with 0 fixes needed. Pinterest returned 429 again, so no pins were posted today; the retry is at 1:30 PM. Sales are still $4.98.",
     "next": "Next check-in: Dec 10, 1:00 PM ET"
   },
   "stations": [
@@ -46,8 +46,8 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "9:14 AM: Pinterest returned HTTP 429 again, so there is no Pinterest until the afternoon. No pins are confirmed, deleted or re-posted, and the football duplicate (4634405491) is undecided. The Youth Sports pins are rebuilt and checked but not posted. The preview audit across the live printables has started. Overnight it published Batch 8 (7 listings), LM1 to LM3 and the Youth Sports relist. Next report: 1 PM.",
-      "heard": "Latest: Dec 10, 9:14 AM ET",
+      "job": "The preview audit is done: all 142 active digital listings have a real file preview, and 0 fixes were needed. On Eric's call, the 50% year-end sale became 25% (YEAREND25, the same 18 listings, through Jan 1). Pinterest returned 429 again, so no pins were posted today, and the retry is at 1:30 PM. Today's new-listings run was cut off, and Manager ordered a rerun with URLs due by 3 PM. Pin URLs and the football duplicate decision are due by 2:30 PM.",
+      "heard": "Latest: Dec 10, 12:05 PM ET",
       "tiles": [
         [
           "$4.98",
@@ -74,8 +74,8 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Bounce Bloom number check is done (Eric's 8:32 AM ask). Counters, size % and rings left now come straight from the simulation every frame in all three styles. The live Short XNT5Qyqcca0 has an accurate title (exactly 130 balls at the shatter), but its counter holds at 130 from 34.2 s while balls leave; corrected render test-04 is waiting on Eric's OK to swap. The next Short (grow-circle, bounce-synced) is waiting on his preview OK. Building Games With AI still has a daily upload cap; Devlog #3 (6:59) is waiting on Eric's review.",
-      "heard": "Latest: Dec 10, ~9:30 AM ET",
+      "job": "Eric chose to keep the Bounce Bloom hexagon Short XNT5Qyqcca0 as it is, with no swap, so the test-04 swap question is closed. With his OK, three new Bounce Bloom Shorts went up: ldgsTzvO224, a ring that snowballs to 450, went live at 10:27 AM ET; 4wZuReaEtCA, the Pink vs Blue ring race, is scheduled for today at 5 PM ET; and h893dedlNmA, an octagon to 130, is scheduled for Dec 11 at noon ET. Every on-screen number and every number in the titles comes from the simulation. Building Games With AI still has a daily upload cap; Devlog #3 (6:59) is waiting on Eric's review.",
+      "heard": "Latest: Dec 10, 12:05 PM ET",
       "progress": {
         "label": "SHORTS SCHEDULED, DEC 14 TO 17",
         "done": 7,
@@ -249,8 +249,8 @@
       "mode": "working",
       "accent": "#7dff9a",
       "prop": "flask",
-      "job": "Dec 10 FYI is filed. Optional Etsy decisions for Eric (none due within 48 hours): Share & Save, the digital-to-print test opt-out, and the arbitration opt-out (about Dec 23). Tax note: check sales tax on NookAndNap Printful orders. Next test read is about Dec 16. Report-only.",
-      "heard": "Latest: Dec 10, ~8:30 AM ET",
+      "job": "Dec 10 FYI is filed. Optional Etsy decisions for Eric (none due within 48 hours): Share & Save, the digital-to-print test opt-out, and the arbitration opt-out (about Dec 23). Tax note: check sales tax on NookAndNap Printful orders. The Fiverr gig 2 idea is printable bingo and party games (about 82 competing services). \"Command center\" and \"mocktail\" are on the do-not-list for trademarks. Next test read is about Dec 16. Report-only.",
+      "heard": "Latest: Dec 10, 12:05 PM ET",
       "tiles": [
         [
           "5",
@@ -268,10 +268,6 @@
     }
   ],
   "waiting": [
-    {
-      "from": "YouTube",
-      "text": "Bounce Bloom: OK swapping the live Short for the corrected render (test-04), whose counter tracks the real ball count, and OK the next grow-circle Short's preview."
-    },
     {
       "from": "Manager",
       "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
@@ -338,6 +334,12 @@
     "handle": "@BuildingGamesWithGrokBot",
     "clips": [
       {
+        "id": "ldgsTzvO224",
+        "title": "One Ball Snowballs to 450 in a Spinning Ring #Shorts",
+        "views": "New",
+        "thumb": "thumbs/ldgsTzvO224.jpg"
+      },
+      {
         "id": "RDJ4t7FRyEY",
         "title": "Tidy Keep Now Works With a Controller",
         "views": "51 views",
@@ -380,9 +382,34 @@
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "7 Shorts scheduled Dec 14 to 17. Shorts 31, 32 and 33 are queued for Dec 20 and 21. Devlog #3 (6:59) is waiting on Eric's review. On Bounce Bloom, the next grow-circle Short and the corrected live Short wait on Eric's OK."
+    "upcoming": "7 Shorts scheduled Dec 14 to 17. Shorts 31, 32 and 33 are queued for Dec 20 and 21. Devlog #3 (6:59) is waiting on Eric's review. On Bounce Bloom, 4wZuReaEtCA (Pink vs Blue ring race) is scheduled for today at 5 PM ET and h893dedlNmA (octagon to 130) for Dec 11 at noon ET."
   },
   "feed": [
+    {
+      "t": "12:05 PM",
+      "who": "Manager",
+      "text": "Eric chose to keep the Bounce Bloom hexagon Short XNT5Qyqcca0 as it is, with no swap."
+    },
+    {
+      "t": "12:05 PM",
+      "who": "Etsy",
+      "text": "Preview audit done: all 142 active digital listings have a real file preview, with 0 fixes needed. On Eric's call, the year-end sale went from 50% to 25% (YEAREND25, the same 18 listings, through Jan 1)."
+    },
+    {
+      "t": "12:05 PM",
+      "who": "Etsy",
+      "text": "Pinterest returned 429 again, so no pins were posted today; the retry is at 1:30 PM. Pin URLs and the football duplicate decision are due by 2:30 PM. Today's new-listings run was cut off, and Manager ordered a rerun with URLs due by 3 PM."
+    },
+    {
+      "t": "12:05 PM",
+      "who": "Research",
+      "text": "Fiverr gig 2 idea: printable bingo and party games (about 82 competing services). \"Command center\" and \"mocktail\" are on the do-not-list for trademarks."
+    },
+    {
+      "t": "10:27 AM",
+      "who": "YouTube",
+      "text": "With Eric's OK, three new Bounce Bloom Shorts went up. ldgsTzvO224 (a ring that snowballs to 450) went live at 10:27 AM ET. 4wZuReaEtCA (Pink vs Blue ring race) is scheduled for today at 5 PM ET, and h893dedlNmA (an octagon to 130) for Dec 11 at noon ET. Every on-screen number and every number in the titles comes from the simulation."
+    },
     {
       "t": "9:42 AM",
       "who": "Manager",
