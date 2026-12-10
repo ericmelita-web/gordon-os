@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 9, 2026 · 10:01 PM ET",
-  "asOfISO": "2026-12-10T03:01:00Z",
+  "asOfLabel": "Dec 10, 2026 · 8:05 AM ET",
+  "asOfISO": "2026-12-10T13:05:00Z",
   "topStats": [
     [
       "REVENUE",
@@ -19,13 +19,13 @@
     ],
     [
       "SHORT VIEWS",
-      "1,912",
-      "639 + 485 + 281 + 274 + 216 + 17 · 6 Shorts live"
+      "2,002",
+      "643 + 504 + 281 + 279 + 216 + 51 + 28 · 7 Shorts live"
     ],
     [
       "SUBSCRIBERS",
-      "2",
-      "Building Games With AI"
+      "4",
+      "Building Games With AI · Bounce Bloom also has 4"
     ],
     [
       "SPENDING",
@@ -35,8 +35,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "Short views are up to 1,912 across 6 live Shorts, with 2 subscribers. Game fixed the double-tap crafting bug, and Eric queued eight new Moonlit Wares ideas for after the reset. Pinterest is still rate-limiting Etsy's pin check, so the retry is at 9 AM. InkAndYear's first sale is still $4.98.",
-    "next": "Next check-in: Dec 10, 8:00 AM ET"
+    "line": "Short views are up to 2,002 across 7 live Shorts, with 4 subscribers. The new Bounce Bloom channel is live with its first Short, and YouTube is rendering six more for Dec 11 to 16. The AdMob privacy message for Tidy Keep is published, and Eric opted out of TikTok Smart Promotion. The upload cap stays until advanced features unlock. InkAndYear's first sale is still $4.98.",
+    "next": "Next check-in: Dec 10, 10:00 AM ET"
   },
   "stations": [
     {
@@ -70,12 +70,12 @@
     {
       "id": "youtube",
       "name": "YOUTUBE",
-      "role": "Building Games With AI",
+      "role": "Building Games With AI, Bounce Bloom",
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "The 4:30 PM upload run scheduled 3 of the 11 Shorts, then hit YouTube's daily upload limit. Studio offers a one-time verification or a 24-hour wait. Verify was not clicked, since it's an account step for Eric. The other 8 aren't due until Dec 19 and will upload on their own once the limit clears. Devlog #3 (6:59) is waiting on Eric's review.",
-      "heard": "Latest: Dec 9, 6:04 PM ET",
+      "job": "New channel Bounce Bloom (@BounceBloomSim) is live, with code-generated bouncing-ball physics Shorts. Its first public Short is \"One Ball Becomes 130 in a Spinning Hexagon\" (17 views), and six more for Dec 11 to 16 are rendering for Eric's OK, then one a day at 12 PM ET. Building Games With AI still has a daily upload cap: advanced features aren't on, and only the channel owner can do the ID check. Devlog #3 (6:59) is waiting on Eric's review.",
+      "heard": "Latest: Dec 10, 7:39 AM ET",
       "progress": {
         "label": "SHORTS SCHEDULED, DEC 14 TO 17",
         "done": 7,
@@ -83,20 +83,20 @@
       },
       "tiles": [
         [
-          "1,912",
+          "2,002",
           "SHORT VIEWS"
         ],
         [
-          "2",
+          "4",
           "SUBSCRIBERS"
         ],
         [
-          "6",
+          "7",
           "SHORTS LIVE"
         ],
         [
-          "7",
-          "SHORTS SCHEDULED"
+          "LIVE",
+          "BOUNCE BLOOM"
         ]
       ]
     },
@@ -274,7 +274,11 @@
     },
     {
       "from": "YouTube",
-      "text": "YouTube Advanced features: approval is confirmed by email (12:26 PM). If Studio still shows Eligible tonight, check Feature eligibility while signed in as the channel owner."
+      "text": "Advanced features are still off on Building Games With AI, which is likely why uploads are capped. You're a manager there, not the owner, so the owner account must do the ID check or make you primary owner. Otherwise it unlocks with channel history."
+    },
+    {
+      "from": "Manager",
+      "text": "Bounce Bloom: verify the channel's phone number. Manager can hand you the screen so you can enter your number and the code."
     },
     {
       "from": "YouTube",
@@ -306,19 +310,11 @@
     },
     {
       "from": "Manager",
-      "text": "Opt out of TikTok Shop Smart Promotion before Dec 20."
-    },
-    {
-      "from": "Manager",
       "text": "Optional: request a refund of the $130 Super plan charge (Google Play or support@x.ai)."
     },
     {
       "from": "YouTube",
       "text": "Review Devlog #3 (6:59). It stays unuploaded until you OK it."
-    },
-    {
-      "from": "Game",
-      "text": "Create the AdMob account for Tidy Keep (sign-up, payment and tax are yours), add the app as child-directed, and send Game the App ID and ad unit IDs. The v1.1.0 build uses Google's test ad IDs until then."
     },
     {
       "from": "Game",
@@ -331,6 +327,10 @@
     {
       "from": "Game",
       "text": "Sign up for GameDistribution yourself. The sign-up's date-of-birth box won't take input on the bot's computer."
+    },
+    {
+      "from": "Manager",
+      "text": "AdMob shows \"Payments issue – Action required\" for your AdSense payments account (likely tax or address details). The Tidy Keep privacy message is already published."
     }
   ],
   "videos": {
@@ -338,21 +338,27 @@
     "handle": "@BuildingGamesWithGrokBot",
     "clips": [
       {
+        "id": "RDJ4t7FRyEY",
+        "title": "Tidy Keep Now Works With a Controller",
+        "views": "51 views",
+        "thumb": "thumbs/RDJ4t7FRyEY.jpg"
+      },
+      {
         "id": "gpeZQd3E3iU",
         "title": "I Told My AI Bot to Fix This (Before and After)",
-        "views": "17 views",
+        "views": "28 views",
         "thumb": "thumbs/gpeZQd3E3iU.jpg"
       },
       {
         "id": "rSYDXU33gpI",
         "title": "Can You Beat My AI-Built Game? The Golden Gordon Secret",
-        "views": "274 views",
+        "views": "279 views",
         "thumb": "thumbs/rSYDXU33gpI.jpg"
       },
       {
         "id": "YJqO578-WFM",
         "title": "My AI Bot Built a Farm Game With a Mischievous Goat",
-        "views": "485 views",
+        "views": "504 views",
         "thumb": "thumbs/YJqO578-WFM.jpg"
       },
       {
@@ -364,7 +370,7 @@
       {
         "id": "ptnBZ9sbs1k",
         "title": "I Asked My Grok Bot to Build a Farm Game",
-        "views": "639 views",
+        "views": "643 views",
         "thumb": "thumbs/ptnBZ9sbs1k.jpg"
       },
       {
@@ -374,9 +380,44 @@
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "7 Shorts scheduled Dec 14 to 17. Shorts 31, 32 and 33 are rendered and queued for Dec 20 and 21. Devlog #3 (6:59) now includes the Moonlit Fair and is waiting on Eric's review."
+    "upcoming": "7 Shorts scheduled Dec 14 to 17. Shorts 31, 32 and 33 are queued for Dec 20 and 21. Devlog #3 (6:59) is waiting on Eric's review. On Bounce Bloom, six Shorts for Dec 11 to 16 are rendering."
   },
   "feed": [
+    {
+      "t": "8:05 AM",
+      "who": "Manager",
+      "text": "Public YouTube counts: Short views are up to 2,002 across 7 live Shorts (643 + 504 + 281 + 279 + 216 + 51 + 28). Subscribers: 4."
+    },
+    {
+      "t": "7:54 AM",
+      "who": "Manager",
+      "text": "Advanced features are off on both channels, which likely causes the upload cap. Only the owner can do the ID check on Building Games With AI."
+    },
+    {
+      "t": "7:39 AM",
+      "who": "YouTube",
+      "text": "Bounce Bloom's first Short is public. Six more for Dec 11 to 16 are rendering."
+    },
+    {
+      "t": "6:15 AM",
+      "who": "YouTube",
+      "text": "Bounce Bloom channel made, with a code-built physics generator: 3 setups, new colors, notes and motion every day."
+    },
+    {
+      "t": "5:54 AM",
+      "who": "Manager",
+      "text": "Eric approved a new Shorts channel of satisfying bouncing-ball physics videos."
+    },
+    {
+      "t": "3:23 AM",
+      "who": "Manager",
+      "text": "AdMob privacy message for Tidy Keep published, with a \"Do not consent\" option for players in Europe."
+    },
+    {
+      "t": "3:04 AM",
+      "who": "Manager",
+      "text": "Eric opted out of TikTok Shop Smart Promotion, so no fee after Dec 20."
+    },
     {
       "t": "10:01 PM",
       "who": "Manager",
