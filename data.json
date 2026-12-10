@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 10, 2026 \u00b7 9:00 AM ET",
-  "asOfISO": "2026-12-10T14:00:00Z",
+  "asOfLabel": "Dec 10, 2026 · 10:00 AM ET",
+  "asOfISO": "2026-12-10T15:00:00Z",
   "topStats": [
     [
       "REVENUE",
@@ -10,22 +10,22 @@
     [
       "ETSY TODAY",
       "113",
-      "views \u00b7 41 visits (Eric, 9 AM)"
+      "views · 41 visits (Eric, 9 AM)"
     ],
     [
       "ETSY, 7 DAYS",
       "163",
-      "visits \u00b7 ~264 views \u00b7 1 order \u00b7 0 from Etsy Search"
+      "visits · ~264 views · 1 order · 0 from Etsy Search"
     ],
     [
       "SHORT VIEWS",
       "2,002",
-      "643 + 504 + 281 + 279 + 216 + 51 + 28 \u00b7 7 Shorts live"
+      "643 + 504 + 281 + 279 + 216 + 51 + 28 · 7 Shorts live"
     ],
     [
       "SUBSCRIBERS",
       "4",
-      "Building Games With AI \u00b7 Bounce Bloom also has 4"
+      "Building Games With AI · Bounce Bloom also has 4"
     ],
     [
       "SPENDING",
@@ -35,8 +35,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "Short views are up to 2,002 across 7 live Shorts, with 4 subscribers. Eric told YouTube the on-screen counters and any numbers in Bounce Bloom titles and captions must match the real ball count; YouTube is re-checking the live Short and the paused batch. Etsy confirmed your taxpayer info is verified, with nothing to do there. InkAndYear's first sale is still $4.98.",
-    "next": "Next check-in: Dec 10, 10:00 AM ET"
+    "line": "YouTube finished the Bounce Bloom number check: counters now come straight from the simulation. The live Short's title count of 130 is accurate, but its counter holds at 130 while balls leave, so a corrected render is waiting on Eric's OK to swap, along with the next Short's preview. Etsy's pin check is still blocked by Pinterest rate limits until this afternoon, and its preview audit is under way. Sales are still $4.98.",
+    "next": "Next check-in: Dec 10, 11:00 AM ET"
   },
   "stations": [
     {
@@ -46,8 +46,8 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "8 PM check: Pinterest is still rate-limiting reads, so 0 of today's 29 pins are confirmed yet. Nothing was deleted or re-posted, and the football duplicate check is still open. The Etsy audit is clean: all 132 printables carry the AI-generator disclosure and have 5 to 8 photos each. Next: retry the pins at 9 AM, check each printable's images for a real file preview, and report by 1 PM.",
-      "heard": "Latest: Dec 9, 8:18 PM ET",
+      "job": "9:14 AM: Pinterest returned HTTP 429 again, so there is no Pinterest until the afternoon. No pins are confirmed, deleted or re-posted, and the football duplicate (4634405491) is undecided. The Youth Sports pins are rebuilt and checked but not posted. The preview audit across the live printables has started. Overnight it published Batch 8 (7 listings), LM1 to LM3 and the Youth Sports relist. Next report: 1 PM.",
+      "heard": "Latest: Dec 10, 9:14 AM ET",
       "tiles": [
         [
           "$4.98",
@@ -74,8 +74,8 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "New channel Bounce Bloom (@BounceBloomSim) is live, with code-generated bouncing-ball physics Shorts. Its first public Short is \"One Ball Becomes 130 in a Spinning Hexagon\" (17 views), and six more for Dec 11 to 16 are rendering for Eric's OK, then one a day at 12 PM ET. Building Games With AI still has a daily upload cap: advanced features aren't on, and only the channel owner can do the ID check. Devlog #3 (6:59) is waiting on Eric's review. Eric asked that every on-screen counter and number match the real simulation; YouTube is re-checking the live Short and the paused batch and will ask before swapping anything live.",
-      "heard": "Latest: Dec 10, 7:39 AM ET",
+      "job": "Bounce Bloom number check is done (Eric's 8:32 AM ask). Counters, size % and rings left now come straight from the simulation every frame in all three styles. The live Short XNT5Qyqcca0 has an accurate title (exactly 130 balls at the shatter), but its counter holds at 130 from 34.2 s while balls leave; corrected render test-04 is waiting on Eric's OK to swap. The next Short (grow-circle, bounce-synced) is waiting on his preview OK. Building Games With AI still has a daily upload cap; Devlog #3 (6:59) is waiting on Eric's review.",
+      "heard": "Latest: Dec 10, ~9:30 AM ET",
       "progress": {
         "label": "SHORTS SCHEDULED, DEC 14 TO 17",
         "done": 7,
@@ -107,8 +107,8 @@
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "9 PM report: Tidy Keep is live on Game Jolt, Newgrounds is under judgment, CrazyGames is in review, and Poki has the application. GameDistribution and the Galaxy Store (paused by Eric at 6:24 PM) need Eric to sign up himself. Game fixed the double-tap crafting bug (17 new tests, all passing) and is putting the build on Eric's private itch page. Eight new Moonlit Wares ideas are queued for after the usage reset.",
-      "heard": "Latest: Dec 9, 9:09 PM ET",
+      "job": "Tidy Keep 1.1.0 went to Google Play internal testing at 3 AM, with real AdMob ads, Play Games achievements, leaderboards, cloud saves and the $2.99 Remove ads item (switched off). The closed-test tester change to PrimeTestLab is still waiting on Google's approval. It's live on itch (v13) and Game Jolt, waiting on votes at Newgrounds, in review at CrazyGames, and Poki has the application.",
+      "heard": "Latest: Dec 10, 3:00 AM ET",
       "tiles": [
         [
           "LIVE",
@@ -180,7 +180,7 @@
           "KDP BOOKS READY"
         ],
         [
-          "TVs \u00b7 Shark \u00b7 Ninja",
+          "TVs · Shark · Ninja",
           "WATCHING FOR"
         ]
       ]
@@ -249,8 +249,8 @@
       "mode": "working",
       "accent": "#7dff9a",
       "prop": "flask",
-      "job": "The Dec 9 digest is filed with the afternoon Etsy stats. The $2.99 calendar test, the niche calendars and the January five are too new to judge, so the read is planned for about Dec 16. The paycheck planners had 0 views today. New marketplaces such as Gamealia stay on hold under Eric's no-new-stores rule. Report-only.",
-      "heard": "Latest: Dec 9, 1:39 PM ET",
+      "job": "Dec 10 FYI is filed. Optional Etsy decisions for Eric (none due within 48 hours): Share & Save, the digital-to-print test opt-out, and the arbitration opt-out (about Dec 23). Tax note: check sales tax on NookAndNap Printful orders. Next test read is about Dec 16. Report-only.",
+      "heard": "Latest: Dec 10, ~8:30 AM ET",
       "tiles": [
         [
           "5",
@@ -269,16 +269,16 @@
   ],
   "waiting": [
     {
+      "from": "YouTube",
+      "text": "Bounce Bloom: OK swapping the live Short for the corrected render (test-04), whose counter tracks the real ball count, and OK the next grow-circle Short's preview."
+    },
+    {
       "from": "Manager",
       "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
     },
     {
       "from": "YouTube",
       "text": "Advanced features are still off on Building Games With AI, which is likely why uploads are capped. You're a manager there, not the owner, so the owner account must do the ID check or make you primary owner. Otherwise it unlocks with channel history."
-    },
-    {
-      "from": "Manager",
-      "text": "Bounce Bloom: verify the channel's phone number. Manager can hand you the screen so you can enter your number and the code."
     },
     {
       "from": "YouTube",
@@ -330,7 +330,7 @@
     },
     {
       "from": "Manager",
-      "text": "AdMob shows \"Payments issue \u2013 Action required\" for your AdSense payments account (likely tax or address details). The Tidy Keep privacy message is already published."
+      "text": "AdMob shows \"Payments issue – Action required\" for your AdSense payments account (likely tax or address details). The Tidy Keep privacy message is already published."
     }
   ],
   "videos": {
@@ -380,9 +380,29 @@
         "thumb": "thumbs/2vCdMM12DCk.jpg"
       }
     ],
-    "upcoming": "7 Shorts scheduled Dec 14 to 17. Shorts 31, 32 and 33 are queued for Dec 20 and 21. Devlog #3 (6:59) is waiting on Eric's review. On Bounce Bloom, six Shorts for Dec 11 to 16 are rendering."
+    "upcoming": "7 Shorts scheduled Dec 14 to 17. Shorts 31, 32 and 33 are queued for Dec 20 and 21. Devlog #3 (6:59) is waiting on Eric's review. On Bounce Bloom, the next grow-circle Short and the corrected live Short wait on Eric's OK."
   },
   "feed": [
+    {
+      "t": "9:42 AM",
+      "who": "Manager",
+      "text": "Tidy Keep 1.1.0 is in Google Play internal testing; the closed-test tester change is still waiting on Google."
+    },
+    {
+      "t": "9:30 AM",
+      "who": "YouTube",
+      "text": "Bounce Bloom number check done: counters now come straight from the simulation. Corrected render test-04 for the live Short waits on Eric's OK."
+    },
+    {
+      "t": "9:14 AM",
+      "who": "Etsy",
+      "text": "Pinterest returned 429 again, so pins wait until the afternoon. Preview audit of the live printables started; next report 1 PM."
+    },
+    {
+      "t": "8:35 AM",
+      "who": "Manager",
+      "text": "Bounce Bloom phone verification skipped: Eric's number already covers two accounts this year, and Shorts don't need it."
+    },
     {
       "t": "8:32 AM",
       "who": "Manager",
@@ -606,7 +626,7 @@
     {
       "t": "11:42 AM",
       "who": "YouTube",
-      "text": "Audit done: \"I asked my AI bot\u2026\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
+      "text": "Audit done: \"I asked my AI bot…\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
     },
     {
       "t": "11:40 AM",
