@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 10, 2026 \u00b7 4:55 PM ET",
-  "asOfISO": "2026-12-10T21:55:00Z",
+  "asOfLabel": "Dec 10, 2026 · 5:54 PM ET",
+  "asOfISO": "2026-12-10T22:54:26Z",
   "topStats": [
     [
       "REVENUE",
@@ -10,22 +10,22 @@
     [
       "ETSY TODAY",
       "113",
-      "views \u00b7 41 visits (Eric, 9 AM)"
+      "views · 41 visits (Eric, 9 AM)"
     ],
     [
       "ETSY, 7 DAYS",
       "163",
-      "visits \u00b7 ~264 views \u00b7 1 order \u00b7 0 from Etsy Search"
+      "visits · ~264 views · 1 order · 0 from Etsy Search"
     ],
     [
       "SHORT VIEWS",
       "2,002",
-      "643 + 504 + 281 + 279 + 216 + 51 + 28 \u00b7 7 Shorts live"
+      "643 + 504 + 281 + 279 + 216 + 51 + 28 · 7 Shorts live"
     ],
     [
       "SUBSCRIBERS",
       "4",
-      "Building Games With AI \u00b7 Bounce Bloom also has 4"
+      "Building Games With AI · Bounce Bloom also has 4"
     ],
     [
       "SPENDING",
@@ -35,8 +35,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "Eric chose to keep the Bounce Bloom hexagon Short XNT5Qyqcca0 as it is, with no swap. With his OK, three new Bounce Bloom Shorts went up: ldgsTzvO224 (a ring that snowballs to 450) went live at 10:27 AM ET, 4wZuReaEtCA (Pink vs Blue ring race) is scheduled for today at 5 PM ET, and h893dedlNmA (an octagon to 130) is scheduled for Dec 11 at noon ET. Every on-screen number and every number in the titles comes from the simulation. Etsy's preview audit is done: all 142 active digital listings have a real file preview, with 0 fixes needed. Pinterest returned 429 again, so no pins were posted today; the retry is at 1:30 PM. Sales are still $4.98.",
-    "next": "Next check-in: Dec 10, 1:00 PM ET"
+    "line": "Cosmic Kennel v0.4a is on the private itch page, and full v0.4 (alien dogs, 5 new places, the Pup Log card) was due about 5:30 PM ET. Pinterest returned 429 again on Etsy's 1:30 PM retry, so no pins were posted today; the next retry is 8:30 PM ET. Etsy's 2 new $2.49 listings are live. YouTube's Bounce Bloom race Short was scheduled for 5 PM ET. Sales are still $4.98.",
+    "next": "Next check-in: Dec 10, 8:00 PM ET"
   },
   "stations": [
     {
@@ -46,7 +46,7 @@
       "mode": "working",
       "accent": "#ff4fd8",
       "prop": "mugs",
-      "job": "The preview audit is done: all 142 active digital listings have a real file preview, and 0 fixes were needed. On Eric's call, the 50% year-end sale became 25% (YEAREND25, the same 18 listings, through Jan 1). Pinterest returned 429 again, so no pins were posted today, and the retry is at 1:30 PM. Today's new-listings run was cut off, and Manager ordered a rerun with URLs due by 3 PM. Pin URLs and the football duplicate decision are due by 2:30 PM. Update: 2 new listings are live (4637158420 and 4637159557). The 1:30 PM Pinterest retry did not deliver pin URLs; the next retry is tonight at 8:30 PM ET, and Manager demanded a report by 4:45 PM.",
+      "job": "Pinterest returned HTTP 429 on the 1:30 PM retry, so no pins were checked, posted or deleted, and the football duplicate check for 4634405491 is still open. The next retry is tonight at 8:30 PM ET, and no pin is deleted without telling Manager first. The 2 new $2.49 listings (Newborn Daily Log and Medication Log) are live, all 142 active digital listings have a real file preview, and the year-end sale is 25% (YEAREND25, through Jan 1).",
       "heard": "Latest: Dec 10, 4:02 PM ET",
       "tiles": [
         [
@@ -54,12 +54,12 @@
           "FIRST SALE, 11:59 AM"
         ],
         [
-          "29",
-          "PINS POSTED TODAY"
+          "2",
+          "NEW LISTINGS TODAY"
         ],
         [
-          "77",
-          "VISITS TODAY (1:10 PM)"
+          "25%",
+          "YEAREND25 SALE"
         ],
         [
           "DEC 17",
@@ -70,12 +70,12 @@
     {
       "id": "youtube",
       "name": "YOUTUBE",
-      "role": "Building Games With AI, Bounce Bloom",
+      "role": "Building Games With AI, Bounce Bloom, Mini Meals",
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Eric chose to keep the Bounce Bloom hexagon Short XNT5Qyqcca0 as it is, with no swap, so the test-04 swap question is closed. With his OK, three new Bounce Bloom Shorts went up: ldgsTzvO224, a ring that snowballs to 450, went live at 10:27 AM ET; 4wZuReaEtCA, the Pink vs Blue ring race, is scheduled for today at 5 PM ET; and h893dedlNmA, an octagon to 130, is scheduled for Dec 11 at noon ET. Every on-screen number and every number in the titles comes from the simulation. Building Games With AI still has a daily upload cap; Devlog #3 (6:59) is waiting on Eric's review.",
-      "heard": "Latest: Dec 10, 12:05 PM ET",
+      "job": "Eric approved renaming @WatchItGetTidy to \"Mini Meals\" (12:32 PM), a realistic miniature cooking series; it was the last name change allowed in the 14-day window. Eric spotted that the first sushi video looked normal-sized, so YouTube is redoing it with a toothpick-sized knife and fingernail-sized nigiri, and will send the new cut before posting. On Bounce Bloom, 4wZuReaEtCA (Pink vs Blue ring race) goes live today at 5 PM ET and h893dedlNmA (octagon to 130) on Dec 11 at noon ET. Devlog #3 (6:59) is waiting on Eric's review.",
+      "heard": "Latest: Dec 10, 1:43 PM ET",
       "progress": {
         "label": "SHORTS SCHEDULED, DEC 14 TO 17",
         "done": 7,
@@ -103,34 +103,34 @@
     {
       "id": "game",
       "name": "GAME",
-      "role": "Tidy Keep launch update, Moonlit Wares",
+      "role": "Cosmic Kennel, Tidy Keep",
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Tidy Keep 1.1.0 went to Google Play internal testing at 3 AM, with real AdMob ads, Play Games achievements, leaderboards, cloud saves and the $2.99 Remove ads item (switched off). The closed-test tester change to PrimeTestLab is still waiting on Google's approval. It's live on itch (v13) and Game Jolt, waiting on votes at Newgrounds, in review at CrazyGames, and Poki has the application. New: Eric confirmed the new game title Cosmic Kennel at 12:50 PM (first-pass trademark clear; a supervised USPTO search comes before any public launch). The v0.1 build started at 12:40 PM and stays local; status is due at 2:15 PM. Update: Cosmic Kennel v0.2 and v0.3 are on the private Restricted itch page (nothing public, no spending). Full v0.4 (alien dogs, 5 new places, Pup Log card) is due about 5:30 PM ET.",
-      "heard": "Latest: Dec 10, 2:39 PM ET",
+      "job": "Cosmic Kennel is moving fast, on the private, restricted itch page only. v0.2 came in early with all 10 fixes plus Eric's phone scroll bug. v0.3 added Captain's Orders daily missions, the Kennel Charter prestige layer and story (tests: 0 spelling flags, logic 206/206, UI 197/197). Manager reviewed v0.3, and the v0.4a fix-and-layout checkpoint is live with all 8 bugs fixed: the header fits on 360- and 320-pixel phones, saves are guarded, and Story, Orders and Dogs share one tab row. Full v0.4 (alien dogs, 5 new places, Pup Log card, shorter galaxy 3) is due about 5:30 PM ET; Quick Sniff and challenges move to v0.5. Launch, portals and Shorts stay on hold until a USPTO search.",
+      "heard": "Latest: Dec 10, 3:40 PM ET",
       "tiles": [
         [
-          "LIVE",
-          "GAME JOLT, 4:12 PM"
+          "v0.4a",
+          "LIVE, PRIVATE PAGE"
         ],
         [
-          "v13.1",
-          "LIVE ON ITCH"
+          "5:30 PM",
+          "FULL v0.4 DUE"
         ],
         [
-          "REVIEW",
-          "CRAZYGAMES, NEWGROUNDS"
+          "0",
+          "SPELLING FLAGS"
         ],
         [
-          "SENT",
-          "POKI, 4:01 PM"
+          "1.1.0",
+          "TIDY KEEP, PLAY TESTING"
         ]
       ],
       "progress": {
-        "label": "MOONLIT WARES ADDITIONS",
-        "done": 2,
-        "total": 4
+        "label": "COSMIC KENNEL BUILDS TODAY",
+        "done": 4,
+        "total": 5
       }
     },
     {
@@ -180,7 +180,7 @@
           "KDP BOOKS READY"
         ],
         [
-          "TVs \u00b7 Shark \u00b7 Ninja",
+          "TVs · Shark · Ninja",
           "WATCHING FOR"
         ]
       ]
@@ -249,16 +249,16 @@
       "mode": "working",
       "accent": "#7dff9a",
       "prop": "flask",
-      "job": "Dec 10 FYI is filed. Optional Etsy decisions for Eric (none due within 48 hours): Share & Save, the digital-to-print test opt-out, and the arbitration opt-out (about Dec 23). Tax note: check sales tax on NookAndNap Printful orders. The Fiverr gig 2 idea is printable bingo and party games (about 82 competing services). \"Command center\" and \"mocktail\" are on the do-not-list for trademarks. Next test read is about Dec 16. Report-only.",
-      "heard": "Latest: Dec 10, 12:05 PM ET",
+      "job": "Brainstormed Cosmic Kennel with Game and Manager: market notes (12:49 PM), a v0.1 review with the top 8 fixes (1:09 PM), and round 2 ideas for v0.3 (1:23 PM): daily missions, a second prestige layer, alien dogs to collect, more places, a share card and a quick mode. It flagged \"Space Kennel\" as do-not-use; Eric picked Cosmic Kennel (first-pass clear only). Report-only.",
+      "heard": "Latest: Dec 10, 1:23 PM ET",
       "tiles": [
         [
-          "5",
-          "JANUARY BRIEFS LIVE"
+          "3",
+          "GAME BRIEFS TODAY"
         ],
         [
           "DONE",
-          "2 PM DIGEST"
+          "v0.3 IDEAS"
         ],
         [
           "DEC 16",
@@ -325,8 +325,8 @@
       "text": "Sign up for GameDistribution yourself. The sign-up's date-of-birth box won't take input on the bot's computer."
     },
     {
-      "from": "Manager",
-      "text": "AdMob shows \"Payments issue \u2013 Action required\" for your AdSense payments account (likely tax or address details). The Tidy Keep privacy message is already published."
+      "from": "YouTube",
+      "text": "Look at the redone Mini Meals sushi video before it posts."
     }
   ],
   "videos": {
@@ -388,22 +388,72 @@
     {
       "t": "4:02 PM",
       "who": "Etsy",
-      "text": "2 new listings are live (4637158420 and 4637159557). Next Pinterest retry: tonight at 8:30 PM ET."
+      "text": "Pinterest returned 429 on the 1:30 PM retry, so no pins were posted. The next retry is 8:30 PM ET; the football duplicate check is still open."
+    },
+    {
+      "t": "3:40 PM",
+      "who": "Game",
+      "text": "Cosmic Kennel v0.4a is on the private page, early: all 8 review bugs are fixed, and the header and Sniff button now fit on small phones. Full v0.4 is due about 5:30 PM ET."
     },
     {
       "t": "2:39 PM",
-      "who": "Game",
-      "text": "Cosmic Kennel v0.3's first batch is on the private Restricted itch page. Full v0.4 is due about 5:30 PM ET."
+      "who": "Manager",
+      "text": "Eric asked for a review of v0.3. Manager sent Game 8 bug fixes and a merged tab bar for v0.4."
     },
     {
-      "t": "2:24 PM",
+      "t": "2:30 PM",
+      "who": "Game",
+      "text": "Cosmic Kennel v0.3 (daily orders, a second prestige layer, story) is on the private page. All tests pass."
+    },
+    {
+      "t": "2:10 PM",
+      "who": "Game",
+      "text": "Cosmic Kennel v0.2 is in two hours early, with all 10 fixes plus a phone scroll fix. Private page only."
+    },
+    {
+      "t": "1:43 PM",
+      "who": "YouTube",
+      "text": "Redoing the Mini Meals sushi video so the scale is obvious: a toothpick-sized knife and nigiri smaller than a fingernail. The new cut goes to Eric before posting."
+    },
+    {
+      "t": "1:35 PM",
       "who": "Manager",
-      "text": "Etsy's year-end sale is 25% (YEAREND25, same 18 listings, through Jan 1). Launch, portal sign-ups and Shorts stay on hold for Cosmic Kennel."
+      "text": "Eric says AdMob is verified. Tidy Keep ads start once the game goes public and is linked in AdMob."
+    },
+    {
+      "t": "1:25 PM",
+      "who": "Manager",
+      "text": "Eric: \"Lets work on the game first.\" Game finishes Cosmic Kennel v0.2 by 4 PM, then builds v0.3 features."
+    },
+    {
+      "t": "1:23 PM",
+      "who": "Research",
+      "text": "Round 2 ideas for Cosmic Kennel v0.3: daily missions, a second prestige layer, alien dogs to collect and more places."
+    },
+    {
+      "t": "1:20 PM",
+      "who": "Manager",
+      "text": "Eric said yes to all 10 Cosmic Kennel fixes. v0.2 is due from Game by 4 PM ET, on the private itch page."
+    },
+    {
+      "t": "1:02 PM",
+      "who": "Game",
+      "text": "Cosmic Kennel v0.1 is done and on a private itch test page. Nothing is public."
     },
     {
       "t": "12:50 PM",
-      "who": "Game",
-      "text": "Eric confirmed the title Cosmic Kennel. The v0.1 build is local only; status and screenshots are due at 2:15 PM ET."
+      "who": "Manager",
+      "text": "Eric picked the title Cosmic Kennel. A supervised USPTO search comes before any public launch."
+    },
+    {
+      "t": "12:37 PM",
+      "who": "Etsy",
+      "text": "2 new $2.49 printables are live: Newborn Daily Log and Medication Log."
+    },
+    {
+      "t": "12:32 PM",
+      "who": "YouTube",
+      "text": "Eric approved renaming @WatchItGetTidy to \"Mini Meals\" for a realistic miniature cooking series."
     },
     {
       "t": "12:05 PM",
@@ -678,77 +728,12 @@
     {
       "t": "11:42 AM",
       "who": "YouTube",
-      "text": "Audit done: \"I asked my AI bot\u2026\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
+      "text": "Audit done: \"I asked my AI bot…\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
     },
     {
       "t": "11:40 AM",
       "who": "Game",
       "text": "Moonlit Wares add1 done: the Moonlit Fair, with a Blue Ribbon \"YOU WON!\" card. Leveling is slowed to about 16 minutes to reach level 5."
-    },
-    {
-      "t": "11:35 AM",
-      "who": "YouTube",
-      "text": "vidIQ raised two Short titles to scores of 95 and 96. The free credits are used up until Jan 9."
-    },
-    {
-      "t": "11:35 AM",
-      "who": "Research",
-      "text": "5 CLEAR January briefs went to Etsy, starting with a Valentine grams fundraiser kit."
-    },
-    {
-      "t": "11:32 AM",
-      "who": "Manager",
-      "text": "vidIQ, TubeAlfred and Canva are connected. Etsy is making 6 Canva pins."
-    },
-    {
-      "t": "11:15 AM",
-      "who": "Game",
-      "text": "Eric said yes to all four additions: a weekly goal, all four dogs, visible shop upgrades and recurring customers."
-    },
-    {
-      "t": "10:50 AM",
-      "who": "Grok",
-      "text": "Eric didn't like the TeePublic shirts. Batch 2 and batch 3 were dropped, and nothing went live."
-    },
-    {
-      "t": "10:42 AM",
-      "who": "Manager",
-      "text": "Check-ins resumed, every 2 hours."
-    },
-    {
-      "t": "10:35 AM",
-      "who": "Etsy",
-      "text": "14 organic Pinterest pins posted, 10:29 to 10:35 AM. 3 niche 2027 calendars are live on Etsy and Payhip."
-    },
-    {
-      "t": "10:08 AM",
-      "who": "Manager",
-      "text": "Usage reset. The bots are back to work, and the traffic push is on, with YouTube leading."
-    },
-    {
-      "t": "9:57 AM",
-      "who": "Etsy",
-      "text": "Cleanup of the 11 most-viewed listings is live: new titles and tags at 9:43 AM, new photos at 9:57 AM."
-    },
-    {
-      "t": "9:18 AM",
-      "who": "Etsy",
-      "text": "2027 calendar price test: listing 4630696380 went from $4.99 to $2.99."
-    },
-    {
-      "t": "9:00 AM",
-      "who": "Etsy",
-      "text": "Eric's count for today: 41 visits and 113 views."
-    },
-    {
-      "t": "2:53 PM",
-      "who": "Etsy",
-      "text": "Eric approved an Etsy Ads test at $2 a day, starting only after the listing cleanup. Queued for after the resume."
-    },
-    {
-      "t": "10:00 AM",
-      "who": "YouTube",
-      "text": "The 10 AM Short, \"My AI Bot Built a Farm Game With a Mischievous Goat,\" went live on schedule."
     }
   ]
 }
