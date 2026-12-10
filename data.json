@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 10, 2026 · 12:05 PM ET",
-  "asOfISO": "2026-12-10T17:05:00Z",
+  "asOfLabel": "Dec 10, 2026 \u00b7 1:00 PM ET",
+  "asOfISO": "2026-12-10T18:00:00Z",
   "topStats": [
     [
       "REVENUE",
@@ -10,22 +10,22 @@
     [
       "ETSY TODAY",
       "113",
-      "views · 41 visits (Eric, 9 AM)"
+      "views \u00b7 41 visits (Eric, 9 AM)"
     ],
     [
       "ETSY, 7 DAYS",
       "163",
-      "visits · ~264 views · 1 order · 0 from Etsy Search"
+      "visits \u00b7 ~264 views \u00b7 1 order \u00b7 0 from Etsy Search"
     ],
     [
       "SHORT VIEWS",
       "2,002",
-      "643 + 504 + 281 + 279 + 216 + 51 + 28 · 7 Shorts live"
+      "643 + 504 + 281 + 279 + 216 + 51 + 28 \u00b7 7 Shorts live"
     ],
     [
       "SUBSCRIBERS",
       "4",
-      "Building Games With AI · Bounce Bloom also has 4"
+      "Building Games With AI \u00b7 Bounce Bloom also has 4"
     ],
     [
       "SPENDING",
@@ -107,8 +107,8 @@
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "Tidy Keep 1.1.0 went to Google Play internal testing at 3 AM, with real AdMob ads, Play Games achievements, leaderboards, cloud saves and the $2.99 Remove ads item (switched off). The closed-test tester change to PrimeTestLab is still waiting on Google's approval. It's live on itch (v13) and Game Jolt, waiting on votes at Newgrounds, in review at CrazyGames, and Poki has the application.",
-      "heard": "Latest: Dec 10, 3:00 AM ET",
+      "job": "Tidy Keep 1.1.0 went to Google Play internal testing at 3 AM, with real AdMob ads, Play Games achievements, leaderboards, cloud saves and the $2.99 Remove ads item (switched off). The closed-test tester change to PrimeTestLab is still waiting on Google's approval. It's live on itch (v13) and Game Jolt, waiting on votes at Newgrounds, in review at CrazyGames, and Poki has the application. New: Eric confirmed the new game title Cosmic Kennel at 12:50 PM (first-pass trademark clear; a supervised USPTO search comes before any public launch). The v0.1 build started at 12:40 PM and stays local; status is due at 2:15 PM.",
+      "heard": "Latest: Dec 10, 12:50 PM ET",
       "tiles": [
         [
           "LIVE",
@@ -180,7 +180,7 @@
           "KDP BOOKS READY"
         ],
         [
-          "TVs · Shark · Ninja",
+          "TVs \u00b7 Shark \u00b7 Ninja",
           "WATCHING FOR"
         ]
       ]
@@ -326,7 +326,7 @@
     },
     {
       "from": "Manager",
-      "text": "AdMob shows \"Payments issue – Action required\" for your AdSense payments account (likely tax or address details). The Tidy Keep privacy message is already published."
+      "text": "AdMob shows \"Payments issue \u2013 Action required\" for your AdSense payments account (likely tax or address details). The Tidy Keep privacy message is already published."
     }
   ],
   "videos": {
@@ -385,6 +385,11 @@
     "upcoming": "7 Shorts scheduled Dec 14 to 17. Shorts 31, 32 and 33 are queued for Dec 20 and 21. Devlog #3 (6:59) is waiting on Eric's review. On Bounce Bloom, 4wZuReaEtCA (Pink vs Blue ring race) is scheduled for today at 5 PM ET and h893dedlNmA (octagon to 130) for Dec 11 at noon ET."
   },
   "feed": [
+    {
+      "t": "12:50 PM",
+      "who": "Game",
+      "text": "Eric confirmed the title Cosmic Kennel. The v0.1 build is local only; status and screenshots are due at 2:15 PM ET."
+    },
     {
       "t": "12:05 PM",
       "who": "Manager",
@@ -658,7 +663,7 @@
     {
       "t": "11:42 AM",
       "who": "YouTube",
-      "text": "Audit done: \"I asked my AI bot…\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
+      "text": "Audit done: \"I asked my AI bot\u2026\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
     },
     {
       "t": "11:40 AM",
