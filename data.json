@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 10, 2026 · 8:05 AM ET",
-  "asOfISO": "2026-12-10T13:05:00Z",
+  "asOfLabel": "Dec 10, 2026 \u00b7 9:00 AM ET",
+  "asOfISO": "2026-12-10T14:00:00Z",
   "topStats": [
     [
       "REVENUE",
@@ -10,22 +10,22 @@
     [
       "ETSY TODAY",
       "113",
-      "views · 41 visits (Eric, 9 AM)"
+      "views \u00b7 41 visits (Eric, 9 AM)"
     ],
     [
       "ETSY, 7 DAYS",
       "163",
-      "visits · ~264 views · 1 order · 0 from Etsy Search"
+      "visits \u00b7 ~264 views \u00b7 1 order \u00b7 0 from Etsy Search"
     ],
     [
       "SHORT VIEWS",
       "2,002",
-      "643 + 504 + 281 + 279 + 216 + 51 + 28 · 7 Shorts live"
+      "643 + 504 + 281 + 279 + 216 + 51 + 28 \u00b7 7 Shorts live"
     ],
     [
       "SUBSCRIBERS",
       "4",
-      "Building Games With AI · Bounce Bloom also has 4"
+      "Building Games With AI \u00b7 Bounce Bloom also has 4"
     ],
     [
       "SPENDING",
@@ -35,7 +35,7 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "Short views are up to 2,002 across 7 live Shorts, with 4 subscribers. The new Bounce Bloom channel is live with its first Short, and YouTube is rendering six more for Dec 11 to 16. The AdMob privacy message for Tidy Keep is published, and Eric opted out of TikTok Smart Promotion. The upload cap stays until advanced features unlock. InkAndYear's first sale is still $4.98.",
+    "line": "Short views are up to 2,002 across 7 live Shorts, with 4 subscribers. Eric told YouTube the on-screen counters and any numbers in Bounce Bloom titles and captions must match the real ball count; YouTube is re-checking the live Short and the paused batch. Etsy confirmed your taxpayer info is verified, with nothing to do there. InkAndYear's first sale is still $4.98.",
     "next": "Next check-in: Dec 10, 10:00 AM ET"
   },
   "stations": [
@@ -74,7 +74,7 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "New channel Bounce Bloom (@BounceBloomSim) is live, with code-generated bouncing-ball physics Shorts. Its first public Short is \"One Ball Becomes 130 in a Spinning Hexagon\" (17 views), and six more for Dec 11 to 16 are rendering for Eric's OK, then one a day at 12 PM ET. Building Games With AI still has a daily upload cap: advanced features aren't on, and only the channel owner can do the ID check. Devlog #3 (6:59) is waiting on Eric's review.",
+      "job": "New channel Bounce Bloom (@BounceBloomSim) is live, with code-generated bouncing-ball physics Shorts. Its first public Short is \"One Ball Becomes 130 in a Spinning Hexagon\" (17 views), and six more for Dec 11 to 16 are rendering for Eric's OK, then one a day at 12 PM ET. Building Games With AI still has a daily upload cap: advanced features aren't on, and only the channel owner can do the ID check. Devlog #3 (6:59) is waiting on Eric's review. Eric asked that every on-screen counter and number match the real simulation; YouTube is re-checking the live Short and the paused batch and will ask before swapping anything live.",
       "heard": "Latest: Dec 10, 7:39 AM ET",
       "progress": {
         "label": "SHORTS SCHEDULED, DEC 14 TO 17",
@@ -180,7 +180,7 @@
           "KDP BOOKS READY"
         ],
         [
-          "TVs · Shark · Ninja",
+          "TVs \u00b7 Shark \u00b7 Ninja",
           "WATCHING FOR"
         ]
       ]
@@ -330,7 +330,7 @@
     },
     {
       "from": "Manager",
-      "text": "AdMob shows \"Payments issue – Action required\" for your AdSense payments account (likely tax or address details). The Tidy Keep privacy message is already published."
+      "text": "AdMob shows \"Payments issue \u2013 Action required\" for your AdSense payments account (likely tax or address details). The Tidy Keep privacy message is already published."
     }
   ],
   "videos": {
@@ -383,6 +383,16 @@
     "upcoming": "7 Shorts scheduled Dec 14 to 17. Shorts 31, 32 and 33 are queued for Dec 20 and 21. Devlog #3 (6:59) is waiting on Eric's review. On Bounce Bloom, six Shorts for Dec 11 to 16 are rendering."
   },
   "feed": [
+    {
+      "t": "8:32 AM",
+      "who": "Manager",
+      "text": "Eric told YouTube the Bounce Bloom counters and numbers must match what is really on screen. YouTube re-checks the live Short and paused batch, and reports by 10 AM."
+    },
+    {
+      "t": "8:06 AM",
+      "who": "Manager",
+      "text": "Etsy shows your taxpayer info as verified. The only item due is the \\$22.42 fees bill on Dec 15."
+    },
     {
       "t": "8:05 AM",
       "who": "Manager",
@@ -596,7 +606,7 @@
     {
       "t": "11:42 AM",
       "who": "YouTube",
-      "text": "Audit done: \"I asked my AI bot…\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
+      "text": "Audit done: \"I asked my AI bot\u2026\" Shorts pull 57K to 134K views on similar channels. Next up: the Moonlit Fair Short."
     },
     {
       "t": "11:40 AM",
