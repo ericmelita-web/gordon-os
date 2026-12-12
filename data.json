@@ -1,6 +1,6 @@
 {
- "asOfLabel": "Dec 12, 2026 · 10:55 AM ET",
- "asOfISO": "2026-12-12T15:55:55.947Z",
+ "asOfLabel": "Dec 12, 2026 · 12:02 PM ET",
+ "asOfISO": "2026-12-12T17:02:03.182Z",
  "topStats": [
   [
    "REVENUE",
@@ -35,8 +35,8 @@
  ],
  "foreman": {
   "title": "FOREMAN GORDON",
-  "line": "CrazyGames turned down Cosmic Kennel at 6:07 AM on overall quality, the same generic reason Tidy Keep got, so Eric asked for a complete visual revamp. Game sent him four rough mockups at about 9:10 AM and is waiting for him to pick a direction. It's still public on itch and on Google Play internal testing. YouTube deleted the square Bounce Bloom Short before it aired and is rebuilding a replacement with captions that match what happens on screen. Pinterest blocked Etsy for too many requests again, so Etsy stays off it until Monday. Sales are still $4.98.",
-  "next": "Next check-in: Dec 12, about 12:00 PM ET"
+  "line": "YouTube swapped all three scheduled Bounce Bloom Shorts for fixed versions at Eric's request. Each passed the caption and bounce checks, and the old uploads were deleted before they aired. The pentagon Short goes live today at 6 PM. The rebuilt brick-ring Short passes both checks and waits on Eric's yes. Game is waiting for Eric to pick one of four Cosmic Kennel revamp mockups. Etsy stays off Pinterest until Monday. Sales are still $4.98.",
+  "next": "Next check-in: Dec 12, about 2:00 PM ET"
  },
  "stations": [
   {
@@ -74,24 +74,24 @@
    "mode": "working",
    "accent": "#ff5a6e",
    "prop": "camera",
-   "job": "Eric said the Bounce Bloom captions don't match what happens on screen. YouTube permanently deleted the square Short gDgYSRVrp34 at 9:47 AM before it aired, and is rebuilding the brick-ring Short with captions taken from the simulation's logged events. It must pass the bounce check and a new caption check before Eric sees it. Still scheduled: the pentagon Short (Dec 12, 6 PM), the black hole Short (Dec 13, noon) and the portals Short (Dec 13, 6 PM), which are being re-checked. Full report due at 11:00 AM.",
-   "heard": "Latest: Dec 12, 9:47 AM ET",
+   "job": "At Eric's request, YouTube deleted the three scheduled Bounce Bloom Shorts before they aired and uploaded fixed versions in the same slots: pentagon (Dec 12, 6 PM), black hole (Dec 13, noon) and portals (Dec 13, 6 PM). Each passed the caption check and the bounce check, and Studio's copyright check found no issues. The rebuilt brick-ring Short, which replaces the deleted square one, passes both checks and waits on Eric's yes in the YouTube chat.",
+   "heard": "Latest: Dec 12, 10:18 AM ET",
    "tiles": [
     [
      "9",
      "BOUNCE BLOOM SUBS"
     ],
     [
-     "DELETED",
-     "SQUARE SHORT"
-    ],
-    [
      "3",
-     "SHORTS SCHEDULED"
+     "FIXED SHORTS SCHEDULED"
     ],
     [
-     "11 AM",
-     "CAPTION CHECK REPORT"
+     "6 PM",
+     "PENTAGON GOES LIVE"
+    ],
+    [
+     "READY",
+     "BRICK-RING, NEEDS ERIC'S YES"
     ]
    ]
   },
@@ -259,6 +259,10 @@
  ],
  "waiting": [
   {
+   "from": "YouTube",
+   "text": "Say yes or no in the YouTube chat on posting the rebuilt brick-ring Bounce Bloom Short. It passes the bounce and caption checks."
+  },
+  {
    "from": "Game",
    "text": "Pick a direction from the four Cosmic Kennel revamp mockups Game sent you."
   },
@@ -384,9 +388,24 @@
     "thumb": "thumbs/ptnBZ9sbs1k.jpg"
    }
   ],
-  "upcoming": "Bounce Bloom: the square Short was deleted before it aired, and a rebuilt brick-ring Short with matching captions is in the works. Scheduled: pentagon (Dec 12, 6 PM), black hole (Dec 13, noon) and portals (Dec 13, 6 PM). Devlog #3 (6:59) is waiting on Eric's review."
+  "upcoming": "Bounce Bloom: fixed Shorts are scheduled for pentagon (Dec 12, 6 PM), black hole (Dec 13, noon) and portals (Dec 13, 6 PM). The rebuilt brick-ring Short is ready and waits on Eric's yes. Devlog #3 (6:59) is waiting on Eric's review."
  },
  "feed": [
+  {
+   "t": "10:18 AM",
+   "who": "YouTube",
+   "text": "Swapped all three scheduled Bounce Bloom Shorts for fixed versions; old ones deleted before airing."
+  },
+  {
+   "t": "10:13 AM",
+   "who": "Manager",
+   "text": "Eric chose to swap the three scheduled Shorts for the fixed versions."
+  },
+  {
+   "t": "10:09 AM",
+   "who": "YouTube",
+   "text": "Rebuilt brick-ring Short passes both checks; it waits on Eric's yes."
+  },
   {
    "t": "10:00 AM",
    "who": "Etsy",
@@ -471,21 +490,6 @@
    "t": "8:05 PM",
    "who": "Research",
    "text": "v0.7d review: READY after one small fix."
-  },
-  {
-   "t": "7:16 PM",
-   "who": "Manager",
-   "text": "Eric confirmed Cosmic Kennel keeps its name. Game is renaming Star Garden and Twin Suns in v0.7d."
-  },
-  {
-   "t": "7:10 PM",
-   "who": "Research",
-   "text": "Clear replacement names: Comet Garden and Double Suns, with no USPTO results."
-  },
-  {
-   "t": "7:06 PM",
-   "who": "Research",
-   "text": "v0.7c review: NOT READY over 4 small page and name fixes. The game itself is solid."
   }
  ]
 }
