@@ -1,497 +1,497 @@
 {
- "asOfLabel": "Dec 11, 2026 · 8:53 PM ET",
- "asOfISO": "2026-12-12T01:53:43.806Z",
- "topStats": [
-  [
-   "REVENUE",
-   "$4.98",
-   "First Etsy sale, 11:59 AM (1 order, after YEAREND50B)"
+  "asOfLabel": "Dec 11, 2026 · 9:56 PM ET",
+  "asOfISO": "2026-12-12T02:56:46.145Z",
+  "topStats": [
+    [
+      "REVENUE",
+      "$4.98",
+      "First Etsy sale, 11:59 AM (1 order, after YEAREND50B)"
+    ],
+    [
+      "ETSY TODAY",
+      "113",
+      "views · 41 visits (Eric, 9 AM)"
+    ],
+    [
+      "ETSY, DEC",
+      "277",
+      "visits this month · 172 from Offsite Ads · 1 from Etsy Search"
+    ],
+    [
+      "SHORT VIEWS",
+      "4,377",
+      "8 videos live · public counts"
+    ],
+    [
+      "SUBSCRIBERS",
+      "9",
+      "Bounce Bloom (Dec 11, 12:36 PM) · Building Games With AI has 4"
+    ],
+    [
+      "SPENDING",
+      "$643.94",
+      "Business receipts, Nov 1 to Dec 9 (Email audit)"
+    ]
   ],
-  [
-   "ETSY TODAY",
-   "113",
-   "views · 41 visits (Eric, 9 AM)"
+  "foreman": {
+    "title": "FOREMAN GORDON",
+    "line": "Cosmic Kennel is LIVE! Eric made the itch page public at 8:52 PM, and it plays signed out at https://gordongaming.itch.io/cosmic-kennel. Game shipped v0.7d at about 8 PM and v0.7e at 8:47 PM, which renamed the \"Star Gardener\" achievement to \"Comet Gardener\". Research called it READY, and Manager's full playtest passed. Next up is Google Play: Game built the Android app at 9:19 PM, free with optional 2x-boost ads, a $2.99 Supporter Pack and 18 Play achievements. Eric OK'd draft-only console setup at 9:20 PM, and nothing gets submitted for review without his yes. A CrazyGames-ready build comes after that. Tidy Keep's closed test has 12 testers on day 1 of 14, so production opens around Dec 24. Eric emailed PrimeTestLab at 9:09 PM because only 12 of the 25 testers he paid for are opted in. Etsy Ads start Dec 17, and sales are still $4.98.",
+    "next": "Next check-in: Dec 11, about 11:00 PM ET"
+  },
+  "stations": [
+    {
+      "id": "etsy",
+      "name": "ETSY",
+      "role": "InkAndYear shop",
+      "mode": "working",
+      "accent": "#ff4fd8",
+      "prop": "mugs",
+      "job": "All of Research's traffic fixes are live (4:10 to 4:20 PM): a bold \"2027 Instant Download\" first image on the calendar, bolder first images, sharper titles and new tags on 10 listings (risky trademark words like \"night shift\" removed), and the NYE party games rebuilt into 5 PDFs (22 pages). Shop policies, a privacy note, FAQs and Eric's About bio went live at 4:17 PM on his OK. Eric approved Etsy Ads at $2 a day through Dec 31; Etsy makes new shops wait, so they switch on automatically Dec 17 at 10 AM. Share & Save was already on. The Pinterest catalog needs an owned website, so product pins are used instead. Pinterest gets one gentle check Dec 12 at 10 AM ET, then at most 3 pins a day. New listings are paused for 7 to 10 days.",
+      "heard": "Latest: Dec 11, 4:20 PM ET",
+      "tiles": [
+        [
+          "$4.98",
+          "FIRST SALE"
+        ],
+        [
+          "DONE",
+          "TRAFFIC FIXES"
+        ],
+        [
+          "DEC 17",
+          "ETSY ADS, $2/DAY"
+        ],
+        [
+          "DEC 12",
+          "PINTEREST CHECK, 10 AM"
+        ]
+      ]
+    },
+    {
+      "id": "youtube",
+      "name": "YOUTUBE",
+      "role": "Building Games With AI, Bounce Bloom",
+      "mode": "working",
+      "accent": "#ff5a6e",
+      "prop": "camera",
+      "job": "Eric OK'd the Dec 13 Bounce Bloom pair at 4:55 PM. Both passed YouTube's new bounce check and are scheduled: \"1 Ball Hits a Black Hole and Becomes 256\" at noon ET and \"Two Portals Clone 1 Ball Into 256\" at 6 PM ET. The growing-sword Short is live. Two calls are waiting on Eric in YouTube's chat: whether to swap in the fixed square and triangle Shorts, and what to do with the pentagon Short set for 6 PM Dec 12. The Mini Meals Kitchen 48-hour check runs Dec 12 at about 2:15 PM. Devlog #3 (6:59) is waiting on Eric's review.",
+      "heard": "Latest: Dec 11, 5:02 PM ET",
+      "progress": {
+        "label": "SHORTS SCHEDULED, DEC 14 TO 17",
+        "done": 7,
+        "total": 8
+      },
+      "tiles": [
+        [
+          "9",
+          "BOUNCE BLOOM SUBS"
+        ],
+        [
+          "2",
+          "DEC 13 SHORTS SET"
+        ],
+        [
+          "LIVE",
+          "GROWING SWORD SHORT"
+        ],
+        [
+          "DEC 12",
+          "MINI MEALS CHECK"
+        ]
+      ]
+    },
+    {
+      "id": "game",
+      "name": "GAME",
+      "role": "Cosmic Kennel launch, Tidy Keep",
+      "mode": "working",
+      "accent": "#ffb000",
+      "prop": "game",
+      "job": "Cosmic Kennel is PUBLIC on itch as of 8:52 PM, on Eric's yes. It runs v0.7e (upload 21327410, the only upload), and Game confirmed it plays signed out. v0.7e renamed the \"Star Gardener\" achievement to \"Comet Gardener\" and fixed the phone header. Research said READY, and Manager's full playtest passed. The Android build was ready at 9:19 PM: a signed AAB (version 0.7e) with optional rewarded 2x-boost ads (kid-safe, never forced), a $2.99 Supporter Pack and 18 Play Games achievements, with all 61 checks passing. It uses test ad IDs for now. Eric approved draft-only Play Console setup at 9:20 PM: create the app, upload the build to internal testing as an unreleased draft, set up the pack, the AdMob unit and the achievements, post the privacy policy and back up the key to his Drive. Nothing is released or sent for review without his yes. The CrazyGames-ready build is next. Tidy Keep has 12 testers on day 1 of 14, so production opens around Dec 24.",
+      "heard": "Latest: Dec 11, 9:19 PM ET",
+      "tiles": [
+        [
+          "PUBLIC",
+          "COSMIC KENNEL ON ITCH"
+        ],
+        [
+          "v0.7e",
+          "LIVE BUILD"
+        ],
+        [
+          "DRAFT",
+          "PLAY STORE SETUP"
+        ],
+        [
+          "~DEC 24",
+          "TIDY KEEP PRODUCTION"
+        ]
+      ]
+    },
+    {
+      "id": "email",
+      "name": "EMAIL",
+      "role": "Steam mail watch",
+      "mode": "working",
+      "accent": "#29e6ff",
+      "prop": "mail",
+      "job": "x.ai support acknowledged the Super plan refund request (ticket T-M55378) at 9:27 AM Dec 11, and a person will review it. It hasn't been granted or denied, and Eric has nothing to do. Still watching for Steam mail. Business spending from Nov 1 to Dec 9 is $643.94.",
+      "heard": "Latest: Dec 11, 2:03 PM ET",
+      "tiles": [
+        [
+          "$643.94",
+          "SPENDING, NOV 1 TO DEC 9"
+        ],
+        [
+          "ACKED",
+          "REFUND TICKET"
+        ],
+        [
+          "ON",
+          "STEAM WATCH"
+        ]
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "AMAZON",
+      "role": "Deal alerts",
+      "mode": "standby",
+      "accent": "#ffd24a",
+      "prop": "boxes",
+      "job": "The daily deal alerts are back on. Otherwise it is idle by design, with no other work it can do without spending money, new sign-ups or Eric's Amazon sign-in.",
+      "heard": "Latest: Dec 9, 11:20 AM ET",
+      "tiles": [
+        [
+          "ON",
+          "DAILY CHECK"
+        ],
+        [
+          "LIVE",
+          "ASSOCIATES"
+        ],
+        [
+          "3",
+          "KDP BOOKS READY"
+        ],
+        [
+          "TVs · Shark · Ninja",
+          "WATCHING FOR"
+        ]
+      ]
+    },
+    {
+      "id": "tiktok",
+      "name": "TIKTOK",
+      "role": "NookAndNap shop",
+      "mode": "paused",
+      "accent": "#29e6ff",
+      "prop": "shop",
+      "job": "Paused at Eric's request. The NookAndNap shop is healthy. No filming until he says go.",
+      "heard": "Paused Dec 6; all bots paused Dec 8",
+      "tiles": [
+        [
+          "$0",
+          "SALES REPORTED"
+        ],
+        [
+          "5",
+          "MUG DESIGNS"
+        ],
+        [
+          "PAUSED",
+          "STATUS"
+        ]
+      ]
+    },
+    {
+      "id": "grok",
+      "name": "GROK",
+      "role": "Adobe Stock, print shops",
+      "mode": "working",
+      "accent": "#b58cff",
+      "prop": "flask",
+      "job": "Trademark screens for Cosmic Kennel are done. \"Cosmic Kennel\" (9:20 AM): CAUTION, with no USPTO mark, but some real dog kennels use the name. The subtitle \"An Idle Space Pup Game\" (11:52 AM): CAUTION, no blocker. There's no USPTO mark for \"Space Pup\", but a few small games use that name, including one on itch. The tagline \"Good dog, big galaxy\" came back clear. Read-only, nothing filed. Earlier: the Tidy Keep keyword pack and 15 TeePublic re-SEO'd designs.",
+      "heard": "Latest: Dec 11, 11:52 AM ET",
+      "progress": {
+        "label": "TEEPUBLIC DESIGNS RE-SEO'D",
+        "done": 15,
+        "total": 15
+      },
+      "tiles": [
+        [
+          "CAUTION",
+          "COSMIC KENNEL TM"
+        ],
+        [
+          "CLEAR",
+          "TAGLINE"
+        ],
+        [
+          "15",
+          "TEEPUBLIC DESIGNS"
+        ],
+        [
+          "36",
+          "ADOBE IN REVIEW"
+        ]
+      ]
+    },
+    {
+      "id": "research",
+      "name": "RESEARCH",
+      "role": "Report-only scout",
+      "mode": "working",
+      "accent": "#7dff9a",
+      "prop": "flask",
+      "job": "Research's Etsy plan is fully carried out, and Eric approved all of it, ads included. It rechecks the shop stats Dec 12, 14 and 16. After Game ships v0.7c (about noon Dec 12), it gives a READY or NOT READY release verdict on Cosmic Kennel within 2 hours. It also flagged that Etsy plans revised wording for its AI-training clause before Eric's arbitration opt-out decision, around Dec 23.",
+      "heard": "Latest: Dec 11, 4:52 PM ET",
+      "tiles": [
+        [
+          "DONE",
+          "ETSY PLAN"
+        ],
+        [
+          "DEC 12",
+          "ETSY RECHECK"
+        ],
+        [
+          "DEC 12",
+          "CK RELEASE CHECK"
+        ]
+      ]
+    }
   ],
-  [
-   "ETSY, DEC",
-   "277",
-   "visits this month · 172 from Offsite Ads · 1 from Etsy Search"
+  "waiting": [
+    {
+      "from": "YouTube",
+      "text": "Decide whether to swap in the fixed square and triangle Shorts, and what to do with the pentagon Short set for 6 PM Dec 12."
+    },
+    {
+      "from": "Manager",
+      "text": "Check the $8.99 Google Play charge for \"Fortune Mill\" (Wirefall Finance LLC) today. If you didn't buy it, request a refund in your Play order history."
+    },
+    {
+      "from": "Research",
+      "text": "Optional: the Slapjam #4 game jam (Dec 29 to 31) needs a sign-up, which needs your yes."
+    },
+    {
+      "from": "Game",
+      "text": "OK crash reporting in Tidy Keep (anonymous crash logs only, no analytics or ad IDs) before the Firebase build goes to Google Play."
+    },
+    {
+      "from": "Manager",
+      "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
+    },
+    {
+      "from": "YouTube",
+      "text": "Advanced features are still off on Building Games With AI, which is likely why uploads are capped. You're a manager there, not the owner, so the owner account must do the ID check or make you primary owner. Otherwise it unlocks with channel history."
+    },
+    {
+      "from": "YouTube",
+      "text": "Connect PayPal on Ko-fi so the page can take tips."
+    },
+    {
+      "from": "Grok",
+      "text": "Unlock your Amazon account. That unblocks the KDP books and Merch."
+    },
+    {
+      "from": "Grok",
+      "text": "Retry the Adobe Stock W-9 tax form."
+    },
+    {
+      "from": "Etsy",
+      "text": "A seller photo of you (Gordon is welcome in it)."
+    },
+    {
+      "from": "Manager",
+      "text": "Tidy Keep testers: you paid PrimeTestLab for 25 testers, but only 12 are opted in. Your email asking them to fix that went out at 9:09 PM, and Manager is watching for their reply."
+    },
+    {
+      "from": "Game",
+      "text": "Make the Newgrounds account from your phone. Newgrounds blocks sign-ups from the bot's computer."
+    },
+    {
+      "from": "Manager",
+      "text": "Fiverr: ID verification is done, and Fiverr is reviewing your W-9, which may take a few days. The $25 spreadsheet gig stays a draft until it clears."
+    },
+    {
+      "from": "YouTube",
+      "text": "Review Devlog #3 (6:59). It stays unuploaded until you OK it."
+    },
+    {
+      "from": "Game",
+      "text": "Later: set up Play Games Services in Play Console for the 15 Tidy Keep achievements, then send Game the IDs."
+    },
+    {
+      "from": "Game",
+      "text": "Later: set up a Play payments profile (your bank and tax details) and create the $2.99 Remove ads product, so Tidy Keep's Remove ads purchase can go live."
+    },
+    {
+      "from": "Game",
+      "text": "Sign up for GameDistribution yourself. The sign-up's date-of-birth box won't take input on the bot's computer."
+    }
   ],
-  [
-   "SHORT VIEWS",
-   "4,377",
-   "8 videos live · public counts"
-  ],
-  [
-   "SUBSCRIBERS",
-   "9",
-   "Bounce Bloom (Dec 11, 12:36 PM) · Building Games With AI has 4"
-  ],
-  [
-   "SPENDING",
-   "$643.94",
-   "Business receipts, Nov 1 to Dec 9 (Email audit)"
+  "videos": {
+    "channel": "Building Games With AI",
+    "handle": "@BuildingGamesWithGrokBot",
+    "clips": [
+      {
+        "id": "0Q5bT8k__sw",
+        "title": "100 Balls vs Red Walls",
+        "views": "1,022 views",
+        "thumb": "thumbs/0Q5bT8k__sw.jpg"
+      },
+      {
+        "id": "ldgsTzvO224",
+        "title": "One Ball Snowballs to 450 in a Spinning Ring #Shorts",
+        "views": "1,497 views",
+        "thumb": "thumbs/ldgsTzvO224.jpg"
+      },
+      {
+        "id": "RDJ4t7FRyEY",
+        "title": "Tidy Keep Now Works With a Controller",
+        "views": "70 views",
+        "thumb": "thumbs/RDJ4t7FRyEY.jpg"
+      },
+      {
+        "id": "gpeZQd3E3iU",
+        "title": "I Told My AI Bot to Fix This (Before and After)",
+        "views": "40 views",
+        "thumb": "thumbs/gpeZQd3E3iU.jpg"
+      },
+      {
+        "id": "rSYDXU33gpI",
+        "title": "Can You Beat My AI-Built Game? The Golden Gordon Secret",
+        "views": "296 views",
+        "thumb": "thumbs/rSYDXU33gpI.jpg"
+      },
+      {
+        "id": "YJqO578-WFM",
+        "title": "My AI Bot Built a Farm Game With a Mischievous Goat",
+        "views": "527 views",
+        "thumb": "thumbs/YJqO578-WFM.jpg"
+      },
+      {
+        "id": "wS7jYObF0GM",
+        "title": "Day 1 vs Version 12: What My AI Bot Built in 3 Days",
+        "views": "281 views",
+        "thumb": "thumbs/wS7jYObF0GM.jpg"
+      },
+      {
+        "id": "ptnBZ9sbs1k",
+        "title": "I Asked My Grok Bot to Build a Farm Game",
+        "views": "644 views",
+        "thumb": "thumbs/ptnBZ9sbs1k.jpg"
+      }
+    ],
+    "upcoming": "Bounce Bloom: the growing-sword Short is live, the triangle Short j4H7nvoZlGk goes public at 3 PM ET, and Eric OK'd two Shorts for Dec 12 (square around noon, pentagon in the evening). 7 Shorts are scheduled Dec 14 to 17. Devlog #3 (6:59) is waiting on Eric's review."
+  },
+  "feed": [
+    {
+      "t": "9:20 PM",
+      "who": "Manager",
+      "text": "Eric OK'd the Cosmic Kennel Play Console setup as drafts. Nothing gets submitted without his yes."
+    },
+    {
+      "t": "9:19 PM",
+      "who": "Game",
+      "text": "The Cosmic Kennel Android app is built, with optional ads, a $2.99 Supporter Pack and 18 achievements."
+    },
+    {
+      "t": "9:09 PM",
+      "who": "Manager",
+      "text": "Eric emailed PrimeTestLab: he paid for 25 Tidy Keep testers, and only 12 are opted in."
+    },
+    {
+      "t": "8:52 PM",
+      "who": "Game",
+      "text": "Cosmic Kennel is PUBLIC on itch!"
+    },
+    {
+      "t": "8:47 PM",
+      "who": "Game",
+      "text": "v0.7e is up, and Star Gardener is now Comet Gardener."
+    },
+    {
+      "t": "8:05 PM",
+      "who": "Research",
+      "text": "v0.7d review: READY after one small fix."
+    },
+    {
+      "t": "7:16 PM",
+      "who": "Manager",
+      "text": "Eric confirmed Cosmic Kennel keeps its name. Game is renaming Star Garden and Twin Suns in v0.7d."
+    },
+    {
+      "t": "7:10 PM",
+      "who": "Research",
+      "text": "Clear replacement names: Comet Garden and Double Suns, with no USPTO results."
+    },
+    {
+      "t": "7:06 PM",
+      "who": "Research",
+      "text": "v0.7c review: NOT READY over 4 small page and name fixes. The game itself is solid."
+    },
+    {
+      "t": "6:57 PM",
+      "who": "Game",
+      "text": "Cosmic Kennel v0.7c is up, still hidden: Trails, a quicker galaxy 2 and new screenshots, about 17 hours early."
+    },
+    {
+      "t": "5:27 PM",
+      "who": "Game",
+      "text": "Cosmic Kennel v0.7b is up, still hidden: 10 new places and four side systems, five and a half hours early."
+    },
+    {
+      "t": "5:02 PM",
+      "who": "YouTube",
+      "text": "Both Dec 13 Shorts are scheduled: the black hole one at noon and the portals one at 6 PM."
+    },
+    {
+      "t": "4:55 PM",
+      "who": "Manager",
+      "text": "Eric OK'd the Dec 13 Shorts."
+    },
+    {
+      "t": "4:20 PM",
+      "who": "Etsy",
+      "text": "All of Research's listing fixes are live."
+    },
+    {
+      "t": "4:19 PM",
+      "who": "Manager",
+      "text": "v0.7a passed the playtest 10 of 10."
+    },
+    {
+      "t": "4:18 PM",
+      "who": "Etsy",
+      "text": "Etsy Ads ($2 a day) switch on automatically Dec 17, after Etsy's new-shop wait."
+    },
+    {
+      "t": "4:17 PM",
+      "who": "Etsy",
+      "text": "Shop policies, FAQs and Eric's About bio are live."
+    },
+    {
+      "t": "3:59 PM",
+      "who": "Game",
+      "text": "Cosmic Kennel v0.7a: music, 3 challenge runs and a Collection Book."
+    },
+    {
+      "t": "3:47 PM",
+      "who": "Research",
+      "text": "Etsy traffic: Offsite Ads drove 172 of 277 visits and fell to zero today. Etsy search sent 1. A free fix plan has started."
+    },
+    {
+      "t": "3:37 PM",
+      "who": "Manager",
+      "text": "Eric flagged that Etsy is getting almost no views. Research is on it."
+    },
+    {
+      "t": "2:03 PM",
+      "who": "Email",
+      "text": "x.ai acknowledged the Super plan refund ticket. A person will review it."
+    }
   ]
- ],
- "foreman": {
-  "title": "FOREMAN GORDON",
-  "line": "Game shipped Cosmic Kennel v0.7c at 6:57 PM, about 17 hours early: a third prestige layer called Trails, a quicker galaxy 2, Manager's text fixes and 4 new store screenshots, with every test passing. Research's final review at 7:06 PM said NOT READY yet, but close: the game is solid, and the blockers are names and the itch page. \"Star Garden\" clashes with a pending trademark and becomes \"Comet Garden\", \"Twin Suns\" becomes \"Double Suns\", bare \"Trails\" is dropped as a title, the old test zips come off the page, and the description gets new copy. Game is fixing all of it as v0.7d, due about 10 PM, still Restricted. Manager then playtests v0.7d and Research re-reviews it before the ready-or-not answer goes to Eric. Etsy Ads start Dec 17, and sales are still $4.98.",
-  "next": "Next check-in: Dec 11, about 9:00 PM ET"
- },
- "stations": [
-  {
-   "id": "etsy",
-   "name": "ETSY",
-   "role": "InkAndYear shop",
-   "mode": "working",
-   "accent": "#ff4fd8",
-   "prop": "mugs",
-   "job": "All of Research's traffic fixes are live (4:10 to 4:20 PM): a bold \"2027 Instant Download\" first image on the calendar, bolder first images, sharper titles and new tags on 10 listings (risky trademark words like \"night shift\" removed), and the NYE party games rebuilt into 5 PDFs (22 pages). Shop policies, a privacy note, FAQs and Eric's About bio went live at 4:17 PM on his OK. Eric approved Etsy Ads at $2 a day through Dec 31; Etsy makes new shops wait, so they switch on automatically Dec 17 at 10 AM. Share & Save was already on. The Pinterest catalog needs an owned website, so product pins are used instead. Pinterest gets one gentle check Dec 12 at 10 AM ET, then at most 3 pins a day. New listings are paused for 7 to 10 days.",
-   "heard": "Latest: Dec 11, 4:20 PM ET",
-   "tiles": [
-    [
-     "$4.98",
-     "FIRST SALE"
-    ],
-    [
-     "DONE",
-     "TRAFFIC FIXES"
-    ],
-    [
-     "DEC 17",
-     "ETSY ADS, $2/DAY"
-    ],
-    [
-     "DEC 12",
-     "PINTEREST CHECK, 10 AM"
-    ]
-   ]
-  },
-  {
-   "id": "youtube",
-   "name": "YOUTUBE",
-   "role": "Building Games With AI, Bounce Bloom",
-   "mode": "working",
-   "accent": "#ff5a6e",
-   "prop": "camera",
-   "job": "Eric OK'd the Dec 13 Bounce Bloom pair at 4:55 PM. Both passed YouTube's new bounce check and are scheduled: \"1 Ball Hits a Black Hole and Becomes 256\" at noon ET and \"Two Portals Clone 1 Ball Into 256\" at 6 PM ET. The growing-sword Short is live. Two calls are waiting on Eric in YouTube's chat: whether to swap in the fixed square and triangle Shorts, and what to do with the pentagon Short set for 6 PM Dec 12. The Mini Meals Kitchen 48-hour check runs Dec 12 at about 2:15 PM. Devlog #3 (6:59) is waiting on Eric's review.",
-   "heard": "Latest: Dec 11, 5:02 PM ET",
-   "progress": {
-    "label": "SHORTS SCHEDULED, DEC 14 TO 17",
-    "done": 7,
-    "total": 8
-   },
-   "tiles": [
-    [
-     "9",
-     "BOUNCE BLOOM SUBS"
-    ],
-    [
-     "2",
-     "DEC 13 SHORTS SET"
-    ],
-    [
-     "LIVE",
-     "GROWING SWORD SHORT"
-    ],
-    [
-     "DEC 12",
-     "MINI MEALS CHECK"
-    ]
-   ]
-  },
-  {
-   "id": "game",
-   "name": "GAME",
-   "role": "Cosmic Kennel launch, Tidy Keep",
-   "mode": "working",
-   "accent": "#ffb000",
-   "prop": "game",
-   "job": "Cosmic Kennel stays Restricted on itch, per Eric's order. v0.7c went up at 6:57 PM (upload 21325213), about 17 hours early: Trails, a third prestige layer with Tinker, Zoomie and Finder trails, a quicker galaxy 2, a stronger No Crew boost, Manager's text fixes and 4 new store screenshots. All 14 test suites passed with 0 fails. Research's final review at 7:06 PM said NOT READY over 4 small items: rename Star Garden (a pending USPTO application) to Comet Garden and Twin Suns to Double Suns, drop bare \"Trails\" as a title, remove the old v0.6.3, 0.7a and 0.7b zips from the page, and replace the out-of-date description. Eric confirmed the game's own name, Cosmic Kennel, stays. Game is building v0.7d with those fixes, due about 10 PM ET. Then Manager playtests it and Research re-reviews it. Tidy Keep's closed test has 12 of 12 testers.",
-   "heard": "Latest: Dec 11, 7:16 PM ET",
-   "tiles": [
-    [
-     "DONE",
-     "v0.7c"
-    ],
-    [
-     "NOT READY",
-     "RESEARCH REVIEW"
-    ],
-    [
-     "~10 PM",
-     "v0.7d DUE"
-    ],
-    [
-     "~DEC 24",
-     "PLAY PRODUCTION, EARLIEST"
-    ]
-   ]
-  },
-  {
-   "id": "email",
-   "name": "EMAIL",
-   "role": "Steam mail watch",
-   "mode": "working",
-   "accent": "#29e6ff",
-   "prop": "mail",
-   "job": "x.ai support acknowledged the Super plan refund request (ticket T-M55378) at 9:27 AM Dec 11, and a person will review it. It hasn't been granted or denied, and Eric has nothing to do. Still watching for Steam mail. Business spending from Nov 1 to Dec 9 is $643.94.",
-   "heard": "Latest: Dec 11, 2:03 PM ET",
-   "tiles": [
-    [
-     "$643.94",
-     "SPENDING, NOV 1 TO DEC 9"
-    ],
-    [
-     "ACKED",
-     "REFUND TICKET"
-    ],
-    [
-     "ON",
-     "STEAM WATCH"
-    ]
-   ]
-  },
-  {
-   "id": "amazon",
-   "name": "AMAZON",
-   "role": "Deal alerts",
-   "mode": "standby",
-   "accent": "#ffd24a",
-   "prop": "boxes",
-   "job": "The daily deal alerts are back on. Otherwise it is idle by design, with no other work it can do without spending money, new sign-ups or Eric's Amazon sign-in.",
-   "heard": "Latest: Dec 9, 11:20 AM ET",
-   "tiles": [
-    [
-     "ON",
-     "DAILY CHECK"
-    ],
-    [
-     "LIVE",
-     "ASSOCIATES"
-    ],
-    [
-     "3",
-     "KDP BOOKS READY"
-    ],
-    [
-     "TVs · Shark · Ninja",
-     "WATCHING FOR"
-    ]
-   ]
-  },
-  {
-   "id": "tiktok",
-   "name": "TIKTOK",
-   "role": "NookAndNap shop",
-   "mode": "paused",
-   "accent": "#29e6ff",
-   "prop": "shop",
-   "job": "Paused at Eric's request. The NookAndNap shop is healthy. No filming until he says go.",
-   "heard": "Paused Dec 6; all bots paused Dec 8",
-   "tiles": [
-    [
-     "$0",
-     "SALES REPORTED"
-    ],
-    [
-     "5",
-     "MUG DESIGNS"
-    ],
-    [
-     "PAUSED",
-     "STATUS"
-    ]
-   ]
-  },
-  {
-   "id": "grok",
-   "name": "GROK",
-   "role": "Adobe Stock, print shops",
-   "mode": "working",
-   "accent": "#b58cff",
-   "prop": "flask",
-   "job": "Trademark screens for Cosmic Kennel are done. \"Cosmic Kennel\" (9:20 AM): CAUTION, with no USPTO mark, but some real dog kennels use the name. The subtitle \"An Idle Space Pup Game\" (11:52 AM): CAUTION, no blocker. There's no USPTO mark for \"Space Pup\", but a few small games use that name, including one on itch. The tagline \"Good dog, big galaxy\" came back clear. Read-only, nothing filed. Earlier: the Tidy Keep keyword pack and 15 TeePublic re-SEO'd designs.",
-   "heard": "Latest: Dec 11, 11:52 AM ET",
-   "progress": {
-    "label": "TEEPUBLIC DESIGNS RE-SEO'D",
-    "done": 15,
-    "total": 15
-   },
-   "tiles": [
-    [
-     "CAUTION",
-     "COSMIC KENNEL TM"
-    ],
-    [
-     "CLEAR",
-     "TAGLINE"
-    ],
-    [
-     "15",
-     "TEEPUBLIC DESIGNS"
-    ],
-    [
-     "36",
-     "ADOBE IN REVIEW"
-    ]
-   ]
-  },
-  {
-   "id": "research",
-   "name": "RESEARCH",
-   "role": "Report-only scout",
-   "mode": "working",
-   "accent": "#7dff9a",
-   "prop": "flask",
-   "job": "Research's Etsy plan is fully carried out, and Eric approved all of it, ads included. It rechecks the shop stats Dec 12, 14 and 16. After Game ships v0.7c (about noon Dec 12), it gives a READY or NOT READY release verdict on Cosmic Kennel within 2 hours. It also flagged that Etsy plans revised wording for its AI-training clause before Eric's arbitration opt-out decision, around Dec 23.",
-   "heard": "Latest: Dec 11, 4:52 PM ET",
-   "tiles": [
-    [
-     "DONE",
-     "ETSY PLAN"
-    ],
-    [
-     "DEC 12",
-     "ETSY RECHECK"
-    ],
-    [
-     "DEC 12",
-     "CK RELEASE CHECK"
-    ]
-   ]
-  }
- ],
- "waiting": [
-  {
-   "from": "YouTube",
-   "text": "Decide whether to swap in the fixed square and triangle Shorts, and what to do with the pentagon Short set for 6 PM Dec 12."
-  },
-  {
-   "from": "Manager",
-   "text": "Check the $8.99 Google Play charge for \"Fortune Mill\" (Wirefall Finance LLC) today. If you didn't buy it, request a refund in your Play order history."
-  },
-  {
-   "from": "Research",
-   "text": "Optional: the Slapjam #4 game jam (Dec 29 to 31) needs a sign-up, which needs your yes."
-  },
-  {
-   "from": "Game",
-   "text": "OK crash reporting in Tidy Keep (anonymous crash logs only, no analytics or ad IDs) before the Firebase build goes to Google Play."
-  },
-  {
-   "from": "Manager",
-   "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
-  },
-  {
-   "from": "YouTube",
-   "text": "Advanced features are still off on Building Games With AI, which is likely why uploads are capped. You're a manager there, not the owner, so the owner account must do the ID check or make you primary owner. Otherwise it unlocks with channel history."
-  },
-  {
-   "from": "YouTube",
-   "text": "Connect PayPal on Ko-fi so the page can take tips."
-  },
-  {
-   "from": "Grok",
-   "text": "Unlock your Amazon account. That unblocks the KDP books and Merch."
-  },
-  {
-   "from": "Grok",
-   "text": "Retry the Adobe Stock W-9 tax form."
-  },
-  {
-   "from": "Etsy",
-   "text": "A seller photo of you (Gordon is welcome in it)."
-  },
-  {
-   "from": "Game",
-   "text": "Tidy Keep testers: PrimeTestLab's 25-tester order is confirmed ($29.49, 2:35 PM), and the tester change went to Google at 2:37 PM. Nothing to do until Google approves it; PrimeTestLab's testers should start within 4 to 6 hours after that."
-  },
-  {
-   "from": "Game",
-   "text": "Make the Newgrounds account from your phone. Newgrounds blocks sign-ups from the bot's computer."
-  },
-  {
-   "from": "Manager",
-   "text": "Fiverr: ID verification is done, and Fiverr is reviewing your W-9, which may take a few days. The $25 spreadsheet gig stays a draft until it clears."
-  },
-  {
-   "from": "YouTube",
-   "text": "Review Devlog #3 (6:59). It stays unuploaded until you OK it."
-  },
-  {
-   "from": "Game",
-   "text": "Later: set up Play Games Services in Play Console for the 15 Tidy Keep achievements, then send Game the IDs."
-  },
-  {
-   "from": "Game",
-   "text": "Later: set up a Play payments profile (your bank and tax details) and create the $2.99 Remove ads product, so Tidy Keep's Remove ads purchase can go live."
-  },
-  {
-   "from": "Game",
-   "text": "Sign up for GameDistribution yourself. The sign-up's date-of-birth box won't take input on the bot's computer."
-  }
- ],
- "videos": {
-  "channel": "Building Games With AI",
-  "handle": "@BuildingGamesWithGrokBot",
-  "clips": [
-   {
-    "id": "0Q5bT8k__sw",
-    "title": "100 Balls vs Red Walls",
-    "views": "1,022 views",
-    "thumb": "thumbs/0Q5bT8k__sw.jpg"
-   },
-   {
-    "id": "ldgsTzvO224",
-    "title": "One Ball Snowballs to 450 in a Spinning Ring #Shorts",
-    "views": "1,497 views",
-    "thumb": "thumbs/ldgsTzvO224.jpg"
-   },
-   {
-    "id": "RDJ4t7FRyEY",
-    "title": "Tidy Keep Now Works With a Controller",
-    "views": "70 views",
-    "thumb": "thumbs/RDJ4t7FRyEY.jpg"
-   },
-   {
-    "id": "gpeZQd3E3iU",
-    "title": "I Told My AI Bot to Fix This (Before and After)",
-    "views": "40 views",
-    "thumb": "thumbs/gpeZQd3E3iU.jpg"
-   },
-   {
-    "id": "rSYDXU33gpI",
-    "title": "Can You Beat My AI-Built Game? The Golden Gordon Secret",
-    "views": "296 views",
-    "thumb": "thumbs/rSYDXU33gpI.jpg"
-   },
-   {
-    "id": "YJqO578-WFM",
-    "title": "My AI Bot Built a Farm Game With a Mischievous Goat",
-    "views": "527 views",
-    "thumb": "thumbs/YJqO578-WFM.jpg"
-   },
-   {
-    "id": "wS7jYObF0GM",
-    "title": "Day 1 vs Version 12: What My AI Bot Built in 3 Days",
-    "views": "281 views",
-    "thumb": "thumbs/wS7jYObF0GM.jpg"
-   },
-   {
-    "id": "ptnBZ9sbs1k",
-    "title": "I Asked My Grok Bot to Build a Farm Game",
-    "views": "644 views",
-    "thumb": "thumbs/ptnBZ9sbs1k.jpg"
-   }
-  ],
-  "upcoming": "Bounce Bloom: the growing-sword Short is live, the triangle Short j4H7nvoZlGk goes public at 3 PM ET, and Eric OK'd two Shorts for Dec 12 (square around noon, pentagon in the evening). 7 Shorts are scheduled Dec 14 to 17. Devlog #3 (6:59) is waiting on Eric's review."
- },
- "feed": [
-  {
-   "t": "7:16 PM",
-   "who": "Manager",
-   "text": "Eric confirmed Cosmic Kennel keeps its name. Game is renaming Star Garden and Twin Suns in v0.7d."
-  },
-  {
-   "t": "7:10 PM",
-   "who": "Research",
-   "text": "Clear replacement names: Comet Garden and Double Suns, with no USPTO results."
-  },
-  {
-   "t": "7:06 PM",
-   "who": "Research",
-   "text": "v0.7c review: NOT READY over 4 small page and name fixes. The game itself is solid."
-  },
-  {
-   "t": "6:57 PM",
-   "who": "Game",
-   "text": "Cosmic Kennel v0.7c is up, still hidden: Trails, a quicker galaxy 2 and new screenshots, about 17 hours early."
-  },
-  {
-   "t": "5:27 PM",
-   "who": "Game",
-   "text": "Cosmic Kennel v0.7b is up, still hidden: 10 new places and four side systems, five and a half hours early."
-  },
-  {
-   "t": "5:02 PM",
-   "who": "YouTube",
-   "text": "Both Dec 13 Shorts are scheduled: the black hole one at noon and the portals one at 6 PM."
-  },
-  {
-   "t": "4:55 PM",
-   "who": "Manager",
-   "text": "Eric OK'd the Dec 13 Shorts."
-  },
-  {
-   "t": "4:20 PM",
-   "who": "Etsy",
-   "text": "All of Research's listing fixes are live."
-  },
-  {
-   "t": "4:19 PM",
-   "who": "Manager",
-   "text": "v0.7a passed the playtest 10 of 10."
-  },
-  {
-   "t": "4:18 PM",
-   "who": "Etsy",
-   "text": "Etsy Ads ($2 a day) switch on automatically Dec 17, after Etsy's new-shop wait."
-  },
-  {
-   "t": "4:17 PM",
-   "who": "Etsy",
-   "text": "Shop policies, FAQs and Eric's About bio are live."
-  },
-  {
-   "t": "3:59 PM",
-   "who": "Game",
-   "text": "Cosmic Kennel v0.7a: music, 3 challenge runs and a Collection Book."
-  },
-  {
-   "t": "3:47 PM",
-   "who": "Research",
-   "text": "Etsy traffic: Offsite Ads drove 172 of 277 visits and fell to zero today. Etsy search sent 1. A free fix plan has started."
-  },
-  {
-   "t": "3:37 PM",
-   "who": "Manager",
-   "text": "Eric flagged that Etsy is getting almost no views. Research is on it."
-  },
-  {
-   "t": "2:03 PM",
-   "who": "Email",
-   "text": "x.ai acknowledged the Super plan refund ticket. A person will review it."
-  },
-  {
-   "t": "1:48 PM",
-   "who": "Game",
-   "text": "v0.7 timeline: music, challenges and a collection book about 5:30 PM; new places about 11 PM; third prestige layer about noon Dec 12."
-  },
-  {
-   "t": "1:47 PM",
-   "who": "Manager",
-   "text": "Eric: don't launch Cosmic Kennel yet. Build the v0.7 changes now."
-  },
-  {
-   "t": "1:45 PM",
-   "who": "YouTube",
-   "text": "Eric scrapped the twin-blades Short and had the growing-sword Short published on Bounce Bloom."
-  },
-  {
-   "t": "1:22 PM",
-   "who": "Research",
-   "text": "v0.7 depth plan: music, challenge runs, a collection book, then new places in each galaxy."
-  },
-  {
-   "t": "1:15 PM",
-   "who": "Research",
-   "text": "Cosmic Kennel v0.6.3: a complete game, nearly ready. Manager's check passed too."
-  },
-  {
-   "t": "1:12 PM",
-   "who": "Game",
-   "text": "Found hidden test cheats in v0.6.3; v0.6.4 strips them."
-  }
- ]
 }
