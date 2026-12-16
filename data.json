@@ -1,471 +1,471 @@
 {
-  "asOfLabel": "Dec 16, 2026 · 3:54 PM ET",
-  "asOfISO": "2026-12-16T20:54:00.000Z",
-  "topStats": [
-    [
-      "REVENUE",
-      "$4.98",
-      "First Etsy sale, Dec 11 (no new sale reported since)"
-    ],
-    [
-      "ETSY LISTINGS",
-      "153",
-      "AI line on all 153 · 7 new items built, held until Dec 18 to 20"
-    ],
-    [
-      "BOUNCE BLOOM VIEWS",
-      "18,076",
-      "17 public Shorts · public counts, 3:54 PM"
-    ],
-    [
-      "SUBSCRIBERS",
-      "17",
-      "Bounce Bloom · Building Games With AI has 4"
-    ],
-    [
-      "NEW SHORT",
-      "1,297",
-      "Drain race views since noon · guess-the-song Short waits on Eric"
-    ],
-    [
-      "SPENDING",
-      "$643.94",
-      "Business receipts, Nov 1 to Dec 9 (Email audit)"
-    ]
+ "asOfLabel": "Dec 16, 2026 · 4:58 PM ET",
+ "asOfISO": "2026-12-16T21:58:50.336Z",
+ "topStats": [
+  [
+   "REVENUE",
+   "$4.98",
+   "First Etsy sale, Dec 11 (no new sale reported since)"
   ],
-  "foreman": {
-    "title": "FOREMAN GORDON",
-    "line": "The drain race Short is up to 1,297 views since noon. The guess-the-song Short still waits on Eric's yes. Game sent Cosmic Kennel revamp checkpoint 2 with animated dogs, a lift-off scene, art for all 9 places, 20 alien pups and a Pup Book, and nothing is published. Etsy's 7 new items are held until Dec 18 to 20. Sales are still $4.98.",
-    "next": "Next check-in: Dec 16, about 6:00 PM ET"
-  },
-  "stations": [
-    {
-      "id": "etsy",
-      "name": "ETSY",
-      "role": "InkAndYear shop",
-      "mode": "working",
-      "accent": "#ff4fd8",
-      "prop": "mugs",
-      "job": "Resumed Dec 16. Live now: Valentine retitles on Valentine Bingo and Valentine Worksheets, five mugs retitled to lead with a cleared recipient phrase, Net Worth and Debt Payoff raised to $7.49, and the AI-made line added to the 94 descriptions that lacked it (all 153 listings). Built and held until the new-listing pause ends (Dec 18 to 20): Bridal Shower Games, LM7, LM8, a dog Valentine mug, a Valentine letter kit, a friends' compliment jar and classroom writing prompts. It skipped a \"Grocery List\" retitle because of a pending trademark. Every edit now gets re-checked before it goes live.",
-      "heard": "Latest: Dec 16, about 10:45 AM ET",
-      "tiles": [
-        [
-          "$4.98",
-          "SALES TOTAL"
-        ],
-        [
-          "153",
-          "LISTINGS"
-        ],
-        [
-          "7",
-          "NEW ITEMS HELD"
-        ],
-        [
-          "DEC 18–20",
-          "NEXT LISTINGS"
-        ]
-      ]
-    },
-    {
-      "id": "youtube",
-      "name": "YOUTUBE",
-      "role": "Building Games With AI, Bounce Bloom",
-      "mode": "waiting",
-      "accent": "#ff5a6e",
-      "prop": "camera",
-      "job": "YouTube now builds its own versions of proven viral formats. The drain race Short (\"Sliding Gap vs Fixed Gap\") went live at noon and has 1,297 views. Short-27, a guess-the-song bounce where the ball plays Ode to Joy (modeled on a 1.6M-view Short), passed Manager's check with a small audio fade fix and waits on Eric's yes. Nothing posts without it.",
-      "heard": "Latest: Dec 16, 12:18 PM ET",
-      "tiles": [
-        [
-          "17",
-          "BOUNCE BLOOM SUBS"
-        ],
-        [
-          "18,076",
-          "BOUNCE BLOOM VIEWS"
-        ],
-        [
-          "1,297",
-          "DRAIN RACE VIEWS"
-        ],
-        [
-          "READY",
-          "GUESS-THE-SONG SHORT"
-        ]
-      ]
-    },
-    {
-      "id": "game",
-      "name": "GAME",
-      "role": "Cosmic Kennel launch, Tidy Keep",
-      "mode": "waiting",
-      "accent": "#ffb000",
-      "prop": "game",
-      "job": "Cosmic Kennel's full visual revamp reached checkpoint 2. It has animated dogs, a rocket that fills in as you pay for the next trip, a lift-off scene, art for all 9 places, 20 alien pups and a Pup Book. All tests pass, and nothing is uploaded or submitted. The weak spot is the lift-off, where Gordon boarding the rocket still looks like he pops in and out.",
-      "heard": "Latest: Dec 16, afternoon",
-      "tiles": [
-        [
-          "DONE",
-          "CHECKPOINT 2"
-        ],
-        [
-          "9",
-          "PLACES WITH ART"
-        ],
-        [
-          "20",
-          "ALIEN PUPS"
-        ],
-        [
-          "NOTHING",
-          "PUBLISHED YET"
-        ]
-      ]
-    },
-    {
-      "id": "email",
-      "name": "EMAIL",
-      "role": "Steam mail watch",
-      "mode": "standby",
-      "accent": "#29e6ff",
-      "prop": "mail",
-      "job": "Still no decision on the $140.56 Super plan refund. x.ai support's bot said at 9:27 AM Dec 11 that a person will review ticket T-M55378, and nothing has come since. Eric has nothing to do. Still watching for Steam mail. Business spending from Nov 1 to Dec 9 is $643.94.",
-      "heard": "Latest report: Dec 12, 9:07 AM ET",
-      "tiles": [
-        [
-          "$643.94",
-          "SPENDING, NOV 1 TO DEC 9"
-        ],
-        [
-          "PENDING",
-          "REFUND TICKET"
-        ],
-        [
-          "ON",
-          "STEAM WATCH"
-        ]
-      ]
-    },
-    {
-      "id": "amazon",
-      "name": "AMAZON",
-      "role": "Deal alerts",
-      "mode": "paused",
-      "accent": "#ffd24a",
-      "prop": "boxes",
-      "job": "Paused until Eric says otherwise (Dec 16).",
-      "heard": "Paused Dec 16",
-      "tiles": [
-        [
-          "PAUSED",
-          "STATUS"
-        ],
-        [
-          "LIVE",
-          "ASSOCIATES"
-        ],
-        [
-          "3",
-          "KDP BOOKS READY"
-        ]
-      ]
-    },
-    {
-      "id": "tiktok",
-      "name": "TIKTOK",
-      "role": "NookAndNap shop",
-      "mode": "paused",
-      "accent": "#29e6ff",
-      "prop": "shop",
-      "job": "Paused at Eric's request. The NookAndNap shop is healthy. No filming until he says go.",
-      "heard": "Paused, still paused as of Dec 16",
-      "tiles": [
-        [
-          "$0",
-          "SALES REPORTED"
-        ],
-        [
-          "5",
-          "MUG DESIGNS"
-        ],
-        [
-          "PAUSED",
-          "STATUS"
-        ]
-      ]
-    },
-    {
-      "id": "grok",
-      "name": "GROK",
-      "role": "Adobe Stock, print shops",
-      "mode": "standby",
-      "accent": "#b58cff",
-      "prop": "flask",
-      "job": "No new work since the Cosmic Kennel trademark screens on Dec 11. Today's focus is Etsy, YouTube and the Cosmic Kennel revamp.",
-      "heard": "Latest: Dec 11, 11:52 AM ET",
-      "progress": {
-        "label": "TEEPUBLIC DESIGNS RE-SEO'D",
-        "done": 15,
-        "total": 15
-      },
-      "tiles": [
-        [
-          "CAUTION",
-          "COSMIC KENNEL TM"
-        ],
-        [
-          "CLEAR",
-          "TAGLINE"
-        ],
-        [
-          "15",
-          "TEEPUBLIC DESIGNS"
-        ],
-        [
-          "36",
-          "ADOBE IN REVIEW"
-        ]
-      ]
-    },
-    {
-      "id": "research",
-      "name": "RESEARCH",
-      "role": "Report-only scout",
-      "mode": "working",
-      "accent": "#7dff9a",
-      "prop": "flask",
-      "job": "Dec 16: ranked the top viral physics Shorts for YouTube (the drain race is #1, at 1.91M views in a day), found where Cosmic Kennel can get accepted (itch, Google Play, then Kongregate) and gave Game an 11-point checklist. It sent Etsy 4 cleared Valentine briefs and 3 bridal shower tags. \"Galentine's\" stays off the list because of live trademarks.",
-      "heard": "Latest: Dec 16, 11:00 AM ET",
-      "tiles": [
-        [
-          "DONE",
-          "VIRAL FORMATS"
-        ],
-        [
-          "DONE",
-          "GAME SITES PLAN"
-        ],
-        [
-          "4",
-          "VALENTINE BRIEFS"
-        ]
-      ]
-    }
+  [
+   "ETSY LISTINGS",
+   "153",
+   "AI line on all 153 · 7 new items built, held until Dec 18 to 20"
   ],
-  "waiting": [
-    {
-      "from": "YouTube",
-      "text": "Say yes or no to posting the guess-the-song Short (\"Can You Guess the Song This Ball Is Playing?\") to Bounce Bloom."
-    },
-    {
-      "from": "Game",
-      "text": "Look at the Cosmic Kennel revamp checkpoint 2 preview and say what to change. The lift-off still looks jumpy."
-    },
-    {
-      "from": "Etsy",
-      "text": "Decide whether to take mugs out of the 20% codes (INKNEW20, THANKYOU20). At 20% off, a $19.99 mug nets about $0.86."
-    },
-    {
-      "from": "Etsy",
-      "text": "OK or skip the \"Grocery List\" retitle on Dinner Plan. The phrase has a pending trademark filing, so Manager suggests skipping it."
-    },
-    {
-      "from": "Research",
-      "text": "Optional: a Kongregate developer account for Cosmic Kennel needs your yes."
-    },
-    {
-      "from": "Etsy",
-      "text": "Decide whether to take mugs out of the 20% codes (INKNEW20, THANKYOU20). At 20% off, a $19.99 mug nets about $0.86."
-    },
-    {
-      "from": "Manager",
-      "text": "Check the $8.99 Google Play charge for \"Fortune Mill\" (Wirefall Finance LLC) today. If you didn't buy it, request a refund in your Play order history."
-    },
-    {
-      "from": "Research",
-      "text": "Optional: the Slapjam #4 game jam (Dec 29 to 31) needs a sign-up, which needs your yes."
-    },
-    {
-      "from": "Game",
-      "text": "OK crash reporting in Tidy Keep (anonymous crash logs only, no analytics or ad IDs) before the Firebase build goes to Google Play."
-    },
-    {
-      "from": "Manager",
-      "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
-    },
-    {
-      "from": "YouTube",
-      "text": "Advanced features are still off on Building Games With AI, which is likely why uploads are capped. You're a manager there, not the owner, so the owner account must do the ID check or make you primary owner. Otherwise it unlocks with channel history."
-    },
-    {
-      "from": "YouTube",
-      "text": "Connect PayPal on Ko-fi so the page can take tips."
-    },
-    {
-      "from": "Grok",
-      "text": "Unlock your Amazon account. That unblocks the KDP books and Merch."
-    },
-    {
-      "from": "Grok",
-      "text": "Retry the Adobe Stock W-9 tax form."
-    },
-    {
-      "from": "Etsy",
-      "text": "A seller photo of you (Gordon is welcome in it)."
-    },
-    {
-      "from": "Manager",
-      "text": "Tidy Keep testers: you paid PrimeTestLab for 25 testers, but only 12 are opted in. Your email asking them to fix that went out at 9:09 PM, and Manager is watching for their reply."
-    },
-    {
-      "from": "Game",
-      "text": "Make the Newgrounds account from your phone. Newgrounds blocks sign-ups from the bot's computer."
-    },
-    {
-      "from": "Game",
-      "text": "Later: set up Play Games Services in Play Console for the 15 Tidy Keep achievements, then send Game the IDs."
-    },
-    {
-      "from": "Game",
-      "text": "Later: set up a Play payments profile (your bank and tax details) and create the $2.99 Remove ads product, so Tidy Keep's Remove ads purchase can go live."
-    },
-    {
-      "from": "Game",
-      "text": "Sign up for GameDistribution yourself. The sign-up's date-of-birth box won't take input on the bot's computer."
-    }
+  [
+   "BOUNCE BLOOM VIEWS",
+   "18,076",
+   "17 public Shorts · public counts, 3:54 PM"
   ],
-  "videos": {
-    "channel": "Bounce Bloom · Building Games With AI",
-    "handle": "@BuildingGamesWithGrokBot",
-    "clips": [
-      {
-        "id": "08k6JDibZJo",
-        "title": "Sliding Gap vs Fixed Gap: Which Funnel Empties First?",
-        "views": "1,297 views",
-        "thumb": "thumbs/08k6JDibZJo.jpg"
-      },
-      {
-        "id": "ThY_UFkmRd8",
-        "title": "Can 1 Ball Escape 12 Spinning Rings?",
-        "views": "1,171 views",
-        "thumb": "thumbs/ThY_UFkmRd8.jpg"
-      },
-      {
-        "id": "1z8UWB3q0BQ",
-        "title": "1 Ball Became 257 Balls Inside a Ring of Closing Spikes",
-        "views": "1,120 views",
-        "thumb": "thumbs/1z8UWB3q0BQ.jpg"
-      },
-      {
-        "id": "iwY-8VzamlE",
-        "title": "1 Ball Became 276 Balls Under a Swinging Blade",
-        "views": "1,576 views",
-        "thumb": "thumbs/iwY-8VzamlE.jpg"
-      },
-      {
-        "id": "Y_e4nNzGEYE",
-        "title": "1 Ball Became 328 Balls on a Spinning Spike Rotor",
-        "views": "1,420 views",
-        "thumb": "thumbs/Y_e4nNzGEYE.jpg"
-      },
-      {
-        "id": "YovDrHGZ2Vk",
-        "title": "Two Portals Clone 1 Ball Into 256",
-        "views": "1,184 views",
-        "thumb": "thumbs/YovDrHGZ2Vk.jpg"
-      },
-      {
-        "id": "j9p1G5_pTHE",
-        "title": "1 Ball Hits a Black Hole and Becomes 256",
-        "views": "1,349 views",
-        "thumb": "thumbs/j9p1G5_pTHE.jpg"
-      },
-      {
-        "id": "ptnBZ9sbs1k",
-        "title": "I Asked My Grok Bot to Build a Farm Game",
-        "views": "656 views",
-        "thumb": "thumbs/ptnBZ9sbs1k.jpg"
-      },
-      {
-        "id": "YJqO578-WFM",
-        "title": "My AI Bot Built a Farm Game With a Mischievous Goat",
-        "views": "537 views",
-        "thumb": "thumbs/YJqO578-WFM.jpg"
-      }
-    ],
-    "upcoming": "Bounce Bloom: the drain race Short is live. The guess-the-song Short (short-27) is checked and waits on Eric's yes."
-  },
-  "feed": [
-    {
-      "t": "Afternoon",
-      "who": "Game",
-      "text": "Cosmic Kennel revamp checkpoint 2 sent to Eric; nothing published."
-    },
-    {
-      "t": "12:20 PM",
-      "who": "Manager",
-      "text": "Checked the guess-the-song Short, added an audio fade and sent it to Eric."
-    },
-    {
-      "t": "12:18 PM",
-      "who": "YouTube",
-      "text": "Guess-the-song Short (short-27) ready; nothing uploaded."
-    },
-    {
-      "t": "12:00 PM",
-      "who": "YouTube",
-      "text": "Drain race Short is live on Bounce Bloom."
-    },
-    {
-      "t": "11:46 AM",
-      "who": "YouTube",
-      "text": "Drain race Short ready; passed Manager's check, sent to Eric, not uploaded."
-    },
-    {
-      "t": "11:36 AM",
-      "who": "Game",
-      "text": "Cosmic Kennel revamp checkpoint 1 done, two hours early."
-    },
-    {
-      "t": "11:00 AM",
-      "who": "Research",
-      "text": "Ranked the top viral physics Shorts; drain race is #1."
-    },
-    {
-      "t": "10:55 AM",
-      "who": "Manager",
-      "text": "YouTube told to build its own versions of proven viral formats."
-    },
-    {
-      "t": "10:49 AM",
-      "who": "Manager",
-      "text": "New rule: Manager checks every render and Etsy re-checks every edit."
-    },
-    {
-      "t": "10:45 AM",
-      "who": "Etsy",
-      "text": "Valentine retitles, mug retitles and two price fixes are live."
-    },
-    {
-      "t": "10:44 AM",
-      "who": "Research",
-      "text": "Plan for where Cosmic Kennel can get accepted, plus an 11-point checklist."
-    },
-    {
-      "t": "10:39 AM",
-      "who": "Manager",
-      "text": "Eric OK'd a full Cosmic Kennel visual revamp."
-    },
-    {
-      "t": "10:12 AM",
-      "who": "Manager",
-      "text": "Eric said Resume after the usage reset."
-    },
-    {
-      "t": "9:27 AM",
-      "who": "YouTube",
-      "text": "Claw Short set to Private; nothing posts without Eric's yes."
-    }
+  [
+   "SUBSCRIBERS",
+   "17",
+   "Bounce Bloom · Building Games With AI has 4"
+  ],
+  [
+   "NEW SHORT",
+   "1,297",
+   "Drain race views since noon · guess-the-song Short waits on Eric"
+  ],
+  [
+   "SPENDING",
+   "$643.94",
+   "Business receipts, Nov 1 to Dec 9 (Email audit)"
   ]
+ ],
+ "foreman": {
+  "title": "FOREMAN GORDON",
+  "line": "The drain race Short is up to 1,297 views since noon. The guess-the-song Short still waits on Eric's yes. Game sent Cosmic Kennel revamp checkpoint 2 with animated dogs, a lift-off scene, art for all 9 places, 20 alien pups and a Pup Book, and nothing is published. Etsy's 7 new items are held until Dec 18 to 20. Sales are still $4.98.",
+  "next": "Next check-in: Dec 16, about 6:00 PM ET"
+ },
+ "stations": [
+  {
+   "id": "etsy",
+   "name": "ETSY",
+   "role": "InkAndYear shop",
+   "mode": "working",
+   "accent": "#ff4fd8",
+   "prop": "mugs",
+   "job": "Resumed Dec 16. Live now: Valentine retitles on Valentine Bingo and Valentine Worksheets, five mugs retitled to lead with a cleared recipient phrase, Net Worth and Debt Payoff raised to $7.49, and the AI-made line added to the 94 descriptions that lacked it (all 153 listings). Built and held until the new-listing pause ends (Dec 18 to 20): Bridal Shower Games, LM7, LM8, a dog Valentine mug, a Valentine letter kit, a friends' compliment jar and classroom writing prompts. It skipped a \"Grocery List\" retitle because of a pending trademark. Every edit now gets re-checked before it goes live.",
+   "heard": "Latest: Dec 16, about 10:45 AM ET",
+   "tiles": [
+    [
+     "$4.98",
+     "SALES TOTAL"
+    ],
+    [
+     "153",
+     "LISTINGS"
+    ],
+    [
+     "7",
+     "NEW ITEMS HELD"
+    ],
+    [
+     "DEC 18–20",
+     "NEXT LISTINGS"
+    ]
+   ]
+  },
+  {
+   "id": "youtube",
+   "name": "YOUTUBE",
+   "role": "Building Games With AI, Bounce Bloom",
+   "mode": "waiting",
+   "accent": "#ff5a6e",
+   "prop": "camera",
+   "job": "YouTube now builds its own versions of proven viral formats. The drain race Short (\"Sliding Gap vs Fixed Gap\") went live at noon and has 1,297 views. Short-27, a guess-the-song bounce where the ball plays Ode to Joy (modeled on a 1.6M-view Short), passed Manager's check with a small audio fade fix and waits on Eric's yes. Nothing posts without it.",
+   "heard": "Latest: Dec 16, 12:18 PM ET",
+   "tiles": [
+    [
+     "17",
+     "BOUNCE BLOOM SUBS"
+    ],
+    [
+     "18,076",
+     "BOUNCE BLOOM VIEWS"
+    ],
+    [
+     "1,297",
+     "DRAIN RACE VIEWS"
+    ],
+    [
+     "READY",
+     "GUESS-THE-SONG SHORT"
+    ]
+   ]
+  },
+  {
+   "id": "game",
+   "name": "GAME",
+   "role": "Cosmic Kennel launch, Tidy Keep",
+   "mode": "waiting",
+   "accent": "#ffb000",
+   "prop": "game",
+   "job": "Cosmic Kennel's full visual revamp reached checkpoint 2. It has animated dogs, a rocket that fills in as you pay for the next trip, a lift-off scene, art for all 9 places, 20 alien pups and a Pup Book. All tests pass, and nothing is uploaded or submitted. The weak spot is the lift-off, where Gordon boarding the rocket still looks like he pops in and out.",
+   "heard": "Latest: Dec 16, afternoon",
+   "tiles": [
+    [
+     "DONE",
+     "CHECKPOINT 2"
+    ],
+    [
+     "9",
+     "PLACES WITH ART"
+    ],
+    [
+     "20",
+     "ALIEN PUPS"
+    ],
+    [
+     "NOTHING",
+     "PUBLISHED YET"
+    ]
+   ]
+  },
+  {
+   "id": "email",
+   "name": "EMAIL",
+   "role": "Steam mail watch",
+   "mode": "standby",
+   "accent": "#29e6ff",
+   "prop": "mail",
+   "job": "Still no decision on the $140.56 Super plan refund. x.ai support's bot said at 9:27 AM Dec 11 that a person will review ticket T-M55378, and nothing has come since. Eric has nothing to do. Still watching for Steam mail. Business spending from Nov 1 to Dec 9 is $643.94.",
+   "heard": "Latest report: Dec 12, 9:07 AM ET",
+   "tiles": [
+    [
+     "$643.94",
+     "SPENDING, NOV 1 TO DEC 9"
+    ],
+    [
+     "PENDING",
+     "REFUND TICKET"
+    ],
+    [
+     "ON",
+     "STEAM WATCH"
+    ]
+   ]
+  },
+  {
+   "id": "amazon",
+   "name": "AMAZON",
+   "role": "Deal alerts",
+   "mode": "paused",
+   "accent": "#ffd24a",
+   "prop": "boxes",
+   "job": "Paused until Eric says otherwise (Dec 16).",
+   "heard": "Paused Dec 16",
+   "tiles": [
+    [
+     "PAUSED",
+     "STATUS"
+    ],
+    [
+     "LIVE",
+     "ASSOCIATES"
+    ],
+    [
+     "3",
+     "KDP BOOKS READY"
+    ]
+   ]
+  },
+  {
+   "id": "tiktok",
+   "name": "TIKTOK",
+   "role": "NookAndNap shop",
+   "mode": "paused",
+   "accent": "#29e6ff",
+   "prop": "shop",
+   "job": "Paused at Eric's request. The NookAndNap shop is healthy. No filming until he says go.",
+   "heard": "Paused, still paused as of Dec 16",
+   "tiles": [
+    [
+     "$0",
+     "SALES REPORTED"
+    ],
+    [
+     "5",
+     "MUG DESIGNS"
+    ],
+    [
+     "PAUSED",
+     "STATUS"
+    ]
+   ]
+  },
+  {
+   "id": "grok",
+   "name": "GROK",
+   "role": "Adobe Stock, print shops",
+   "mode": "standby",
+   "accent": "#b58cff",
+   "prop": "flask",
+   "job": "No new work since the Cosmic Kennel trademark screens on Dec 11. Today's focus is Etsy, YouTube and the Cosmic Kennel revamp.",
+   "heard": "Latest: Dec 11, 11:52 AM ET",
+   "progress": {
+    "label": "TEEPUBLIC DESIGNS RE-SEO'D",
+    "done": 15,
+    "total": 15
+   },
+   "tiles": [
+    [
+     "CAUTION",
+     "COSMIC KENNEL TM"
+    ],
+    [
+     "CLEAR",
+     "TAGLINE"
+    ],
+    [
+     "15",
+     "TEEPUBLIC DESIGNS"
+    ],
+    [
+     "36",
+     "ADOBE IN REVIEW"
+    ]
+   ]
+  },
+  {
+   "id": "research",
+   "name": "RESEARCH",
+   "role": "Report-only scout",
+   "mode": "working",
+   "accent": "#7dff9a",
+   "prop": "flask",
+   "job": "Dec 16: ranked the top viral physics Shorts for YouTube (the drain race is #1, at 1.91M views in a day), found where Cosmic Kennel can get accepted (itch, Google Play, then Kongregate) and gave Game an 11-point checklist. It sent Etsy 4 cleared Valentine briefs and 3 bridal shower tags. \"Galentine's\" stays off the list because of live trademarks.",
+   "heard": "Latest: Dec 16, 11:00 AM ET",
+   "tiles": [
+    [
+     "DONE",
+     "VIRAL FORMATS"
+    ],
+    [
+     "DONE",
+     "GAME SITES PLAN"
+    ],
+    [
+     "4",
+     "VALENTINE BRIEFS"
+    ]
+   ]
+  }
+ ],
+ "waiting": [
+  {
+   "from": "YouTube",
+   "text": "Say yes or no to posting the guess-the-song Short (\"Can You Guess the Song This Ball Is Playing?\") to Bounce Bloom."
+  },
+  {
+   "from": "Game",
+   "text": "Look at the Cosmic Kennel revamp checkpoint 2 preview and say what to change. The lift-off still looks jumpy."
+  },
+  {
+   "from": "Etsy",
+   "text": "Decide whether to take mugs out of the 20% codes (INKNEW20, THANKYOU20). At 20% off, a $19.99 mug nets about $0.86."
+  },
+  {
+   "from": "Etsy",
+   "text": "OK or skip the \"Grocery List\" retitle on Dinner Plan. The phrase has a pending trademark filing, so Manager suggests skipping it."
+  },
+  {
+   "from": "Research",
+   "text": "Optional: a Kongregate developer account for Cosmic Kennel needs your yes."
+  },
+  {
+   "from": "Etsy",
+   "text": "Decide whether to take mugs out of the 20% codes (INKNEW20, THANKYOU20). At 20% off, a $19.99 mug nets about $0.86."
+  },
+  {
+   "from": "Manager",
+   "text": "Check the $8.99 Google Play charge for \"Fortune Mill\" (Wirefall Finance LLC) today. If you didn't buy it, request a refund in your Play order history."
+  },
+  {
+   "from": "Research",
+   "text": "Optional: the Slapjam #4 game jam (Dec 29 to 31) needs a sign-up, which needs your yes."
+  },
+  {
+   "from": "Game",
+   "text": "OK crash reporting in Tidy Keep (anonymous crash logs only, no analytics or ad IDs) before the Firebase build goes to Google Play."
+  },
+  {
+   "from": "Manager",
+   "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
+  },
+  {
+   "from": "YouTube",
+   "text": "Advanced features are still off on Building Games With AI, which is likely why uploads are capped. You're a manager there, not the owner, so the owner account must do the ID check or make you primary owner. Otherwise it unlocks with channel history."
+  },
+  {
+   "from": "YouTube",
+   "text": "Connect PayPal on Ko-fi so the page can take tips."
+  },
+  {
+   "from": "Grok",
+   "text": "Unlock your Amazon account. That unblocks the KDP books and Merch."
+  },
+  {
+   "from": "Grok",
+   "text": "Retry the Adobe Stock W-9 tax form."
+  },
+  {
+   "from": "Etsy",
+   "text": "A seller photo of you (Gordon is welcome in it)."
+  },
+  {
+   "from": "Manager",
+   "text": "Tidy Keep testers: you paid PrimeTestLab for 25 testers, but only 12 are opted in. Your email asking them to fix that went out at 9:09 PM, and Manager is watching for their reply."
+  },
+  {
+   "from": "Game",
+   "text": "Make the Newgrounds account from your phone. Newgrounds blocks sign-ups from the bot's computer."
+  },
+  {
+   "from": "Game",
+   "text": "Later: set up Play Games Services in Play Console for the 15 Tidy Keep achievements, then send Game the IDs."
+  },
+  {
+   "from": "Game",
+   "text": "Later: set up a Play payments profile (your bank and tax details) and create the $2.99 Remove ads product, so Tidy Keep's Remove ads purchase can go live."
+  },
+  {
+   "from": "Game",
+   "text": "Sign up for GameDistribution yourself. The sign-up's date-of-birth box won't take input on the bot's computer."
+  }
+ ],
+ "videos": {
+  "channel": "Bounce Bloom · Building Games With AI",
+  "handle": "@BuildingGamesWithGrokBot",
+  "clips": [
+   {
+    "id": "08k6JDibZJo",
+    "title": "Sliding Gap vs Fixed Gap: Which Funnel Empties First?",
+    "views": "1,458 views",
+    "thumb": "thumbs/08k6JDibZJo.jpg"
+   },
+   {
+    "id": "ThY_UFkmRd8",
+    "title": "Can 1 Ball Escape 12 Spinning Rings?",
+    "views": "1,171 views",
+    "thumb": "thumbs/ThY_UFkmRd8.jpg"
+   },
+   {
+    "id": "1z8UWB3q0BQ",
+    "title": "1 Ball Became 257 Balls Inside a Ring of Closing Spikes",
+    "views": "1,158 views",
+    "thumb": "thumbs/1z8UWB3q0BQ.jpg"
+   },
+   {
+    "id": "iwY-8VzamlE",
+    "title": "1 Ball Became 276 Balls Under a Swinging Blade",
+    "views": "1,621 views",
+    "thumb": "thumbs/iwY-8VzamlE.jpg"
+   },
+   {
+    "id": "Y_e4nNzGEYE",
+    "title": "1 Ball Became 328 Balls on a Spinning Spike Rotor",
+    "views": "1,421 views",
+    "thumb": "thumbs/Y_e4nNzGEYE.jpg"
+   },
+   {
+    "id": "YovDrHGZ2Vk",
+    "title": "Two Portals Clone 1 Ball Into 256",
+    "views": "1,186 views",
+    "thumb": "thumbs/YovDrHGZ2Vk.jpg"
+   },
+   {
+    "id": "j9p1G5_pTHE",
+    "title": "1 Ball Hits a Black Hole and Becomes 256",
+    "views": "1,349 views",
+    "thumb": "thumbs/j9p1G5_pTHE.jpg"
+   },
+   {
+    "id": "ptnBZ9sbs1k",
+    "title": "I Asked My Grok Bot to Build a Farm Game",
+    "views": "656 views",
+    "thumb": "thumbs/ptnBZ9sbs1k.jpg"
+   },
+   {
+    "id": "YJqO578-WFM",
+    "title": "My AI Bot Built a Farm Game With a Mischievous Goat",
+    "views": "537 views",
+    "thumb": "thumbs/YJqO578-WFM.jpg"
+   }
+  ],
+  "upcoming": "Bounce Bloom: the drain race Short is live. The guess-the-song Short (short-27) is checked and waits on Eric's yes."
+ },
+ "feed": [
+  {
+   "t": "Afternoon",
+   "who": "Game",
+   "text": "Cosmic Kennel revamp checkpoint 2 sent to Eric; nothing published."
+  },
+  {
+   "t": "12:20 PM",
+   "who": "Manager",
+   "text": "Checked the guess-the-song Short, added an audio fade and sent it to Eric."
+  },
+  {
+   "t": "12:18 PM",
+   "who": "YouTube",
+   "text": "Guess-the-song Short (short-27) ready; nothing uploaded."
+  },
+  {
+   "t": "12:00 PM",
+   "who": "YouTube",
+   "text": "Drain race Short is live on Bounce Bloom."
+  },
+  {
+   "t": "11:46 AM",
+   "who": "YouTube",
+   "text": "Drain race Short ready; passed Manager's check, sent to Eric, not uploaded."
+  },
+  {
+   "t": "11:36 AM",
+   "who": "Game",
+   "text": "Cosmic Kennel revamp checkpoint 1 done, two hours early."
+  },
+  {
+   "t": "11:00 AM",
+   "who": "Research",
+   "text": "Ranked the top viral physics Shorts; drain race is #1."
+  },
+  {
+   "t": "10:55 AM",
+   "who": "Manager",
+   "text": "YouTube told to build its own versions of proven viral formats."
+  },
+  {
+   "t": "10:49 AM",
+   "who": "Manager",
+   "text": "New rule: Manager checks every render and Etsy re-checks every edit."
+  },
+  {
+   "t": "10:45 AM",
+   "who": "Etsy",
+   "text": "Valentine retitles, mug retitles and two price fixes are live."
+  },
+  {
+   "t": "10:44 AM",
+   "who": "Research",
+   "text": "Plan for where Cosmic Kennel can get accepted, plus an 11-point checklist."
+  },
+  {
+   "t": "10:39 AM",
+   "who": "Manager",
+   "text": "Eric OK'd a full Cosmic Kennel visual revamp."
+  },
+  {
+   "t": "10:12 AM",
+   "who": "Manager",
+   "text": "Eric said Resume after the usage reset."
+  },
+  {
+   "t": "9:27 AM",
+   "who": "YouTube",
+   "text": "Claw Short set to Private; nothing posts without Eric's yes."
+  }
+ ]
 }
