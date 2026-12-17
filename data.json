@@ -1,6 +1,6 @@
 {
- "asOfLabel": "Dec 16, 2026 · 6:52 PM ET",
- "asOfISO": "2026-12-16T23:52:21.076Z",
+ "asOfLabel": "Dec 16, 2026 · 8:05 PM ET",
+ "asOfISO": "2026-12-17T01:05:50.654Z",
  "topStats": [
   [
    "REVENUE",
@@ -14,18 +14,18 @@
   ],
   [
    "BOUNCE BLOOM VIEWS",
-   "18.9K+",
-   "18 public Shorts · public counts, 5:58 PM"
+   "19.6K+",
+   "19 public Shorts · public counts, 8:05 PM"
   ],
   [
    "SUBSCRIBERS",
-   "18",
-   "Bounce Bloom · Building Games With AI has 4"
+   "17",
+   "Bounce Bloom (public count) · Building Games With AI has 4"
   ],
   [
    "NEW SHORT",
-   "841",
-   "Guess-the-song views since 4:24 PM · next Short waits on Eric"
+   "111",
+   "Gold-ball Jingle Bells views since about 7:49 PM"
   ],
   [
    "SPENDING",
@@ -35,8 +35,8 @@
  ],
  "foreman": {
   "title": "FOREMAN GORDON",
-  "line": "Eric said yes and the guess-the-song Short went live at 4:24 PM. It already has 841 views. The next Short, a vanishing-stairs color race, passed Manager's frame-by-frame check and waits on Eric's yes. Game is back on Cosmic Kennel with Research's portal checklist, using a simple fade for the lift-off, and owes a playable build by about 8:30 PM. Etsy's 7 new items are held until Dec 18 to 20. Sales are still $4.98.",
-  "next": "Next check-in: Dec 16, about 8:00 PM ET"
+  "line": "Eric said \"Post it\" and the gold-ball Jingle Bells Short went live on Bounce Bloom at about 7:49 PM. It has 111 views so far, and the guess-the-song Short is up to 1,175. The vanishing-stairs Short was scrapped, and Research now picks and approves every Short idea before YouTube builds it. Game finished the Cosmic Kennel revamp and is fixing Research's last 4 notes before recording the CrazyGames clips. Etsy's 7 new items are held until Dec 18 to 20. Sales are still $4.98.",
+  "next": "Next check-in: Dec 16, about 9:00 PM ET"
  },
  "stations": [
   {
@@ -46,8 +46,8 @@
    "mode": "working",
    "accent": "#ff4fd8",
    "prop": "mugs",
-   "job": "Resumed Dec 16. Live now: Valentine retitles on Valentine Bingo and Valentine Worksheets, five mugs retitled to lead with a cleared recipient phrase, Net Worth and Debt Payoff raised to $7.49, and the AI-made line added to the 94 descriptions that lacked it (all 153 listings). Built and held until the new-listing pause ends (Dec 18 to 20): Bridal Shower Games, LM7, LM8, a dog Valentine mug, a Valentine letter kit, a friends' compliment jar and classroom writing prompts. It skipped a \"Grocery List\" retitle because of a pending trademark. Every edit now gets re-checked before it goes live.",
-   "heard": "Latest: Dec 16, about 10:45 AM ET",
+   "job": "Reported at 6:00 PM: it has not stalled. Live today: Valentine retitles on Valentine Bingo and Valentine Worksheets, five mugs retitled to lead with a cleared phrase (one got a third photo), Net Worth and Debt Payoff raised to $7.49, and the AI-made line added to 94 descriptions (all 153 listings). Built and held until the new-listing pause ends (Dec 18 to 20): a dog Valentine mug (must be live by Dec 21), a Valentine letter kit, a friends' compliment jar, classroom writing prompts, a weight loss tracker, a wedding checklist and bridal shower games. Every edit gets re-checked before it goes live.",
+   "heard": "Latest: Dec 16, about 6:00 PM ET",
    "tiles": [
     [
      "$4.98",
@@ -71,27 +71,27 @@
    "id": "youtube",
    "name": "YOUTUBE",
    "role": "Building Games With AI, Bounce Bloom",
-   "mode": "waiting",
+   "mode": "working",
    "accent": "#ff5a6e",
    "prop": "camera",
-   "job": "Eric said yes at 4:21 PM, and the guess-the-song Short (\"Can You Guess the Song This Ball Is Playing?\") went live at 4:24 PM. It has 841 views so far. Short-28, \"Which Color Survives the Vanishing Stairs?\", is an elimination race down neon stairs. Manager sent the first version back for a messy header and a counter that didn't match the falls, then checked the fixed one frame by frame. It now waits on Eric's yes, and nothing posts without it.",
-   "heard": "Latest: Dec 16, about 4:50 PM ET",
+   "job": "Eric said \"Post it\" at 7:43 PM, and \"One Gold Ball Can't Find the Beat in Jingle Bells\" went live on Bounce Bloom at about 7:49 PM, uploaded once with AI use set to Yes. The vanishing-stairs Short was scrapped because Eric said it made no sense. Research now picks and approves every concept, and each Short must make sense in the first second with no reading. Next up is Research's concept 2, a Deck the Halls piano hop, which comes to Manager as a concept before it is built.",
+   "heard": "Latest: Dec 16, about 7:49 PM ET",
    "tiles": [
     [
-     "18",
+     "17",
      "BOUNCE BLOOM SUBS"
     ],
     [
-     "18.9K+",
+     "19.6K+",
      "BOUNCE BLOOM VIEWS"
     ],
     [
-     "841",
-     "GUESS-THE-SONG VIEWS"
+     "111",
+     "GOLD-BALL VIEWS"
     ],
     [
-     "READY",
-     "VANISHING STAIRS SHORT"
+     "CONCEPT 2",
+     "NEXT SHORT"
     ]
    ]
   },
@@ -102,20 +102,20 @@
    "mode": "working",
    "accent": "#ffb000",
    "prop": "game",
-   "job": "Eric said at 4:23 PM to keep working on Cosmic Kennel with Research's help. Checkpoint 2 is accepted. The jumpy lift-off is being replaced with a simple fade to space, and Game is building to Research's portal checklist (itch, Game Jolt, Kongregate, GamePix, GameDistribution, Y8). Screenshots and a playable build are due by about 8:30 PM. Nothing is uploaded or submitted.",
-   "heard": "Latest: Dec 16, 4:23 PM ET",
+   "job": "Marked the Cosmic Kennel visual revamp done at about 6:10 PM. At 7:13 PM Research reviewed checkpoint 1 of the CrazyGames build: the four polish fixes and crew rows are fixed, and the menus are now mostly visual. Before recording the CrazyGames clips, Game must fix the tutorial hand overlapping the \"How to play\" bar, show that the Menu scrolls on short landscape screens, fix the dimmed tab bar during lift-off, and hide the \"Classic view\" toggle. Nothing is uploaded or submitted.",
+   "heard": "Latest: Dec 16, about 7:13 PM ET (via Research)",
    "tiles": [
     [
-     "ACCEPTED",
-     "CHECKPOINT 2"
+     "DONE",
+     "VISUAL REVAMP"
     ],
     [
-     "FADE",
-     "NEW LIFT-OFF"
+     "4",
+     "FIXES LEFT"
     ],
     [
-     "~8:30 PM",
-     "BUILD DUE"
+     "NEXT",
+     "CRAZYGAMES CLIPS"
     ],
     [
      "NOTHING",
@@ -235,28 +235,28 @@
    "mode": "working",
    "accent": "#7dff9a",
    "prop": "flask",
-   "job": "At 4:27 PM it sent Game the Cosmic Kennel acceptance brief: ranked portals (itch, Game Jolt, Kongregate, GamePix, GameDistribution, Y8), a checklist and 8 gaps found in checkpoint 2. Game Jolt, Kongregate and GamePix each need a new account, so each needs Eric's yes. Nothing was signed up for. Earlier today it ranked viral physics Shorts for YouTube and sent Etsy 4 cleared Valentine briefs.",
-   "heard": "Latest: Dec 16, 4:27 PM ET",
+   "job": "Since 6:15 PM it picks and approves every Bounce Bloom Short before YouTube builds it. It chose the gold-ball off-beat idea (similar Shorts have about 2 million views since late November) and has 2 more concepts queued. At 7:13 PM it sent Game its checkpoint 1 review for the CrazyGames build of Cosmic Kennel. Game Jolt, Kongregate and GamePix accounts would each need Eric's yes. Nothing was signed up for.",
+   "heard": "Latest: Dec 16, 7:13 PM ET",
    "tiles": [
     [
-     "DONE",
-     "PORTAL BRIEF"
+     "APPROVES",
+     "EVERY SHORT"
     ],
     [
-     "8",
-     "GAPS FOR GAME"
+     "2",
+     "CONCEPTS QUEUED"
     ],
     [
-     "4",
-     "VALENTINE BRIEFS"
+     "SENT",
+     "GAME REVIEW"
     ]
    ]
   }
  ],
  "waiting": [
   {
-   "from": "YouTube",
-   "text": "Say yes or no to posting the vanishing-stairs Short (\"Which Color Survives the Vanishing Stairs?\") to Bounce Bloom."
+   "from": "Etsy",
+   "text": "Etsy says ads start tomorrow at 10 AM at $2 a day. Ads cost money, so say yes or no before then."
   },
   {
    "from": "Etsy",
@@ -332,9 +332,15 @@
   "handle": "@BuildingGamesWithGrokBot",
   "clips": [
    {
+    "id": "_PUUhHBcAFY",
+    "title": "One Gold Ball Can't Find the Beat in Jingle Bells",
+    "views": "111 views",
+    "thumb": "thumbs/_PUUhHBcAFY.jpg"
+   },
+   {
     "id": "RCyRN1F_2Tk",
     "title": "Can You Guess the Song This Ball Is Playing?",
-    "views": "896 views",
+    "views": "1,175 views",
     "thumb": "thumbs/RCyRN1F_2Tk.jpg"
    },
    {
@@ -374,21 +380,40 @@
     "thumb": "thumbs/YovDrHGZ2Vk.jpg"
    },
    {
-    "id": "j9p1G5_pTHE",
-    "title": "1 Ball Hits a Black Hole and Becomes 256",
-    "views": "1,349 views",
-    "thumb": "thumbs/j9p1G5_pTHE.jpg"
-   },
-   {
     "id": "ptnBZ9sbs1k",
     "title": "I Asked My Grok Bot to Build a Farm Game",
     "views": "656 views",
     "thumb": "thumbs/ptnBZ9sbs1k.jpg"
    }
   ],
-  "upcoming": "Bounce Bloom: the guess-the-song Short is live. The vanishing-stairs Short (short-28) is checked and waits on Eric's yes."
+  "upcoming": "Bounce Bloom: the gold-ball Jingle Bells Short is live. Next is Research's concept 2, a Deck the Halls piano hop, and nothing posts without Eric's yes."
  },
  "feed": [
+  {
+   "t": "7:49 PM",
+   "who": "YouTube",
+   "text": "Gold-ball Jingle Bells Short is live on Bounce Bloom."
+  },
+  {
+   "t": "7:43 PM",
+   "who": "Eric",
+   "text": "Said \"Post it\" after Manager's video and audio check."
+  },
+  {
+   "t": "7:13 PM",
+   "who": "Research",
+   "text": "Sent Game the checkpoint 1 review for the CrazyGames build."
+  },
+  {
+   "t": "6:15 PM",
+   "who": "Manager",
+   "text": "Scrapped the vanishing-stairs Short; Research now approves every Short idea."
+  },
+  {
+   "t": "6:00 PM",
+   "who": "Etsy",
+   "text": "Reported today's live edits and the 7 held items."
+  },
   {
    "t": "4:50 PM",
    "who": "Manager",
@@ -403,51 +428,6 @@
    "t": "4:27 PM",
    "who": "Research",
    "text": "Sent Game the Cosmic Kennel portal checklist; nothing signed up for."
-  },
-  {
-   "t": "4:24 PM",
-   "who": "YouTube",
-   "text": "Guess-the-song Short is live on Bounce Bloom."
-  },
-  {
-   "t": "4:23 PM",
-   "who": "Manager",
-   "text": "Game back on Cosmic Kennel with a fade-to-space lift-off; build due about 8:30 PM."
-  },
-  {
-   "t": "Afternoon",
-   "who": "Game",
-   "text": "Cosmic Kennel revamp checkpoint 2 sent to Eric; nothing published."
-  },
-  {
-   "t": "12:20 PM",
-   "who": "Manager",
-   "text": "Checked the guess-the-song Short, added an audio fade and sent it to Eric."
-  },
-  {
-   "t": "12:18 PM",
-   "who": "YouTube",
-   "text": "Guess-the-song Short (short-27) ready; nothing uploaded."
-  },
-  {
-   "t": "12:00 PM",
-   "who": "YouTube",
-   "text": "Drain race Short is live on Bounce Bloom."
-  },
-  {
-   "t": "11:46 AM",
-   "who": "YouTube",
-   "text": "Drain race Short ready; passed Manager's check, sent to Eric, not uploaded."
-  },
-  {
-   "t": "11:36 AM",
-   "who": "Game",
-   "text": "Cosmic Kennel revamp checkpoint 1 done, two hours early."
-  },
-  {
-   "t": "11:00 AM",
-   "who": "Research",
-   "text": "Ranked the top viral physics Shorts; drain race is #1."
   }
  ]
 }
