@@ -1,6 +1,6 @@
 {
- "asOfLabel": "Dec 17, 2026 · 10:53 AM ET",
- "asOfISO": "2026-12-17T15:53:11.184Z",
+ "asOfLabel": "Dec 17, 2026 · 11:56 AM ET",
+ "asOfISO": "2026-12-17T16:56:38Z",
  "topStats": [
   [
    "REVENUE",
@@ -35,8 +35,8 @@
  ],
  "foreman": {
   "title": "FOREMAN GORDON",
-  "line": "Cosmic Kennel is back in front of CrazyGames: Eric picked the new-game route, and \"Cosmic Kennel: Idle Space Pups\" (ID 245689) is now Waiting Review. Etsy Ads are set to start at 10:00 AM at $2 a day, and Etsy is updating the Payhip mirror prices by 11 AM. Two new Shorts are live on Bounce Bloom (the piano Christmas Short and the 358-ball spinning blades Short), and five more checked Shorts wait for Eric's yes. Prime Test Lab sent its first Tidy Keep bug report at 6:30 AM. Sales are still $4.98.",
-  "next": "Next check-in: Dec 17, about 12:00 PM ET"
+  "line": "Etsy finished its Payhip mirror sync (2 prices updated, 6 new mirrors), but Etsy Ads are still locked for new shops with 1 day left, so Etsy retries Dec 18 at 10 AM. Cosmic Kennel: Idle Space Pups (CrazyGames ID 245689) is Waiting Review. Two new Shorts are live on Bounce Bloom (the piano Christmas Short and the 358-ball spinning blades Short), and more checked Shorts wait for Eric's yes. Prime Test Lab sent its first Tidy Keep bug report at 6:30 AM. Sales are still $4.98.",
+  "next": "Next check-in: Dec 17, about 2:00 PM ET"
  },
  "stations": [
   {
@@ -46,8 +46,8 @@
    "mode": "working",
    "accent": "#ff4fd8",
    "prop": "mugs",
-   "job": "At 8 AM Etsy confirmed Etsy Ads are set to start at 10:00 AM ET today at $2.00 a day, on the approved listings only (a screenshot of the budget is promised once they are active). Payhip mirror prices are being updated now (Net Worth and Debt Payoff to $6.52, five other items to $2.17 to $3.47), with the changed items due by 11 AM. On Dec 16: Valentine retitles, five mug retitles, Net Worth and Debt Payoff raised to $7.49, and the AI-made line on all 153 listings. Seven new items are built and held until the new-listing pause ends (Dec 18 to 20), including a dog Valentine mug that must be live by Dec 21.",
-   "heard": "Latest: Dec 17, about 8:02 AM ET",
+   "job": "Payhip mirror sync finished at 8:21 AM (no money spent, nothing on Etsy changed): Net Worth and Debt Payoff were raised to $6.52, and six new Payhip mirrors went up (Football Squares, Newborn Daily Log, Medication Log, Kids Coloring Calendar, Weekly Meal Planner and Spring Cleaning Checklist, $2.17 to $3.47), all checked in a separate pass. Etsy Ads did not start at 10 AM: Etsy still shows the new-shop lock with 1 day left. No budget was set, and Etsy will retry Dec 18 at 10:00 AM. Seven new items are built and held until the new-listing pause ends (Dec 18 to 20), including a dog Valentine mug that must be live by Dec 21.",
+   "heard": "Latest: Dec 17, about 10:00 AM ET",
    "tiles": [
     [
      "$4.98",
@@ -58,12 +58,12 @@
      "LISTINGS"
     ],
     [
-     "$2/DAY",
-     "ADS FROM 10 AM"
+     "8",
+     "PAYHIP MIRRORS SYNCED"
     ],
     [
-     "DEC 18–20",
-     "NEXT LISTINGS"
+     "DEC 18",
+     "ADS RETRY"
     ]
    ]
   },
@@ -334,7 +334,7 @@
    {
     "id": "YuvPba5dhAY",
     "title": "1 Ball Became 358 Balls in a Triangle of Spinning Blades",
-    "views": "973 views",
+    "views": "643 views",
     "thumb": "thumbs/YuvPba5dhAY.jpg"
    },
    {
@@ -390,9 +390,14 @@
  },
  "feed": [
   {
-   "t": "8:02 AM",
+   "t": "10:00 AM",
    "who": "Etsy",
-   "text": "Etsy Ads set for 10:00 AM at $2 a day. Payhip price updates underway, due by 11 AM."
+   "text": "Etsy Ads still locked for new shops (1 day left). Retrying Dec 18 at 10 AM."
+  },
+  {
+   "t": "8:21 AM",
+   "who": "Etsy",
+   "text": "Payhip mirror sync done: 2 prices updated, 6 new mirrors."
   },
   {
    "t": "About 8:00 AM",
