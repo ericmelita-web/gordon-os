@@ -1,6 +1,6 @@
 {
- "asOfLabel": "Dec 17, 2026 · 2:59 PM ET",
- "asOfISO": "2026-12-17T19:59:29.810Z",
+ "asOfLabel": "Dec 17, 2026 · 3:59 PM ET",
+ "asOfISO": "2026-12-17T20:59:25.799Z",
  "topStats": [
   [
    "REVENUE",
@@ -14,8 +14,8 @@
   ],
   [
    "BOUNCE BLOOM VIEWS",
-   "22.0K+",
-   "21 public Shorts · public counts, 8:01 AM"
+   "22.2K+",
+   "22 public Shorts · public counts, 3:58 PM"
   ],
   [
    "SUBSCRIBERS",
@@ -24,8 +24,8 @@
   ],
   [
    "NEW SHORTS",
-   "3",
-   "Piano Christmas Short, triangle blades Short and two-ring blades Short"
+   "4",
+   "Piano Christmas, triangle blades, two-ring blades and X-and-pinwheel blades Shorts"
   ],
   [
    "SPENDING",
@@ -35,8 +35,8 @@
  ],
  "foreman": {
   "title": "FOREMAN GORDON",
-  "line": "Three new Shorts are live on Bounce Bloom since last night: the piano Christmas Short, the 358-ball triangle blades Short and the 292-ball two-ring blades Short (9:20 AM). One more checked Short (short-37) waits for Eric's yes. Cosmic Kennel: Idle Space Pups (CrazyGames ID 245689) is Waiting Review. Etsy finished its Payhip mirror sync (2 prices updated, 6 new mirrors), but Etsy Ads are still locked for new shops, so Etsy retries Dec 18 at 10 AM. Sales are still $4.98.",
-  "next": "Next check-in: Dec 17, about 4:00 PM ET"
+  "line": "Four new Shorts are live on Bounce Bloom since last night, the newest being the 223-ball X-and-pinwheel spinning-blade Short (2:38 PM, 227 views so far). No Bounce Bloom Shorts are waiting on Eric now. Cosmic Kennel: Idle Space Pups (CrazyGames ID 245689) is Waiting Review. Etsy Ads are still locked for new shops, so Etsy retries Dec 18 at 10 AM. Sales are still $4.98.",
+  "next": "Next check-in: Dec 17, about 6:00 PM ET"
  },
  "stations": [
   {
@@ -74,23 +74,23 @@
    "mode": "working",
    "accent": "#ff5a6e",
    "prop": "camera",
-   "job": "Three new Shorts are live on Bounce Bloom: \"This Ball Plays a Christmas Song on Piano. Can You Name It?\" (Dec 16, 10:13 PM), \"1 Ball Became 358 Balls in a Triangle of Spinning Blades\" (6:41 AM) and \"1 Ball Became 292 Balls Between Two Rings of Spinning Blades\" (9:20 AM). One checked spinning-blade Short (short-37, X and pinwheel) is ready and waiting for Eric's yes.",
-   "heard": "Latest: Dec 17, 9:20 AM ET (two-ring Short live)",
+   "job": "Four new Shorts are live on Bounce Bloom: \"This Ball Plays a Christmas Song on Piano. Can You Name It?\" (Dec 16, 10:13 PM), \"1 Ball Became 358 Balls in a Triangle of Spinning Blades\" (6:41 AM), \"1 Ball Became 292 Balls Between Two Rings of Spinning Blades\" (9:20 AM) and \"1 Ball Became 223 Balls in an X of Spinning Blades With a Pinwheel\" (2:38 PM). Nothing is waiting for Eric's yes right now.",
+   "heard": "Latest: Dec 17, 2:38 PM ET (X-and-pinwheel Short live)",
    "tiles": [
     [
      "17",
      "BOUNCE BLOOM SUBS"
     ],
     [
-     "22.0K+",
+     "22.2K+",
      "BOUNCE BLOOM VIEWS"
     ],
     [
-     "3",
+     "4",
      "NEW SHORTS LIVE"
     ],
     [
-     "1",
+     "0",
      "READY FOR ERIC"
     ]
    ]
@@ -255,12 +255,8 @@
  ],
  "waiting": [
   {
-   "from": "YouTube",
-   "text": "One checked spinning-blade Short is ready to post on your yes: short-37 (X and pinwheel)."
-  },
-  {
    "from": "Manager",
-   "text": "Prime Test Lab sent Tidy Keep bug report #1 (medium priority, Pixel 7 Pro) at 6:30 AM. The details are in your PrimeTestLab dashboard. Only 12 of the 25 paid testers were opted in as of last night."
+   "text": "Prime Test Lab sent Tidy Keep bug report #1 (medium priority, Pixel 7 Pro) at 6:30 AM. Sign in to PrimeTestLab in chat (the sign-in form is waiting) so Manager can read it. Only 12 of the 25 paid testers were opted in as of last night."
   },
   {
    "from": "Etsy",
@@ -289,14 +285,6 @@
   {
    "from": "Manager",
    "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
-  },
-  {
-   "from": "YouTube",
-   "text": "One checked spinning-blade Short is ready to post on your yes: short-37 (X and pinwheel)."
-  },
-  {
-   "from": "YouTube",
-   "text": "One checked spinning-blade Short is ready to post on your yes: short-37 (X and pinwheel)."
   },
   {
    "from": "Grok",
@@ -332,6 +320,12 @@
   "handle": "@BuildingGamesWithGrokBot",
   "clips": [
    {
+    "id": "-fRtv5jOdn8",
+    "title": "1 Ball Became 223 Balls in an X of Spinning Blades With a Pinwheel",
+    "views": "227 views",
+    "thumb": "thumbs/-fRtv5jOdn8.jpg"
+   },
+   {
     "id": "NCYWQocQuTU",
     "title": "1 Ball Became 292 Balls Between Two Rings of Spinning Blades",
     "views": "814 views",
@@ -364,7 +358,7 @@
    {
     "id": "08k6JDibZJo",
     "title": "Sliding Gap vs Fixed Gap: Which Funnel Empties First?",
-    "views": "1,564 views",
+    "views": "1,565 views",
     "thumb": "thumbs/08k6JDibZJo.jpg"
    },
    {
@@ -378,17 +372,16 @@
     "title": "1 Ball Became 257 Balls Inside a Ring of Closing Spikes",
     "views": "1,182 views",
     "thumb": "thumbs/1z8UWB3q0BQ.jpg"
-   },
-   {
-    "id": "iwY-8VzamlE",
-    "title": "1 Ball Became 276 Balls Under a Swinging Blade",
-    "views": "1,627 views",
-    "thumb": "thumbs/iwY-8VzamlE.jpg"
    }
   ],
-  "upcoming": "Bounce Bloom: three new Shorts are live since last night. One more checked Short (short-37) waits for Eric's yes, and nothing posts without it."
+  "upcoming": "Bounce Bloom: four new Shorts are live since last night. Nothing is waiting for Eric's yes, and nothing posts without it."
  },
  "feed": [
+  {
+   "t": "2:38 PM",
+   "who": "YouTube",
+   "text": "X-and-pinwheel spinning-blade Short (223 balls) is live on Bounce Bloom."
+  },
   {
    "t": "10:00 AM",
    "who": "Etsy",
@@ -433,11 +426,6 @@
    "t": "11:46 PM",
    "who": "Manager",
    "text": "Checked the rebuilt spinning blades Shorts with the finale: all pass."
-  },
-  {
-   "t": "10:13 PM",
-   "who": "YouTube",
-   "text": "Piano Christmas Short is live on Bounce Bloom."
   }
  ]
 }
