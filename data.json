@@ -1,6 +1,6 @@
 {
- "asOfLabel": "Dec 17, 2026 · 4:53 PM ET",
- "asOfISO": "2026-12-17T21:53:57.873Z",
+ "asOfLabel": "Dec 17, 2026 · 5:59 PM ET",
+ "asOfISO": "2026-12-17T22:59:46.279Z",
  "topStats": [
   [
    "REVENUE",
@@ -14,8 +14,8 @@
   ],
   [
    "BOUNCE BLOOM VIEWS",
-   "22.2K+",
-   "22 public Shorts · public counts, 3:58 PM"
+   "22.4K+",
+   "22 public Shorts · public counts, 5:59 PM"
   ],
   [
    "SUBSCRIBERS",
@@ -35,8 +35,8 @@
  ],
  "foreman": {
   "title": "FOREMAN GORDON",
-  "line": "Four new Shorts are live on Bounce Bloom since last night, the newest being the 223-ball X-and-pinwheel spinning-blade Short (2:38 PM, 227 views so far). No Bounce Bloom Shorts are waiting on Eric now. Cosmic Kennel: Idle Space Pups (CrazyGames ID 245689) is Waiting Review. Etsy Ads are still locked for new shops, so Etsy retries Dec 18 at 10 AM. Sales are still $4.98.",
-  "next": "Next check-in: Dec 17, about 6:00 PM ET"
+  "line": "Four new Shorts are live on Bounce Bloom since last night (the 223-ball X-and-pinwheel Short is up to 452 views), and three more (short-38, short-39, short-40) passed Manager's check for scheduling. Eric approved the Written in Marble (@WrittenInMarble) stoic channel pivot; Ep 1 was re-voiced with ElevenLabs via Fal, and Manager placed it on QA hold at 5:57 PM to fix voice grit against Eric's TikTok reference. Cosmic Kennel (CrazyGames ID 245689) is Waiting Review, Etsy retries Ads Dec 18 at 10 AM, and sales are still $4.98.",
+  "next": "Next check-in: Dec 17, about 8:00 PM ET"
  },
  "stations": [
   {
@@ -70,28 +70,28 @@
   {
    "id": "youtube",
    "name": "YOUTUBE",
-   "role": "Building Games With AI, Bounce Bloom",
+   "role": "Bounce Bloom, Written in Marble, Building Games With AI",
    "mode": "working",
    "accent": "#ff5a6e",
    "prop": "camera",
-   "job": "Four new Shorts are live on Bounce Bloom: \"This Ball Plays a Christmas Song on Piano. Can You Name It?\" (Dec 16, 10:13 PM), \"1 Ball Became 358 Balls in a Triangle of Spinning Blades\" (6:41 AM), \"1 Ball Became 292 Balls Between Two Rings of Spinning Blades\" (9:20 AM) and \"1 Ball Became 223 Balls in an X of Spinning Blades With a Pinwheel\" (2:38 PM). Nothing is waiting for Eric's yes right now.",
-   "heard": "Latest: Dec 17, 2:38 PM ET (X-and-pinwheel Short live)",
+   "job": "Four new Shorts are live on Bounce Bloom since last night, and three more (short-38 Hourglass Crusher, short-39 Frost Prism, short-40 Arcade Blade Vault) passed Manager's independent check for scheduling. Eric approved the Written in Marble (@WrittenInMarble) stoic pivot at 4:48 PM and paid Fal voices at 5:50 PM. YouTube rebuilt Ep 1 with ElevenLabs, and Manager put it on QA hold at 5:57 PM to match the grittier TikTok reference voices before showing Eric.",
+   "heard": "Latest: Dec 17, 5:57 PM ET (YOU-51 Ep 1 QA hold)",
    "tiles": [
     [
      "17",
      "BOUNCE BLOOM SUBS"
     ],
     [
-     "22.2K+",
+     "22.4K+",
      "BOUNCE BLOOM VIEWS"
     ],
     [
-     "4",
-     "NEW SHORTS LIVE"
+     "3",
+     "SHORTS CLEARED"
     ],
     [
-     "0",
-     "READY FOR ERIC"
+     "QA HOLD",
+     "WRITTEN IN MARBLE EP 1"
     ]
    ]
   },
@@ -235,20 +235,20 @@
    "mode": "working",
    "accent": "#7dff9a",
    "prop": "flask",
-   "job": "Picks and approves every Bounce Bloom Short before YouTube builds it. It signed off on the piano Christmas Short (now live) and the five Shorts waiting for Eric. At 5:58 AM it said Cosmic Kennel r5 was ready for CrazyGames with no blockers, as long as the Dec 17 preview clips are used. Since the old entry is locked, it's asking Eric whether a new-game submission counts as his \"resubmit\" yes.",
-   "heard": "Latest: Dec 17, about 6:00 AM ET",
+   "job": "Finished RES-46 (Motivational Shorts) and sent voice spec B-20261217-MOTIV3 to YouTube for Written in Marble (recommending Fal ElevenLabs v4 Chris + Bill at about $0.037/Short, with a Dec 31 default-voice retirement note). Also picks and approves every Bounce Bloom Short before YouTube builds it, and cleared Cosmic Kennel r5 for CrazyGames.",
+   "heard": "Latest: Dec 17, 5:57 PM ET (voice spec sent)",
    "tiles": [
+    [
+     "DONE",
+     "RES-46"
+    ],
+    [
+     "SENT",
+     "VOICE SPEC"
+    ],
     [
      "APPROVES",
      "EVERY SHORT"
-    ],
-    [
-     "YES",
-     "CK READY"
-    ],
-    [
-     "DEC 20",
-     "CG CUTOFF"
     ]
    ]
   }
@@ -322,19 +322,19 @@
    {
     "id": "-fRtv5jOdn8",
     "title": "1 Ball Became 223 Balls in an X of Spinning Blades With a Pinwheel",
-    "views": "305 views",
+    "views": "452 views",
     "thumb": "thumbs/-fRtv5jOdn8.jpg"
    },
    {
     "id": "NCYWQocQuTU",
     "title": "1 Ball Became 292 Balls Between Two Rings of Spinning Blades",
-    "views": "814 views",
+    "views": "815 views",
     "thumb": "thumbs/NCYWQocQuTU.jpg"
    },
    {
     "id": "YuvPba5dhAY",
     "title": "1 Ball Became 358 Balls in a Triangle of Spinning Blades",
-    "views": "1,088 views",
+    "views": "1,099 views",
     "thumb": "thumbs/YuvPba5dhAY.jpg"
    },
    {
@@ -346,7 +346,7 @@
    {
     "id": "_PUUhHBcAFY",
     "title": "One Gold Ball Can't Find the Beat in Jingle Bells",
-    "views": "1,025 views",
+    "views": "1,029 views",
     "thumb": "thumbs/_PUUhHBcAFY.jpg"
    },
    {
@@ -370,13 +370,33 @@
    {
     "id": "1z8UWB3q0BQ",
     "title": "1 Ball Became 257 Balls Inside a Ring of Closing Spikes",
-    "views": "1,182 views",
+    "views": "1,201 views",
     "thumb": "thumbs/1z8UWB3q0BQ.jpg"
    }
   ],
-  "upcoming": "Bounce Bloom: four new Shorts are live since last night. Nothing is waiting for Eric's yes, and nothing posts without it."
+  "upcoming": "Bounce Bloom: four new Shorts are live since last night, and short-38, short-39 and short-40 passed Manager's check for scheduling. Written in Marble Ep 1 is in QA revision for grittier ElevenLabs voices."
  },
  "feed": [
+  {
+   "t": "5:57 PM",
+   "who": "Manager",
+   "text": "Placed Written in Marble Ep 1 (ElevenLabs cut) on QA hold to fix voice grit against the TikTok reference."
+  },
+  {
+   "t": "5:57 PM",
+   "who": "Research",
+   "text": "Sent Written in Marble voice spec (B-20261217-MOTIV3) to YouTube."
+  },
+  {
+   "t": "4:48 PM",
+   "who": "Manager",
+   "text": "Eric approved the Written in Marble (@WrittenInMarble) stoic channel rebrand and first 3 episodes."
+  },
+  {
+   "t": "4:45 PM",
+   "who": "Manager",
+   "text": "Cleared Bounce Bloom short-38, short-39 and short-40 after independent checks."
+  },
   {
    "t": "2:38 PM",
    "who": "YouTube",
@@ -406,26 +426,6 @@
    "t": "6:41 AM",
    "who": "YouTube",
    "text": "Spinning blades Short with the ring-shatter finale is live on Bounce Bloom."
-  },
-  {
-   "t": "6:30 AM",
-   "who": "Prime Test Lab",
-   "text": "Sent Tidy Keep bug report #1 (medium priority)."
-  },
-  {
-   "t": "5:58 AM",
-   "who": "Research",
-   "text": "Cosmic Kennel r5 is ready for CrazyGames, no blockers."
-  },
-  {
-   "t": "5:33 AM",
-   "who": "Manager",
-   "text": "Said yes, r5 is ready to resubmit."
-  },
-  {
-   "t": "11:46 PM",
-   "who": "Manager",
-   "text": "Checked the rebuilt spinning blades Shorts with the finale: all pass."
   }
  ]
 }
