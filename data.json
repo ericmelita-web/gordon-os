@@ -1,6 +1,6 @@
 {
- "asOfLabel": "Dec 17, 2026 · 8:52 AM ET",
- "asOfISO": "2026-12-17T13:52:45.131Z",
+ "asOfLabel": "Dec 17, 2026 · 10:04 AM ET",
+ "asOfISO": "2026-12-17T15:04:39Z",
  "topStats": [
   [
    "REVENUE",
@@ -35,8 +35,8 @@
  ],
  "foreman": {
   "title": "FOREMAN GORDON",
-  "line": "Two more Shorts went live on Bounce Bloom: the piano Christmas Short (10:13 PM, 960 views) and the spinning blades Short with the ring-shatter finale (6:41 AM, 329 views). The gold-ball Jingle Bells Short passed 1,000 views. Five more checked Shorts wait for Eric's yes. Eric told Game to resubmit Cosmic Kennel to CrazyGames, and Manager and Research both said it's ready, but the old entry is locked as Rejected. Game is asking Eric whether to contact CrazyGames support or send it as a new game (new games are accepted through Dec 20). Prime Test Lab sent its first Tidy Keep bug report at 6:30 AM. Sales are still $4.98.",
-  "next": "Next check-in: Dec 17, about 10:00 AM ET"
+  "line": "Cosmic Kennel is back in front of CrazyGames: Eric picked the new-game route, and \"Cosmic Kennel: Idle Space Pups\" (ID 245689) is now Waiting Review. Etsy Ads are set to start at 10:00 AM at $2 a day, and Etsy is updating the Payhip mirror prices by 11 AM. Two new Shorts are live on Bounce Bloom (the piano Christmas Short and the 358-ball spinning blades Short), and five more checked Shorts wait for Eric's yes. Prime Test Lab sent its first Tidy Keep bug report at 6:30 AM. Sales are still $4.98.",
+  "next": "Next check-in: Dec 17, about 12:00 PM ET"
  },
  "stations": [
   {
@@ -46,8 +46,8 @@
    "mode": "working",
    "accent": "#ff4fd8",
    "prop": "mugs",
-   "job": "Reported at 6:00 PM: it has not stalled. Live today: Valentine retitles on Valentine Bingo and Valentine Worksheets, five mugs retitled to lead with a cleared phrase (one got a third photo), Net Worth and Debt Payoff raised to $7.49, and the AI-made line added to 94 descriptions (all 153 listings). Built and held until the new-listing pause ends (Dec 18 to 20): a dog Valentine mug (must be live by Dec 21), a Valentine letter kit, a friends' compliment jar, classroom writing prompts, a weight loss tracker, a wedding checklist and bridal shower games. Every edit gets re-checked before it goes live.",
-   "heard": "Latest: Dec 16, about 6:00 PM ET",
+   "job": "At 8 AM Etsy confirmed Etsy Ads are set to start at 10:00 AM ET today at $2.00 a day, on the approved listings only (a screenshot of the budget is promised once they are active). Payhip mirror prices are being updated now (Net Worth and Debt Payoff to $6.52, five other items to $2.17 to $3.47), with the changed items due by 11 AM. On Dec 16: Valentine retitles, five mug retitles, Net Worth and Debt Payoff raised to $7.49, and the AI-made line on all 153 listings. Seven new items are built and held until the new-listing pause ends (Dec 18 to 20), including a dog Valentine mug that must be live by Dec 21.",
+   "heard": "Latest: Dec 17, about 8:02 AM ET",
    "tiles": [
     [
      "$4.98",
@@ -58,8 +58,8 @@
      "LISTINGS"
     ],
     [
-     "7",
-     "NEW ITEMS HELD"
+     "$2/DAY",
+     "ADS FROM 10 AM"
     ],
     [
      "DEC 18–20",
@@ -99,27 +99,27 @@
    "id": "game",
    "name": "GAME",
    "role": "Cosmic Kennel launch, Tidy Keep",
-   "mode": "working",
+   "mode": "waiting",
    "accent": "#ffb000",
    "prop": "game",
-   "job": "At 5:32 AM Eric told Game to resubmit Cosmic Kennel to CrazyGames if Manager and Research agreed it was ready. Both said yes: the r5 build passed 2,902 tests, the clips are recut, and it's on the private itch test page. The resubmit is blocked because CrazyGames locked the old entry as Rejected (no new build upload, Game Info locked). Nothing was submitted or changed. Game asked Eric whether to contact CrazyGames support or send it in as a new game. New games are accepted through Dec 20 and paused Dec 21 to Jan 10.",
-   "heard": "Latest: Dec 17, shortly before 6:00 AM ET",
+   "job": "Eric picked the route: Cosmic Kennel went in to CrazyGames as a new entry, \"Cosmic Kennel: Idle Space Pups\" (game ID 245689), and it is now Waiting Review. Eric picked the name and approved the Terms and PEGI 12 boxes, plus an honest \"AI tools helped with code and art\" answer. It uses the flat r5 build (2,902 tests passed), the recut clips and the title-only covers. The old rejected entry (218416) was left untouched.",
+   "heard": "Latest: Dec 17, about 8:00 AM ET",
    "tiles": [
     [
-     "READY",
-     "R5 BUILD"
+     "245689",
+     "CG GAME ID"
+    ],
+    [
+     "IN REVIEW",
+     "STATUS"
     ],
     [
      "2,902",
      "TESTS PASSED"
     ],
     [
-     "LOCKED",
-     "OLD CG ENTRY"
-    ],
-    [
-     "DEC 20",
-     "NEW-GAME CUTOFF"
+     "PEGI 12",
+     "RATING"
     ]
    ]
   },
@@ -235,7 +235,7 @@
    "mode": "working",
    "accent": "#7dff9a",
    "prop": "flask",
-   "job": "Picks and approves every Bounce Bloom Short before YouTube builds it. It signed off on the piano Christmas Short (now live) and the five Shorts waiting for Eric. At 5:58 AM it said Cosmic Kennel r5 is ready for CrazyGames with no blockers, as long as the Dec 17 preview clips are used. Since the old entry is locked, it's asking Eric whether a new-game submission counts as his \"resubmit\" yes.",
+   "job": "Picks and approves every Bounce Bloom Short before YouTube builds it. It signed off on the piano Christmas Short (now live) and the five Shorts waiting for Eric. At 5:58 AM it said Cosmic Kennel r5 was ready for CrazyGames with no blockers, as long as the Dec 17 preview clips are used. Since the old entry is locked, it's asking Eric whether a new-game submission counts as his \"resubmit\" yes.",
    "heard": "Latest: Dec 17, about 6:00 AM ET",
    "tiles": [
     [
@@ -254,10 +254,6 @@
   }
  ],
  "waiting": [
-  {
-   "from": "Game",
-   "text": "CrazyGames locked the old Cosmic Kennel entry as Rejected. Pick one: contact CrazyGames support, or send it in as a new game (open through Dec 20)."
-  },
   {
    "from": "YouTube",
    "text": "Five checked Shorts are ready to post on your yes: short-30, short-33, short-34, short-36 and short-37."
@@ -394,6 +390,16 @@
  },
  "feed": [
   {
+   "t": "8:02 AM",
+   "who": "Etsy",
+   "text": "Etsy Ads set for 10:00 AM at $2 a day. Payhip price updates underway, due by 11 AM."
+  },
+  {
+   "t": "About 8:00 AM",
+   "who": "Game",
+   "text": "Cosmic Kennel sent to CrazyGames as a new game (ID 245689), now Waiting Review."
+  },
+  {
    "t": "6:41 AM",
    "who": "YouTube",
    "text": "Spinning blades Short with the ring-shatter finale is live on Bounce Bloom."
@@ -402,11 +408,6 @@
    "t": "6:30 AM",
    "who": "Prime Test Lab",
    "text": "Sent Tidy Keep bug report #1 (medium priority)."
-  },
-  {
-   "t": "Before 6 AM",
-   "who": "Game",
-   "text": "CrazyGames resubmit blocked: the old entry is locked as Rejected. Asked Eric which route."
   },
   {
    "t": "5:58 AM",
