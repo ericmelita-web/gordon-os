@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 16, 2026 · 10:03 PM ET",
-  "asOfISO": "2026-12-17T03:03:43.424Z",
+  "asOfLabel": "Dec 17, 2026 · 8:01 AM ET",
+  "asOfISO": "2026-12-17T13:01:25.335Z",
   "topStats": [
     [
       "REVENUE",
@@ -14,8 +14,8 @@
     ],
     [
       "BOUNCE BLOOM VIEWS",
-      "19.6K+",
-      "19 public Shorts · public counts, 10:00 PM"
+      "22.0K+",
+      "21 public Shorts · public counts, 8:01 AM"
     ],
     [
       "SUBSCRIBERS",
@@ -23,9 +23,9 @@
       "Bounce Bloom (public count) · Building Games With AI has 4"
     ],
     [
-      "NEW SHORT",
-      "721",
-      "Gold-ball Jingle Bells views since about 7:49 PM"
+      "NEW SHORTS",
+      "2",
+      "Piano Christmas Short (960 views) and spinning blades Short (329 views)"
     ],
     [
       "SPENDING",
@@ -35,8 +35,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "The gold-ball Jingle Bells Short is up to 721 views since it went live at about 7:49 PM, and the guess-the-song Short has 1,247. Research picks and approves every Short idea, and concept 2 (a Deck the Halls piano hop) comes to Manager before it's built. Game put a private, password-protected Cosmic Kennel test build on itch at Eric's OK. Research's final CrazyGames review says not yet: both preview clips need re-edits, and sending it needs Eric's yes. Etsy's 7 new items are held until Dec 18 to 20. Sales are still $4.98.",
-    "next": "Next check-in: Dec 17, about 8:00 AM ET"
+    "line": "Two more Shorts went live on Bounce Bloom: the piano Christmas Short (10:13 PM, 960 views) and the spinning blades Short with the ring-shatter finale (6:41 AM, 329 views). The gold-ball Jingle Bells Short passed 1,000 views. Five more checked Shorts wait for Eric's yes. Eric told Game to resubmit Cosmic Kennel to CrazyGames, and Manager and Research both said it's ready, but the old entry is locked as Rejected. Game is asking Eric whether to contact CrazyGames support or send it as a new game (new games are accepted through Dec 20). Prime Test Lab sent its first Tidy Keep bug report at 6:30 AM. Sales are still $4.98.",
+    "next": "Next check-in: Dec 17, about 10:00 AM ET"
   },
   "stations": [
     {
@@ -74,24 +74,24 @@
       "mode": "working",
       "accent": "#ff5a6e",
       "prop": "camera",
-      "job": "Eric said \"Post it\" at 7:43 PM, and \"One Gold Ball Can't Find the Beat in Jingle Bells\" went live on Bounce Bloom at about 7:49 PM, uploaded once with AI use set to Yes. The vanishing-stairs Short was scrapped because Eric said it made no sense. Research now picks and approves every concept, and each Short must make sense in the first second with no reading. Next up is Research's concept 2, a Deck the Halls piano hop, which comes to Manager as a concept before it is built.",
-      "heard": "Latest: Dec 16, about 7:49 PM ET",
+      "job": "Two new Shorts are live on Bounce Bloom: \"This Ball Plays a Christmas Song on Piano. Can You Name It?\" (Research's concept 2, posted at about 10:13 PM Dec 16) and \"1 Ball Became 358 Balls in a Triangle of Spinning Blades\" (posted at about 6:41 AM, with the ring-shatter finale Eric asked for). Eric turned down two others (64 floors and the spiral). Five more Shorts passed Research's sign-off and Manager's video, audio and spelling checks and are waiting for Eric's yes: short-30 (straight vs zigzag), short-33 (golden bell slingshot), short-34 (piano stairs), short-36 (two rings of blades) and short-37 (X of blades).",
+      "heard": "Latest: Dec 17, about 6:41 AM ET (new Short live)",
       "tiles": [
         [
           "17",
           "BOUNCE BLOOM SUBS"
         ],
         [
-          "19.6K+",
+          "22.0K+",
           "BOUNCE BLOOM VIEWS"
         ],
         [
-          "721",
-          "GOLD-BALL VIEWS"
+          "2",
+          "NEW SHORTS LIVE"
         ],
         [
-          "CONCEPT 2",
-          "NEXT SHORT"
+          "5",
+          "READY FOR ERIC"
         ]
       ]
     },
@@ -102,24 +102,24 @@
       "mode": "working",
       "accent": "#ffb000",
       "prop": "game",
-      "job": "At Eric's OK (7:48 PM), the Cosmic Kennel v0.9 test build is on a private, password-protected itch page, and Game sent him the link. The public page wasn't touched. The CrazyGames version is built: all 17 test suites pass, it has an SDK build without ads, and 17-second 1080p clips. Research's final review at 8:17 PM says not yet: both preview clips need re-edits to fix three abrupt cuts at 0:09 to 0:13, and the cover's subtitle text may break CrazyGames' cover rules. Nothing has been submitted, and sending it needs Eric's yes.",
-      "heard": "Latest: Dec 16, about 8:17 PM ET (via Research)",
+      "job": "At 5:32 AM Eric told Game to resubmit Cosmic Kennel to CrazyGames if Manager and Research agreed it was ready. Both said yes: the r5 build passed 2,902 tests, the clips are recut, and it's on the private itch test page. The resubmit is blocked because CrazyGames locked the old entry as Rejected (no new build upload, Game Info locked). Nothing was submitted or changed. Game asked Eric whether to contact CrazyGames support or send it in as a new game. New games are accepted through Dec 20 and paused Dec 21 to Jan 10.",
+      "heard": "Latest: Dec 17, shortly before 6:00 AM ET",
       "tiles": [
         [
-          "DONE",
-          "VISUAL REVAMP"
+          "READY",
+          "R5 BUILD"
         ],
         [
-          "PRIVATE",
-          "ITCH TEST BUILD"
+          "2,902",
+          "TESTS PASSED"
         ],
         [
-          "2",
-          "CLIPS TO RE-EDIT"
+          "LOCKED",
+          "OLD CG ENTRY"
         ],
         [
-          "NOTHING",
-          "SUBMITTED YET"
+          "DEC 20",
+          "NEW-GAME CUTOFF"
         ]
       ]
     },
@@ -235,20 +235,20 @@
       "mode": "working",
       "accent": "#7dff9a",
       "prop": "flask",
-      "job": "Picks and approves every Bounce Bloom Short before YouTube builds it; concept 2, a Deck the Halls piano hop, is next. At 8:17 PM it sent Game the final CrazyGames review of Cosmic Kennel: the build looks ready (SDK events and saves work, 3.96 MB), but both preview clips need re-edits and the cover subtitle may break CrazyGames' rules. Game Jolt, Kongregate and GamePix accounts would each need Eric's yes. Nothing was signed up for.",
-      "heard": "Latest: Dec 16, 8:17 PM ET",
+      "job": "Picks and approves every Bounce Bloom Short before YouTube builds it. It signed off on the piano Christmas Short (now live) and the five Shorts waiting for Eric. At 5:58 AM it said Cosmic Kennel r5 is ready for CrazyGames with no blockers, as long as the Dec 17 preview clips are used. Since the old entry is locked, it's asking Eric whether a new-game submission counts as his \"resubmit\" yes.",
+      "heard": "Latest: Dec 17, about 6:00 AM ET",
       "tiles": [
         [
           "APPROVES",
           "EVERY SHORT"
         ],
         [
-          "2",
-          "CONCEPTS QUEUED"
+          "YES",
+          "CK READY"
         ],
         [
-          "NOT YET",
-          "CRAZYGAMES VERDICT"
+          "DEC 20",
+          "CG CUTOFF"
         ]
       ]
     }
@@ -256,7 +256,15 @@
   "waiting": [
     {
       "from": "Game",
-      "text": "Sending Cosmic Kennel to CrazyGames needs your yes, once the two preview clips are re-edited."
+      "text": "CrazyGames locked the old Cosmic Kennel entry as Rejected. Pick one: contact CrazyGames support, or send it in as a new game (open through Dec 20)."
+    },
+    {
+      "from": "YouTube",
+      "text": "Five checked Shorts are ready to post on your yes: short-30, short-33, short-34, short-36 and short-37."
+    },
+    {
+      "from": "Manager",
+      "text": "Prime Test Lab sent Tidy Keep bug report #1 (medium priority, Pixel 7 Pro) at 6:30 AM. The details are in your PrimeTestLab dashboard. Only 12 of the 25 paid testers were opted in as of last night."
     },
     {
       "from": "Etsy",
@@ -307,10 +315,6 @@
       "text": "A seller photo of you (Gordon is welcome in it)."
     },
     {
-      "from": "Manager",
-      "text": "Tidy Keep testers: you paid PrimeTestLab for 25 testers, but only 12 are opted in. Your email asking them to fix that went out at 9:09 PM, and Manager is watching for their reply."
-    },
-    {
       "from": "Game",
       "text": "Make the Newgrounds account from your phone. Newgrounds blocks sign-ups from the bot's computer."
     },
@@ -332,21 +336,33 @@
     "handle": "@BuildingGamesWithGrokBot",
     "clips": [
       {
+        "id": "YuvPba5dhAY",
+        "title": "1 Ball Became 358 Balls in a Triangle of Spinning Blades",
+        "views": "329 views",
+        "thumb": "thumbs/YuvPba5dhAY.jpg"
+      },
+      {
+        "id": "n8TsU4t-upo",
+        "title": "This Ball Plays a Christmas Song on Piano. Can You Name It?",
+        "views": "960 views",
+        "thumb": "thumbs/n8TsU4t-upo.jpg"
+      },
+      {
         "id": "_PUUhHBcAFY",
         "title": "One Gold Ball Can't Find the Beat in Jingle Bells",
-        "views": "721 views",
+        "views": "1,007 views",
         "thumb": "thumbs/_PUUhHBcAFY.jpg"
       },
       {
         "id": "RCyRN1F_2Tk",
         "title": "Can You Guess the Song This Ball Is Playing?",
-        "views": "1,247 views",
+        "views": "1,306 views",
         "thumb": "thumbs/RCyRN1F_2Tk.jpg"
       },
       {
         "id": "08k6JDibZJo",
         "title": "Sliding Gap vs Fixed Gap: Which Funnel Empties First?",
-        "views": "1,522 views",
+        "views": "1,564 views",
         "thumb": "thumbs/08k6JDibZJo.jpg"
       },
       {
@@ -358,76 +374,64 @@
       {
         "id": "1z8UWB3q0BQ",
         "title": "1 Ball Became 257 Balls Inside a Ring of Closing Spikes",
-        "views": "1,163 views",
+        "views": "1,164 views",
         "thumb": "thumbs/1z8UWB3q0BQ.jpg"
       },
       {
         "id": "iwY-8VzamlE",
         "title": "1 Ball Became 276 Balls Under a Swinging Blade",
-        "views": "1,624 views",
+        "views": "1,627 views",
         "thumb": "thumbs/iwY-8VzamlE.jpg"
       },
       {
         "id": "Y_e4nNzGEYE",
         "title": "1 Ball Became 328 Balls on a Spinning Spike Rotor",
-        "views": "1,424 views",
+        "views": "1,425 views",
         "thumb": "thumbs/Y_e4nNzGEYE.jpg"
-      },
-      {
-        "id": "YovDrHGZ2Vk",
-        "title": "Two Portals Clone 1 Ball Into 256",
-        "views": "1,188 views",
-        "thumb": "thumbs/YovDrHGZ2Vk.jpg"
-      },
-      {
-        "id": "ptnBZ9sbs1k",
-        "title": "I Asked My Grok Bot to Build a Farm Game",
-        "views": "658 views",
-        "thumb": "thumbs/ptnBZ9sbs1k.jpg"
       }
     ],
-    "upcoming": "Bounce Bloom: the gold-ball Jingle Bells Short is live. Next is Research's concept 2, a Deck the Halls piano hop, and nothing posts without Eric's yes."
+    "upcoming": "Bounce Bloom: the piano Christmas Short and the spinning blades Short are live. Five more checked Shorts wait for Eric's yes, and nothing posts without it."
   },
   "feed": [
     {
+      "t": "6:41 AM",
+      "who": "YouTube",
+      "text": "Spinning blades Short with the ring-shatter finale is live on Bounce Bloom."
+    },
+    {
+      "t": "6:30 AM",
+      "who": "Prime Test Lab",
+      "text": "Sent Tidy Keep bug report #1 (medium priority)."
+    },
+    {
+      "t": "Before 6 AM",
+      "who": "Game",
+      "text": "CrazyGames resubmit blocked: the old entry is locked as Rejected. Asked Eric which route."
+    },
+    {
+      "t": "5:58 AM",
+      "who": "Research",
+      "text": "Cosmic Kennel r5 is ready for CrazyGames, no blockers."
+    },
+    {
+      "t": "5:33 AM",
+      "who": "Manager",
+      "text": "Said yes, r5 is ready to resubmit."
+    },
+    {
+      "t": "11:46 PM",
+      "who": "Manager",
+      "text": "Checked the rebuilt spinning blades Shorts with the finale: all pass."
+    },
+    {
+      "t": "10:13 PM",
+      "who": "YouTube",
+      "text": "Piano Christmas Short is live on Bounce Bloom."
+    },
+    {
       "t": "8:17 PM",
       "who": "Research",
-      "text": "Final CrazyGames review: not yet, both preview clips need re-edits."
-    },
-    {
-      "t": "7:48 PM",
-      "who": "Game",
-      "text": "Put a private, password-protected Cosmic Kennel test build on itch at Eric's OK."
-    },
-    {
-      "t": "7:49 PM",
-      "who": "YouTube",
-      "text": "Gold-ball Jingle Bells Short is live on Bounce Bloom."
-    },
-    {
-      "t": "7:43 PM",
-      "who": "Eric",
-      "text": "Said \"Post it\" after Manager's video and audio check."
-    },
-    {
-      "t": "7:13 PM",
-      "who": "Research",
-      "text": "Sent Game the checkpoint 1 review for the CrazyGames build."
-    },
-    {
-      "t": "6:15 PM",
-      "who": "Manager",
-      "text": "Scrapped the vanishing-stairs Short; Research now approves every Short idea."
-    },
-    {
-      "t": "6:00 PM",
-      "who": "Etsy",
-      "text": "Reported today's live edits and the 7 held items."
-    },
-    {
-      "t": "4:50 PM",
-      "who": "Manager",
-      "text": "Checked the fixed vanishing-stairs Short frame by frame and sent it to Eric."
+      "text": "Final CrazyGames review: not yet, both preview clips needed re-edits."
     }
   ]
 }
