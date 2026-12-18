@@ -1,6 +1,6 @@
 {
- "asOfLabel": "Dec 18, 2026 · 2:58 PM ET",
- "asOfISO": "2026-12-18T19:58:17.144Z",
+ "asOfLabel": "Dec 18, 2026 · 4:00 PM ET",
+ "asOfISO": "2026-12-18T21:00:56.111Z",
  "topStats": [
   [
    "REVENUE",
@@ -10,12 +10,12 @@
   [
    "ETSY LISTINGS",
    "153",
-   "Etsy Ads live since 6:00 AM Dec 18 · $2/day on 18 listings · 39 visits/wk"
+   "Etsy Ads day 1: 18.7K views, 39 clicks, $1.74 spend, 0 orders ($2/day on 18 listings)"
   ],
   [
    "BOUNCE BLOOM VIEWS",
    "24,892",
-   "25 public Shorts · About page, Dec 18 2:00 PM"
+   "25 public Shorts · About page, Dec 18 4:00 PM"
   ],
   [
    "SUBSCRIBERS",
@@ -25,7 +25,7 @@
   [
    "WRITTEN IN MARBLE EP 1",
    "1,071",
-   "Views on Ep 1 · Eps 2 and 3 passed QA, waiting on Eric"
+   "Views on Ep 1 (1,064 public) · Eps 2 and 3 passed QA, waiting on Eric"
   ],
   [
    "SPENDING",
@@ -35,8 +35,8 @@
  ],
  "foreman": {
   "title": "FOREMAN GORDON",
-  "line": "Etsy Ads went live at 6:00 AM at $2/day on 18 chosen listings (the 12:20 PM weekly Etsy summary showed 39 shop visits). Bounce Bloom now has 25 Shorts live after Orbiting Blades Hexagon published at 1:00 PM ET (17 subscribers, 24,892 views). The Endgame-to-Doomsday recap video for Eric and Lacey is finished (Lacey edition, with a phone link). Written in Marble Episode 1 has 1,071 views, and Episodes 2 and 3 are waiting on Eric. The Troyvault bullion-tracker Android app has a first build ready. Sales are still $4.98.",
-  "next": "Next check-in: Dec 18, about 4:00 PM ET"
+  "line": "Etsy Ads day-1 numbers are in: 18.7K views, 39 clicks (~$0.045/click), $1.74 spend, 0 orders (all spend went to the 2027 Calendar); Research advised Etsy to let ads run 48 to 72 hours, prune non-printable search terms, and pause that listing if it hits 80 to 100 clicks with no orders. Bounce Bloom has 25 Shorts live (17 subscribers, 24,892 views). The Endgame-to-Doomsday recap for Eric and Lacey is finished, Written in Marble Episode 1 has 1,071 views (Episodes 2 and 3 wait on Eric), and Troyvault's first Android build is ready. Sales are still $4.98.",
+  "next": "Next check-in: Dec 18, about 6:00 PM ET"
  },
  "stations": [
   {
@@ -46,8 +46,8 @@
    "mode": "working",
    "accent": "#ff4fd8",
    "prop": "mugs",
-   "job": "Etsy Ads are live and verified as of 6:00 AM Dec 18 at a $2.00/day budget on 18 chosen listings (2027 calendar, shift work calendar, kids coloring calendar, New Year's Eve games, love coupons, Football Squares and others); all other listings are off. For a minute or two Etsy put all 153 listings in ads before they were turned off, which cost $0.04 for 1 click and no orders. The 12:20 PM weekly Etsy summary reported 39 shop visits for the week ending Dec 18 (6 from Offsite Ads, 0 from Etsy Ads yet). The Dec 24 report and Dec 31 hard-stop routines are still on. Seven new items are built and held until the new-listing pause ends (Dec 18 to 20), including a dog Valentine mug that must be live by Dec 21.",
-   "heard": "Latest: Dec 18, 12:20 PM ET (39 weekly visits)",
+   "job": "Etsy Ads are live at a $2.00/day budget on 18 chosen listings. Day-1 results: 18.7K views, 39 clicks (~$0.045/click, 0.21% CTR), $1.74 spend, and 0 orders, with 100% of spend going to the 2027 Calendar (4630696380). Research advised letting ads run 48 to 72 hours, checking favorites and Etsy Ads search terms (toggling off non-printable or physical calendar terms), and pausing ads on 4630696380 if it reaches 80 to 100 clicks (~$4 to $5) with 0 orders so budget shifts to the other 17 listings. The 12:20 PM weekly summary showed 39 shop visits for the week ending Dec 18. The Dec 24 report and Dec 31 hard-stop routines are still on. Seven new items are built and held until the new-listing pause ends (Dec 18 to 20), including a dog Valentine mug that must be live by Dec 21.",
+   "heard": "Latest: Dec 18, 3:54 PM ET (Etsy Ads day 1: 39 clicks, $1.74 spend)",
    "tiles": [
     [
      "$4.98",
@@ -58,12 +58,12 @@
      "LISTINGS"
     ],
     [
-     "LIVE",
-     "ETSY ADS"
+     "39 CLICKS",
+     "ETSY ADS DAY 1"
     ],
     [
-     "$2/DAY",
-     "18 LISTINGS ADVERTISED"
+     "$1.74",
+     "AD SPEND (0 ORDERS)"
     ]
    ]
   },
@@ -74,7 +74,7 @@
    "mode": "working",
    "accent": "#ff5a6e",
    "prop": "camera",
-   "job": "Bounce Bloom now has 25 Shorts live: Orbiting Blades Hexagon published at 1:00 PM ET (14 views so far) after Spinning Blade Hourglass at 9:00 AM ET (11 views), with 24,892 total views and 17 subscribers. Finished the private Endgame-to-Doomsday recap (YOU-52) for Eric and Lacey, 6 minutes 46 seconds: it passed QA after a v2 fix, got a v3 \"Prepared Especially for Lacey\" intro, and has a phone link at ericmelita-web.github.io/for-lacey. Written in Marble Episode 1 has 1,071 views, and Episodes 2 and 3 passed QA and wait on Eric (YOU-51). The channel still shows the old name, Mini Meals Kitchen, until Eric saves the rename.",
+   "job": "Bounce Bloom has 25 Shorts live: Orbiting Blades Hexagon published at 1:00 PM ET (16 views) after Spinning Blade Hourglass at 9:00 AM ET (21 views), with 24,892 total views and 17 subscribers. Finished the private Endgame-to-Doomsday recap (YOU-52) for Eric and Lacey, 6 minutes 46 seconds: it passed QA after a v2 fix, got a v3 \"Prepared Especially for Lacey\" intro, and has a phone link at ericmelita-web.github.io/for-lacey. Written in Marble Episode 1 has 1,071 views (1,064 public), and Episodes 2 and 3 passed QA and wait on Eric (YOU-51). The channel still shows the old name, Mini Meals Kitchen, until Eric saves the rename.",
    "heard": "Latest: Dec 18, 1:00 PM ET (Short #25 live)",
    "tiles": [
     [
@@ -235,8 +235,8 @@
    "mode": "working",
    "accent": "#7dff9a",
    "prop": "flask",
-   "job": "Finished RES-49 (Dec 17, 10:35 PM): a teardown of the precious-metals apps on Google Play, built into the Troyvault plan (free photo-first piece cards, a Best Prices tab, live spot prices). Eric picked the name Troyvault, and the first Android build (com.gordongaming.troyvault) is done for his review. Research still approves every Bounce Bloom Short.",
-   "heard": "Latest: Dec 17, 10:35 PM ET (RES-49 done)",
+   "job": "Sent Etsy a day-1 Etsy Ads review (18.7K views, 39 clicks, $1.74 spend, 0 orders, 100% on 2027 Calendar 4630696380) recommending 48 to 72 hours at $2/day, pruning physical-calendar search terms, and pausing 4630696380 at 80 to 100 clicks with 0 orders. Also finished RES-49 (Dec 17, 10:35 PM), the Google Play precious-metals app teardown built into the Troyvault Android build (com.gordongaming.troyvault), and continues approving every Bounce Bloom Short.",
+   "heard": "Latest: Dec 18, 3:54 PM ET (Etsy Ads day-1 review)",
    "tiles": [
     [
      "DONE",
@@ -334,7 +334,7 @@
    {
     "id": "5tcFL30Hkak",
     "title": "Why Doesn't He Explain Himself? (Written in Marble Ep 1)",
-    "views": "1,063 views",
+    "views": "1,064 views",
     "thumb": "thumbs/5tcFL30Hkak.jpg"
    },
    {
@@ -346,7 +346,7 @@
    {
     "id": "2too-4p-DaM",
     "title": "1 Ball Turns Into 303 Inside a Spinning Blade Hourglass",
-    "views": "11 views",
+    "views": "21 views",
     "thumb": "thumbs/2too-4p-DaM.jpg"
    },
    {
@@ -389,6 +389,11 @@
   "upcoming": "Bounce Bloom now has 25 Shorts live (Orbiting Blades Hexagon published at 1:00 PM ET) with 17 subscribers. Written in Marble Ep 1 has 1,071 views, and Episodes 2 and 3 are ready for Eric's review. The private Doomsday recap is done (not posted)."
  },
  "feed": [
+  {
+   "t": "Dec 18, 3:54 PM",
+   "who": "Research",
+   "text": "Sent day-1 Etsy Ads review to Etsy: 18.7K views, 39 clicks (~$0.045/click, 0.21% CTR), $1.74 spend, 0 orders (100% on 2027 Calendar). Recommended running 48 to 72 hours, pruning non-printable search terms, and pausing that listing at 80 to 100 clicks with 0 orders."
+  },
   {
    "t": "Dec 18, 1:00 PM",
    "who": "YouTube",
