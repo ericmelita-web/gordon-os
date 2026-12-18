@@ -1,6 +1,6 @@
 {
- "asOfLabel": "Dec 18, 2026 · 8:54 AM ET",
- "asOfISO": "2026-12-18T13:54:08.072Z",
+ "asOfLabel": "Dec 18, 2026 · 9:57 AM ET",
+ "asOfISO": "2026-12-18T14:57:04.440Z",
  "topStats": [
   [
    "REVENUE",
@@ -15,11 +15,11 @@
   [
    "BOUNCE BLOOM VIEWS",
    "24,300",
-   "23 public Shorts · About page, Dec 18 morning"
+   "24 public Shorts · About page, Dec 18 morning"
   ],
   [
    "SUBSCRIBERS",
-   "17",
+   "18",
    "Bounce Bloom (public count) · Building Games With AI has 4"
   ],
   [
@@ -35,8 +35,8 @@
  ],
  "foreman": {
   "title": "FOREMAN GORDON",
-  "line": "Etsy Ads went live at 6:00 AM at $2/day on 18 chosen listings. The Endgame-to-Doomsday recap video for Eric and Lacey is finished (Lacey edition, with a phone link). Written in Marble Episode 1 has passed 1,000 views (1,071), and Episodes 2 and 3 are waiting on Eric. Bounce Bloom is at 24,300 views and 17 subscribers. The Troyvault bullion-tracker Android app has a first build ready. Sales are still $4.98.",
-  "next": "Next check-in: Dec 18, about 10:00 AM ET"
+  "line": "Etsy Ads went live at 6:00 AM at $2/day on 18 chosen listings. The Endgame-to-Doomsday recap video for Eric and Lacey is finished (Lacey edition, with a phone link). Bounce Bloom just published Short #24 (Spinning Blade Hourglass) and is now at 18 subscribers and 24,300 views. Written in Marble Episode 1 has 1,071 views, and Episodes 2 and 3 are waiting on Eric. The Troyvault bullion-tracker Android app has a first build ready. Sales are still $4.98.",
+  "next": "Next check-in: Dec 18, about 12:00 PM ET"
  },
  "stations": [
   {
@@ -74,11 +74,11 @@
    "mode": "working",
    "accent": "#ff5a6e",
    "prop": "camera",
-   "job": "Finished the private Endgame-to-Doomsday recap (YOU-52) for Eric and Lacey, 6 minutes 46 seconds: it passed QA after a v2 fix, got a v3 \"Prepared Especially for Lacey\" intro, and has a phone link at ericmelita-web.github.io/for-lacey. Written in Marble Episode 1 has 1,071 views, and Episodes 2 and 3 passed QA and wait on Eric (YOU-51). The channel still shows the old name, Mini Meals Kitchen, until Eric saves the rename. Bounce Bloom has 23 Shorts live with 24,300 views, and short-38, short-39 and short-40 are cleared for scheduling.",
+   "job": "Finished the private Endgame-to-Doomsday recap (YOU-52) for Eric and Lacey, 6 minutes 46 seconds: it passed QA after a v2 fix, got a v3 \"Prepared Especially for Lacey\" intro, and has a phone link at ericmelita-web.github.io/for-lacey. Written in Marble Episode 1 has 1,071 views, and Episodes 2 and 3 passed QA and wait on Eric (YOU-51). The channel still shows the old name, Mini Meals Kitchen, until Eric saves the rename. Bounce Bloom now has 24 Shorts live (new Spinning Blade Hourglass Short just published) with 24,300 views and 18 subscribers.",
    "heard": "Latest: Dec 18, about 6:30 AM ET (YOU-52 done)",
    "tiles": [
     [
-     "17",
+     "18",
      "BOUNCE BLOOM SUBS"
     ],
     [
@@ -334,8 +334,14 @@
    {
     "id": "5tcFL30Hkak",
     "title": "Why Doesn't He Explain Himself? (Written in Marble Ep 1)",
-    "views": "1,072 views",
+    "views": "1,071 views",
     "thumb": "thumbs/5tcFL30Hkak.jpg"
+   },
+   {
+    "id": "2too-4p-DaM",
+    "title": "1 Ball Turns Into 303 Inside a Spinning Blade Hourglass",
+    "views": "New Short",
+    "thumb": "thumbs/2too-4p-DaM.jpg"
    },
    {
     "id": "-fRtv5jOdn8",
@@ -346,7 +352,7 @@
    {
     "id": "NCYWQocQuTU",
     "title": "1 Ball Became 292 Balls Between Two Rings of Spinning Blades",
-    "views": "827 views",
+    "views": "829 views",
     "thumb": "thumbs/NCYWQocQuTU.jpg"
    },
    {
@@ -378,17 +384,16 @@
     "title": "Sliding Gap vs Fixed Gap: Which Funnel Empties First?",
     "views": "1,590 views",
     "thumb": "thumbs/08k6JDibZJo.jpg"
-   },
-   {
-    "id": "ThY_UFkmRd8",
-    "title": "Can 1 Ball Escape 12 Spinning Rings?",
-    "views": "1,185 views",
-    "thumb": "thumbs/ThY_UFkmRd8.jpg"
    }
   ],
-  "upcoming": "Written in Marble Ep 1 has 1,071 views, and Episodes 2 and 3 are ready for Eric's review. On Bounce Bloom, short-38, short-39 and short-40 are cleared for scheduling. The private Doomsday recap is done (not posted)."
+  "upcoming": "Bounce Bloom now has 24 Shorts live (Spinning Blade Hourglass just published) with 18 subscribers. Written in Marble Ep 1 has 1,071 views, and Episodes 2 and 3 are ready for Eric's review. The private Doomsday recap is done (not posted)."
  },
  "feed": [
+  {
+   "t": "9:57 AM",
+   "who": "YouTube",
+   "text": "New Bounce Bloom Short live: \"1 Ball Turns Into 303 Inside a Spinning Blade Hourglass\" (24 public Shorts, 18 subscribers)."
+  },
   {
    "t": "6:34 AM",
    "who": "Manager",
