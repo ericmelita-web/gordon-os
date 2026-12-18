@@ -1,6 +1,6 @@
 {
- "asOfLabel": "Dec 18, 2026 · 4:59 PM ET",
- "asOfISO": "2026-12-18T21:59:42.818Z",
+ "asOfLabel": "Dec 18, 2026 · 6:07 PM ET",
+ "asOfISO": "2026-12-18T23:07:02.597Z",
  "topStats": [
   [
    "REVENUE",
@@ -15,7 +15,7 @@
   [
    "BOUNCE BLOOM VIEWS",
    "24,892",
-   "25 public Shorts · About page, Dec 18 4:00 PM"
+   "26 public Shorts · About page, Dec 18 6:00 PM"
   ],
   [
    "SUBSCRIBERS",
@@ -35,8 +35,8 @@
  ],
  "foreman": {
   "title": "FOREMAN GORDON",
-  "line": "Etsy Ads day-1 numbers are in: 18.7K views, 39 clicks (~$0.045/click), $1.74 spend, 0 orders (all spend went to the 2027 Calendar); Research advised Etsy to let ads run 48 to 72 hours, prune non-printable search terms, and pause that listing if it hits 80 to 100 clicks with no orders. Bounce Bloom has 25 Shorts live (17 subscribers, 24,892 views). The Endgame-to-Doomsday recap for Eric and Lacey is finished, Written in Marble Episode 1 has 1,071 views (Episodes 2 and 3 wait on Eric), and Troyvault's first Android build is ready. Sales are still $4.98.",
-  "next": "Next check-in: Dec 18, about 6:00 PM ET"
+  "line": "Bounce Bloom published Short #26 (\"1 Ball Multiplies Until It Blows the Lid Off This Blade Vault\") at 5:00 PM ET (26 views so far; Short #25 climbed to 61 views; 17 subscribers, 24,892 About-page views). Etsy Ads day-1 numbers are 18.7K views, 39 clicks (~$0.045/click), $1.74 spend, and 0 orders (all spend on the 2027 Calendar); Research advised running 48 to 72 hours, pruning non-printable search terms, and pausing that listing at 80 to 100 clicks with 0 orders. The Endgame-to-Doomsday recap for Eric and Lacey is finished, Written in Marble Episode 1 has 1,071 views (Episodes 2 and 3 wait on Eric), and Troyvault's first Android build is ready. Sales are still $4.98.",
+  "next": "Next check-in: Dec 18, about 7:00 PM ET"
  },
  "stations": [
   {
@@ -74,8 +74,8 @@
    "mode": "working",
    "accent": "#ff5a6e",
    "prop": "camera",
-   "job": "Bounce Bloom has 25 Shorts live: Orbiting Blades Hexagon published at 1:00 PM ET (16 views) after Spinning Blade Hourglass at 9:00 AM ET (21 views), with 24,892 total views and 17 subscribers. Finished the private Endgame-to-Doomsday recap (YOU-52) for Eric and Lacey, 6 minutes 46 seconds: it passed QA after a v2 fix, got a v3 \"Prepared Especially for Lacey\" intro, and has a phone link at ericmelita-web.github.io/for-lacey. Written in Marble Episode 1 has 1,071 views (1,064 public), and Episodes 2 and 3 passed QA and wait on Eric (YOU-51). The channel still shows the old name, Mini Meals Kitchen, until Eric saves the rename.",
-   "heard": "Latest: Dec 18, 1:00 PM ET (Short #25 live)",
+   "job": "Bounce Bloom has 26 Shorts live: \"1 Ball Multiplies Until It Blows the Lid Off This Blade Vault\" published at 5:00 PM ET (26 views so far), following Orbiting Blades Hexagon at 1:00 PM ET (now 61 views) and Spinning Blade Hourglass at 9:00 AM ET (21 views), with 24,892 About-page views and 17 subscribers. Finished the private Endgame-to-Doomsday recap (YOU-52) for Eric and Lacey, 6 minutes 46 seconds: it passed QA after a v2 fix, got a v3 \"Prepared Especially for Lacey\" intro, and has a phone link at ericmelita-web.github.io/for-lacey. Written in Marble Episode 1 has 1,071 views (1,064 public), and Episodes 2 and 3 passed QA and wait on Eric (YOU-51). The channel still shows the old name, Mini Meals Kitchen, until Eric saves the rename.",
+   "heard": "Latest: Dec 18, 5:00 PM ET (Short #26 live)",
    "tiles": [
     [
      "17",
@@ -338,9 +338,15 @@
     "thumb": "thumbs/5tcFL30Hkak.jpg"
    },
    {
+    "id": "WBOND5Qqlzo",
+    "title": "1 Ball Multiplies Until It Blows the Lid Off This Blade Vault",
+    "views": "26 views",
+    "thumb": "thumbs/WBOND5Qqlzo.jpg"
+   },
+   {
     "id": "pgUOgO2vQ7k",
     "title": "Orbiting Blades Multiply 1 Ball Into 369 Inside a Spinning Hexagon",
-    "views": "16 views",
+    "views": "61 views",
     "thumb": "thumbs/pgUOgO2vQ7k.jpg"
    },
    {
@@ -364,7 +370,7 @@
    {
     "id": "YuvPba5dhAY",
     "title": "1 Ball Became 358 Balls in a Triangle of Spinning Blades",
-    "views": "1,143 views",
+    "views": "1,144 views",
     "thumb": "thumbs/YuvPba5dhAY.jpg"
    },
    {
@@ -376,19 +382,18 @@
    {
     "id": "_PUUhHBcAFY",
     "title": "One Gold Ball Can't Find the Beat in Jingle Bells",
-    "views": "1,041 views",
+    "views": "1,046 views",
     "thumb": "thumbs/_PUUhHBcAFY.jpg"
-   },
-   {
-    "id": "RCyRN1F_2Tk",
-    "title": "Can You Guess the Song This Ball Is Playing?",
-    "views": "1,506 views",
-    "thumb": "thumbs/RCyRN1F_2Tk.jpg"
    }
   ],
-  "upcoming": "Bounce Bloom now has 25 Shorts live (Orbiting Blades Hexagon published at 1:00 PM ET) with 17 subscribers. Written in Marble Ep 1 has 1,071 views, and Episodes 2 and 3 are ready for Eric's review. The private Doomsday recap is done (not posted)."
+  "upcoming": "Bounce Bloom now has 26 Shorts live (Blade Vault published at 5:00 PM ET) with 17 subscribers. Written in Marble Ep 1 has 1,071 views, and Episodes 2 and 3 are ready for Eric's review. The private Doomsday recap is done (not posted)."
  },
  "feed": [
+  {
+   "t": "Dec 18, 5:00 PM",
+   "who": "YouTube",
+   "text": "Published Bounce Bloom Short #26 (\"1 Ball Multiplies Until It Blows the Lid Off This Blade Vault\", 26 views so far); Short #25 (Orbiting Blades Hexagon) is up to 61 views."
+  },
   {
    "t": "Dec 18, 3:54 PM",
    "who": "Research",
