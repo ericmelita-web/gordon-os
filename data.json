@@ -1,6 +1,6 @@
 {
- "asOfLabel": "Dec 17, 2026 · 6:52 PM ET",
- "asOfISO": "2026-12-17T23:52:24.817Z",
+ "asOfLabel": "Dec 17, 2026 · 7:58 PM ET",
+ "asOfISO": "2026-12-18T00:58:01.076Z",
  "topStats": [
   [
    "REVENUE",
@@ -14,8 +14,8 @@
   ],
   [
    "BOUNCE BLOOM VIEWS",
-   "22.4K+",
-   "22 public Shorts · public counts, 5:59 PM"
+   "21,735",
+   "23 public Shorts · About page, 7:57 PM (+207 on Stoic Ep 1)"
   ],
   [
    "SUBSCRIBERS",
@@ -24,8 +24,8 @@
   ],
   [
    "NEW SHORTS",
-   "4",
-   "Piano Christmas, triangle blades, two-ring blades and X-and-pinwheel blades Shorts"
+   "5",
+   "Written in Marble Ep 1 live (207 views) + 4 Bounce Bloom Shorts"
   ],
   [
    "SPENDING",
@@ -35,8 +35,8 @@
  ],
  "foreman": {
   "title": "FOREMAN GORDON",
-  "line": "Four new Shorts are live on Bounce Bloom since last night (the 223-ball X-and-pinwheel Short is up to 452 views), and three more (short-38, short-39, short-40) passed Manager's check for scheduling. Eric approved the Written in Marble (@WrittenInMarble) stoic channel pivot; Ep 1 was re-voiced with ElevenLabs via Fal, and Manager placed it on QA hold at 5:57 PM to fix voice grit against Eric's TikTok reference. Cosmic Kennel (CrazyGames ID 245689) is Waiting Review, Etsy retries Ads Dec 18 at 10 AM, and sales are still $4.98.",
-  "next": "Next check-in: Dec 17, about 8:00 PM ET"
+  "line": "Written in Marble Episode 1 (\"Why Doesn't He Explain Himself?\") is live with 207 views, the new branding is up, and Episodes 2 and 3 both passed Manager's independent QA and are ready for Eric's review (channel rename is waiting on Eric after YouTube Studio rejected it from the bot browser). On Bounce Bloom, the X-and-pinwheel Short is up to 664 views and three more Shorts (short-38, short-39, short-40) are cleared for scheduling. Cosmic Kennel (CrazyGames ID 245689) is Waiting Review, Etsy retries Ads Dec 18 at 10 AM, and sales are still $4.98.",
+  "next": "Next check-in: Dec 17, about 10:00 PM ET"
  },
  "stations": [
   {
@@ -74,24 +74,24 @@
    "mode": "working",
    "accent": "#ff5a6e",
    "prop": "camera",
-   "job": "Four new Shorts are live on Bounce Bloom since last night, and three more (short-38 Hourglass Crusher, short-39 Frost Prism, short-40 Arcade Blade Vault) passed Manager's independent check for scheduling. Eric approved the Written in Marble (@WrittenInMarble) stoic pivot at 4:48 PM and paid Fal voices at 5:50 PM. YouTube rebuilt Ep 1 with ElevenLabs, and Manager put it on QA hold at 5:57 PM to match the grittier TikTok reference voices before showing Eric.",
-   "heard": "Latest: Dec 17, 5:57 PM ET (YOU-51 Ep 1 QA hold)",
+   "job": "Written in Marble Episode 1 (\"Why Doesn't He Explain Himself?\") is live with 207 views, the new avatar, banner and description are up, and the two old cooking Shorts are unlisted. Episodes 2 and 3 (v3) both passed Manager's independent QA (6:59 PM and 7:10 PM) and YOU-51 is up for Eric's review; the channel rename to Written in Marble hit a YouTube Studio rejection and waits on Eric. On Bounce Bloom, 23 Shorts are live (X-and-pinwheel is at 664 views) and short-38, short-39 and short-40 are cleared for scheduling.",
+   "heard": "Latest: Dec 17, 7:11 PM ET (YOU-51 up for review)",
    "tiles": [
     [
      "17",
      "BOUNCE BLOOM SUBS"
     ],
     [
-     "22.4K+",
+     "21,735",
      "BOUNCE BLOOM VIEWS"
     ],
     [
-     "3",
-     "SHORTS CLEARED"
+     "LIVE (207)",
+     "WRITTEN IN MARBLE EP 1"
     ],
     [
-     "QA HOLD",
-     "WRITTEN IN MARBLE EP 1"
+     "QA PASSED",
+     "WRITTEN IN MARBLE EP 2 & 3"
     ]
    ]
   },
@@ -255,6 +255,14 @@
  ],
  "waiting": [
   {
+   "from": "YouTube",
+   "text": "Save the channel name \"Written in Marble\" and handle \"@WrittenInMarble\" in the YouTube Studio app on your phone (Studio rejected it from the bot browser), or pick an alternate name like Carved in Marble or Marble Stoic."
+  },
+  {
+   "from": "YouTube",
+   "text": "Watch and approve Written in Marble Episodes 2 and 3 (both passed Manager's independent QA and are ready for review under YOU-51)."
+  },
+  {
    "from": "Manager",
    "text": "Prime Test Lab sent Tidy Keep bug report #1 (medium priority, Pixel 7 Pro) at 6:30 AM. Sign in to PrimeTestLab in chat (the sign-in form is waiting) so Manager can read it. Only 12 of the 25 paid testers were opted in as of last night."
   },
@@ -316,13 +324,19 @@
   }
  ],
  "videos": {
-  "channel": "Bounce Bloom · Building Games With AI",
-  "handle": "@BuildingGamesWithGrokBot",
+  "channel": "Bounce Bloom · Written in Marble · Building Games With AI",
+  "handle": "@BounceBloomSim",
   "clips": [
+   {
+    "id": "5tcFL30Hkak",
+    "title": "Why Doesn't He Explain Himself? (Written in Marble Ep 1)",
+    "views": "207 views",
+    "thumb": "thumbs/5tcFL30Hkak.jpg"
+   },
    {
     "id": "-fRtv5jOdn8",
     "title": "1 Ball Became 223 Balls in an X of Spinning Blades With a Pinwheel",
-    "views": "588 views",
+    "views": "664 views",
     "thumb": "thumbs/-fRtv5jOdn8.jpg"
    },
    {
@@ -334,7 +348,7 @@
    {
     "id": "YuvPba5dhAY",
     "title": "1 Ball Became 358 Balls in a Triangle of Spinning Blades",
-    "views": "1,088 views",
+    "views": "1,111 views",
     "thumb": "thumbs/YuvPba5dhAY.jpg"
    },
    {
@@ -346,7 +360,7 @@
    {
     "id": "_PUUhHBcAFY",
     "title": "One Gold Ball Can't Find the Beat in Jingle Bells",
-    "views": "1,025 views",
+    "views": "1,029 views",
     "thumb": "thumbs/_PUUhHBcAFY.jpg"
    },
    {
@@ -366,21 +380,30 @@
     "title": "Can 1 Ball Escape 12 Spinning Rings?",
     "views": "1,184 views",
     "thumb": "thumbs/ThY_UFkmRd8.jpg"
-   },
-   {
-    "id": "1z8UWB3q0BQ",
-    "title": "1 Ball Became 257 Balls Inside a Ring of Closing Spikes",
-    "views": "1,203 views",
-    "thumb": "thumbs/1z8UWB3q0BQ.jpg"
    }
   ],
-  "upcoming": "Bounce Bloom: four new Shorts are live since last night, and short-38, short-39 and short-40 passed Manager's check for scheduling. Written in Marble Ep 1 is in QA revision for grittier ElevenLabs voices."
+  "upcoming": "Written in Marble Ep 1 is live (207 views), and Episodes 2 and 3 passed Manager's QA for Eric's review. On Bounce Bloom, short-38, short-39 and short-40 passed Manager's check for scheduling."
  },
  "feed": [
   {
-   "t": "5:57 PM",
+   "t": "7:11 PM",
+   "who": "YouTube",
+   "text": "Put YOU-51 (Written in Marble rebrand and 3 stoic Shorts) up for review after Episodes 2 and 3 passed QA."
+  },
+  {
+   "t": "7:10 PM",
    "who": "Manager",
-   "text": "Placed Written in Marble Ep 1 (ElevenLabs cut) on QA hold to fix voice grit against the TikTok reference."
+   "text": "Cleared Written in Marble Episode 3 (v3) after independent QA; Episode 2 passed at 6:59 PM."
+  },
+  {
+   "t": "6:51 PM",
+   "who": "Manager",
+   "text": "YouTube Studio rejected the \"Written in Marble\" rename from the bot browser; asked Eric to try on his phone or pick another name."
+  },
+  {
+   "t": "6:48 PM",
+   "who": "YouTube",
+   "text": "Written in Marble Episode 1 (\"Why Doesn't He Explain Himself?\") is live (207 views), branding is up, and old cooking Shorts are unlisted."
   },
   {
    "t": "5:57 PM",
@@ -400,17 +423,12 @@
   {
    "t": "2:38 PM",
    "who": "YouTube",
-   "text": "X-and-pinwheel spinning-blade Short (223 balls) is live on Bounce Bloom."
+   "text": "X-and-pinwheel spinning-blade Short (223 balls) is live on Bounce Bloom (now 664 views)."
   },
   {
    "t": "10:00 AM",
    "who": "Etsy",
    "text": "Etsy Ads still locked for new shops (1 day left). Retrying Dec 18 at 10 AM."
-  },
-  {
-   "t": "9:20 AM",
-   "who": "YouTube",
-   "text": "Two-ring spinning-blade Short (292 balls) is live on Bounce Bloom."
   },
   {
    "t": "8:21 AM",
@@ -421,11 +439,6 @@
    "t": "About 8:00 AM",
    "who": "Game",
    "text": "Cosmic Kennel sent to CrazyGames as a new game (ID 245689), now Waiting Review."
-  },
-  {
-   "t": "6:41 AM",
-   "who": "YouTube",
-   "text": "Spinning blades Short with the ring-shatter finale is live on Bounce Bloom."
   }
  ]
 }
