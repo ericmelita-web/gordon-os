@@ -1,514 +1,514 @@
 {
-  "asOfLabel": "Dec 19, 2026 · 12:00 PM ET",
-  "asOfISO": "2026-12-19T17:00:12.735Z",
-  "topStats": [
-    [
-      "REVENUE",
-      "$4.98",
-      "First Etsy sale, Dec 11 (no new sale reported since)"
-    ],
-    [
-      "ETSY LISTINGS",
-      "153",
-      "Etsy Ads day 1: 18.7K views, 39 clicks, $1.74 spend, 0 orders ($2/day on 18 listings)"
-    ],
-    [
-      "BOUNCE BLOOM VIEWS",
-      "26,154",
-      "26 public Shorts · About page (Short #26 Blade Vault at 581, #25 Hexagon at 160)"
-    ],
-    [
-      "SUBSCRIBERS",
-      "18",
-      "Bounce Bloom (public count, +1) · Stern Quiet has 1 · Building Games With AI has 4"
-    ],
-    [
-      "WRITTEN IN MARBLE",
-      "2,291",
-      "2 Shorts live: Ep 1 (1,228) + Ep 2 (1,063) · Ep 3–6 waiting on Eric"
-    ],
-    [
-      "SPENDING",
-      "$643.94",
-      "Business receipts, Nov 1 to Dec 9 (Email audit)"
-    ]
+ "asOfLabel": "Dec 19, 2026 · 12:51 PM ET",
+ "asOfISO": "2026-12-19T17:51:22.122Z",
+ "topStats": [
+  [
+   "REVENUE",
+   "$4.98",
+   "First Etsy sale, Dec 11 (no new sale reported since)"
   ],
-  "foreman": {
-    "title": "FOREMAN GORDON",
-    "line": "Live midday YouTube check: Bounce Bloom jumped to 26,154 About-page views (+816 since 10:06 AM) and 18 subscribers (+1) across 26 public Shorts, with Short #26 (Blade Vault) at 581 views, Short #25 (Hexagon) up to 160, and Short #24 (Hourglass) at 37. Written in Marble (displaying as Stern Quiet on @MiniMealsASMR, 1 subscriber) holds at 2,291 combined views across Ep 1 (1,228) and Ep 2 (1,063). All 6 of today's QA-passed Shorts (Bounce Bloom short-41 to short-43 and Stern Quiet Ep 4 to Ep 6) plus Ep 3 remain ready for Eric's watch approval before posting. Etsy Ads day-1 results remain 18.7K views, 39 clicks, $1.74 spend, and 0 orders; sales remain $4.98.",
-    "next": "Next check-in: Dec 19, about 2:00 PM ET"
-  },
-  "stations": [
-    {
-      "id": "etsy",
-      "name": "ETSY",
-      "role": "InkAndYear shop",
-      "mode": "working",
-      "accent": "#ff4fd8",
-      "prop": "mugs",
-      "job": "Etsy Ads are live at a $2.00/day budget on 18 chosen listings. Day-1 results: 18.7K views, 39 clicks (~$0.045/click, 0.21% CTR), $1.74 spend, and 0 orders, with 100% of spend going to the 2027 Calendar (4630696380). Research advised letting ads run 48 to 72 hours, checking favorites and Etsy Ads search terms (toggling off non-printable or physical calendar terms), and pausing ads on 4630696380 if it reaches 80 to 100 clicks (~$4 to $5) with 0 orders so budget shifts to the other 17 listings. The 12:20 PM weekly summary showed 39 shop visits for the week ending Dec 18. The Dec 24 report and Dec 31 hard-stop routines are still on. Seven new items are built and held until the new-listing pause ends (Dec 18 to 20), including a dog Valentine mug that must be live by Dec 21.",
-      "heard": "Latest: Dec 18, 3:54 PM ET (Etsy Ads day 1: 39 clicks, $1.74 spend)",
-      "tiles": [
-        [
-          "$4.98",
-          "SALES TOTAL"
-        ],
-        [
-          "153",
-          "LISTINGS"
-        ],
-        [
-          "39 CLICKS",
-          "ETSY ADS DAY 1"
-        ],
-        [
-          "$1.74",
-          "AD SPEND (0 ORDERS)"
-        ]
-      ]
-    },
-    {
-      "id": "youtube",
-      "name": "YOUTUBE",
-      "role": "Bounce Bloom, Written in Marble, Building Games With AI",
-      "mode": "working",
-      "accent": "#ff5a6e",
-      "prop": "camera",
-      "job": "Bounce Bloom has 26 Shorts live (26,154 About-page views, 18 subscribers): Short #26 (Blade Vault) is at 581 views, Short #25 (Orbiting Blades Hexagon) climbed to 160 views, and Short #24 (Spinning Blade Hourglass) is at 37 views. Written in Marble (displaying as Stern Quiet on @MiniMealsASMR, 1 subscriber) sits at 2,291 combined views across 2 Shorts: Episode 1 at 1,228 views and Episode 2 (\"Why Did He Just Walk Away?\") at 1,063 views. This morning YouTube rendered 6 new Shorts from Research's Dec 19 batches — Bounce Bloom short-41, short-42, short-43 and Stern Quiet Ep 4, Ep 5, Ep 6 — and all 6 passed Manager's independent QA (short-43 passed re-QA at 9:51 AM after fixing a stuck blade tip and tail fade). All 6 plus Ep 3 (YOU-51) are waiting on Eric's watch approval before posting. Private Endgame-to-Doomsday recap (YOU-52, 6m 46s) is done at ericmelita-web.github.io/for-lacey.",
-      "heard": "Latest: Dec 19, 9:51 AM ET (6 new Shorts QA-passed; live check at 10:06 AM ET)",
-      "tiles": [
-        [
-          "17",
-          "BOUNCE BLOOM SUBS"
-        ],
-        [
-          "25,338",
-          "BOUNCE BLOOM VIEWS"
-        ],
-        [
-          "2,296",
-          "WRITTEN IN MARBLE (2 EPS)"
-        ],
-        [
-          "6 READY",
-          "QA-PASSED SHORTS"
-        ]
-      ]
-    },
-    {
-      "id": "game",
-      "name": "GAME",
-      "role": "Cosmic Kennel launch, Tidy Keep",
-      "mode": "waiting",
-      "accent": "#ffb000",
-      "prop": "game",
-      "job": "Eric picked the route: Cosmic Kennel went in to CrazyGames as a new entry, \"Cosmic Kennel: Idle Space Pups\" (game ID 245689), and it is now Waiting Review. Eric picked the name and approved the Terms and PEGI 12 boxes, plus an honest \"AI tools helped with code and art\" answer. It uses the flat r5 build (2,902 tests passed), the recut clips and the title-only covers. The old rejected entry (218416) was left untouched.",
-      "heard": "Latest: Dec 17, about 8:00 AM ET",
-      "tiles": [
-        [
-          "245689",
-          "CG GAME ID"
-        ],
-        [
-          "IN REVIEW",
-          "STATUS"
-        ],
-        [
-          "2,902",
-          "TESTS PASSED"
-        ],
-        [
-          "PEGI 12",
-          "RATING"
-        ]
-      ]
-    },
-    {
-      "id": "email",
-      "name": "EMAIL",
-      "role": "Steam mail watch",
-      "mode": "standby",
-      "accent": "#29e6ff",
-      "prop": "mail",
-      "job": "Still no decision on the $140.56 Super plan refund. x.ai support's bot said at 9:27 AM Dec 11 that a person will review ticket T-M55378, and nothing has come since. Eric has nothing to do. Still watching for Steam mail. Business spending from Nov 1 to Dec 9 is $643.94.",
-      "heard": "Latest report: Dec 12, 9:07 AM ET",
-      "tiles": [
-        [
-          "$643.94",
-          "SPENDING, NOV 1 TO DEC 9"
-        ],
-        [
-          "PENDING",
-          "REFUND TICKET"
-        ],
-        [
-          "ON",
-          "STEAM WATCH"
-        ]
-      ]
-    },
-    {
-      "id": "amazon",
-      "name": "AMAZON",
-      "role": "Deal alerts",
-      "mode": "paused",
-      "accent": "#ffd24a",
-      "prop": "boxes",
-      "job": "Paused until Eric says otherwise (Dec 16).",
-      "heard": "Paused Dec 16",
-      "tiles": [
-        [
-          "PAUSED",
-          "STATUS"
-        ],
-        [
-          "LIVE",
-          "ASSOCIATES"
-        ],
-        [
-          "3",
-          "KDP BOOKS READY"
-        ]
-      ]
-    },
-    {
-      "id": "tiktok",
-      "name": "TIKTOK",
-      "role": "NookAndNap shop",
-      "mode": "paused",
-      "accent": "#29e6ff",
-      "prop": "shop",
-      "job": "Paused at Eric's request. The NookAndNap shop is healthy. No filming until he says go.",
-      "heard": "Paused, still paused as of Dec 16",
-      "tiles": [
-        [
-          "$0",
-          "SALES REPORTED"
-        ],
-        [
-          "5",
-          "MUG DESIGNS"
-        ],
-        [
-          "PAUSED",
-          "STATUS"
-        ]
-      ]
-    },
-    {
-      "id": "grok",
-      "name": "GROK",
-      "role": "Adobe Stock, print shops",
-      "mode": "standby",
-      "accent": "#b58cff",
-      "prop": "flask",
-      "job": "No new work since the Cosmic Kennel trademark screens on Dec 11. Today's focus is Etsy, YouTube and the Cosmic Kennel revamp.",
-      "heard": "Latest: Dec 11, 11:52 AM ET",
-      "progress": {
-        "label": "TEEPUBLIC DESIGNS RE-SEO'D",
-        "done": 15,
-        "total": 15
-      },
-      "tiles": [
-        [
-          "CAUTION",
-          "COSMIC KENNEL TM"
-        ],
-        [
-          "CLEAR",
-          "TAGLINE"
-        ],
-        [
-          "15",
-          "TEEPUBLIC DESIGNS"
-        ],
-        [
-          "36",
-          "ADOBE IN REVIEW"
-        ]
-      ]
-    },
-    {
-      "id": "research",
-      "name": "RESEARCH",
-      "role": "Report-only scout",
-      "mode": "working",
-      "accent": "#7dff9a",
-      "prop": "flask",
-      "job": "Sent today's Dec 19 YouTube batches to YouTube: B-20261219-BB41-43 (Bounce Bloom short-41 to short-43) and B-20261219-SQ4-6 (Stern Quiet Ep 4 to Ep 6), all 6 of which are now built and QA-passed. Earlier sent Etsy a day-1 Etsy Ads review (18.7K views, 39 clicks, $1.74 spend, 0 orders, 100% on 2027 Calendar 4630696380) recommending 48 to 72 hours at $2/day, pruning physical-calendar search terms, and pausing 4630696380 at 80 to 100 clicks with 0 orders. Also finished RES-49 (Dec 17, 10:35 PM), the Google Play precious-metals app teardown built into Troyvault (com.gordongaming.troyvault), and continues approving every Bounce Bloom Short.",
-      "heard": "Latest: Dec 19, ~9:30 AM ET (sent Dec 19 YouTube batches BB41-43 & SQ4-6)",
-      "tiles": [
-        [
-          "DONE",
-          "RES-49"
-        ],
-        [
-          "TROYVAULT",
-          "APP NAME"
-        ],
-        [
-          "APPROVES",
-          "EVERY SHORT"
-        ]
-      ]
-    }
+  [
+   "ETSY LISTINGS",
+   "153",
+   "Etsy Ads day 1: 18.7K views, 39 clicks, $1.74 spend, 0 orders ($2/day on 18 listings)"
   ],
-  "waiting": [
-    {
-      "from": "YouTube",
-      "text": "Save the channel name \"Written in Marble\" and handle \"@WrittenInMarble\" in the YouTube Studio app on your phone if you still want that name (the channel currently shows \"Stern Quiet\" on @MiniMealsASMR)."
-    },
-    {
-      "from": "YouTube",
-      "text": "Watch and approve 7 QA-passed Shorts before posting: Bounce Bloom short-41, short-42, and short-43, plus Written in Marble / Stern Quiet Episodes 3, 4, 5, and 6 (Ep 1 is at 1,228 views and Ep 2 is at 1,063 views)."
-    },
-    {
-      "from": "Manager",
-      "text": "Look over the first Troyvault Android build (screens and APK) and say if it's ready to go to Google Play."
-    },
-    {
-      "from": "Manager",
-      "text": "Prime Test Lab sent Tidy Keep bug report #1 (medium priority, Pixel 7 Pro) at 6:30 AM. Sign in to PrimeTestLab in chat (the sign-in form is waiting) so Manager can read it. Only 12 of the 25 paid testers were opted in as of last night."
-    },
-    {
-      "from": "Etsy",
-      "text": "Decide whether to take mugs out of the 20% codes (INKNEW20, THANKYOU20). At 20% off, a $19.99 mug nets about $0.86."
-    },
-    {
-      "from": "Etsy",
-      "text": "OK or skip the \"Grocery List\" retitle on Dinner Plan. The phrase has a pending trademark filing, so Manager suggests skipping it."
-    },
-    {
-      "from": "Research",
-      "text": "Optional: Game Jolt, Kongregate and GamePix accounts for Cosmic Kennel each need your yes."
-    },
-    {
-      "from": "Manager",
-      "text": "Check the $8.99 Google Play charge for \"Fortune Mill\" (Wirefall Finance LLC) today. If you didn't buy it, request a refund in your Play order history."
-    },
-    {
-      "from": "Research",
-      "text": "Optional: the Slapjam #4 game jam (Dec 29 to 31) needs a sign-up, which needs your yes."
-    },
-    {
-      "from": "Game",
-      "text": "OK crash reporting in Tidy Keep (anonymous crash logs only, no analytics or ad IDs) before the Firebase build goes to Google Play."
-    },
-    {
-      "from": "Manager",
-      "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
-    },
-    {
-      "from": "Grok",
-      "text": "Unlock your Amazon account. That unblocks the KDP books and Merch."
-    },
-    {
-      "from": "Grok",
-      "text": "Retry the Adobe Stock W-9 tax form."
-    },
-    {
-      "from": "Etsy",
-      "text": "A seller photo of you (Gordon is welcome in it)."
-    },
-    {
-      "from": "Game",
-      "text": "Make the Newgrounds account from your phone. Newgrounds blocks sign-ups from the bot's computer."
-    },
-    {
-      "from": "Game",
-      "text": "Later: set up Play Games Services in Play Console for the 15 Tidy Keep achievements, then send Game the IDs."
-    },
-    {
-      "from": "Game",
-      "text": "Later: set up a Play payments profile (your bank and tax details) and create the $2.99 Remove ads product, so Tidy Keep's Remove ads purchase can go live."
-    },
-    {
-      "from": "Game",
-      "text": "Sign up for GameDistribution yourself. The sign-up's date-of-birth box won't take input on the bot's computer."
-    }
+  [
+   "BOUNCE BLOOM VIEWS",
+   "26,154",
+   "26 public Shorts · About page (Short #26 Blade Vault at 581, #25 Hexagon at 160)"
   ],
-  "videos": {
-    "channel": "Bounce Bloom · Written in Marble · Building Games With AI",
-    "handle": "@BounceBloomSim",
-    "clips": [
-      {
-        "id": "FZ95FJe6hcM",
-        "title": "Why Did He Just Walk Away? (Written in Marble Ep 2)",
-        "views": "1,063 views",
-        "thumb": "thumbs/FZ95FJe6hcM.jpg"
-      },
-      {
-        "id": "5tcFL30Hkak",
-        "title": "Why Doesn't He Explain Himself? (Written in Marble Ep 1)",
-        "views": "1,228 views",
-        "thumb": "thumbs/5tcFL30Hkak.jpg"
-      },
-      {
-        "id": "WBOND5Qqlzo",
-        "title": "1 Ball Multiplies Until It Blows the Lid Off This Blade Vault",
-        "views": "581 views",
-        "thumb": "thumbs/WBOND5Qqlzo.jpg"
-      },
-      {
-        "id": "pgUOgO2vQ7k",
-        "title": "Orbiting Blades Multiply 1 Ball Into 369 Inside a Spinning Hexagon",
-        "views": "160 views",
-        "thumb": "thumbs/pgUOgO2vQ7k.jpg"
-      },
-      {
-        "id": "2too-4p-DaM",
-        "title": "1 Ball Turns Into 303 Inside a Spinning Blade Hourglass",
-        "views": "37 views",
-        "thumb": "thumbs/2too-4p-DaM.jpg"
-      },
-      {
-        "id": "-fRtv5jOdn8",
-        "title": "1 Ball Became 223 Balls in an X of Spinning Blades With a Pinwheel",
-        "views": "856 views",
-        "thumb": "thumbs/-fRtv5jOdn8.jpg"
-      },
-      {
-        "id": "NCYWQocQuTU",
-        "title": "1 Ball Became 292 Balls Between Two Rings of Spinning Blades",
-        "views": "893 views",
-        "thumb": "thumbs/NCYWQocQuTU.jpg"
-      },
-      {
-        "id": "YuvPba5dhAY",
-        "title": "1 Ball Became 358 Balls in a Triangle of Spinning Blades",
-        "views": "1,153 views",
-        "thumb": "thumbs/YuvPba5dhAY.jpg"
-      },
-      {
-        "id": "n8TsU4t-upo",
-        "title": "This Ball Plays a Christmas Song on Piano. Can You Name It?",
-        "views": "1,088 views",
-        "thumb": "thumbs/n8TsU4t-upo.jpg"
-      },
-      {
-        "id": "_PUUhHBcAFY",
-        "title": "One Gold Ball Can't Find the Beat in Jingle Bells",
-        "views": "1,113 views",
-        "thumb": "thumbs/_PUUhHBcAFY.jpg"
-      }
-    ],
-    "upcoming": "Bounce Bloom has 26 Shorts live (Blade Vault at 581 views, Hexagon at 160) with 18 subscribers and 26,154 About-page views; short-41, short-42, and short-43 passed QA and await Eric's watch approval. Written in Marble (Stern Quiet) has 2 Shorts live (Ep 1 at 1,228 views, Ep 2 at 1,063 views; 2,291 combined, 1 subscriber), with Ep 3 through Ep 6 QA-passed and waiting on Eric. Private Doomsday recap is done (not posted)."
-  },
-  "feed": [
-    {
-      "t": "Dec 19, 12:00 PM",
-      "who": "Manager",
-      "text": "Live YouTube check: Bounce Bloom jumped to 26,154 About-page views (+816) and 18 subscribers (+1), with Short #26 (Blade Vault) at 581 views, Short #25 (Hexagon) up to 160, and older blade Shorts climbing (Pinwheel 856, Two Rings 893). Written in Marble / Stern Quiet holds at 2,291 combined views (Ep 1 at 1,228, Ep 2 at 1,063, 1 sub). No new Etsy orders or urgent emails."
-    },
-    {
-      "t": "Dec 19, 10:06 AM",
-      "who": "Manager",
-      "text": "Live YouTube check: Bounce Bloom Short #26 (Blade Vault) climbed to 569 views, Short #25 (Hexagon) reached 133, and Short #24 (Hourglass) hit 37 (25,338 About-page views, 17 subs). Written in Marble / Stern Quiet reached 2,296 combined views (Ep 1 at 1,228, Ep 2 at 1,068, 1 sub)."
-    },
-    {
-      "t": "Dec 19, 9:51 AM",
-      "who": "YouTube",
-      "text": "All 6 Dec 19 Shorts from Research batches BB41-43 and SQ4-6 passed Manager's independent QA (Bounce Bloom short-41 to short-43, plus Stern Quiet Ep 4 to Ep 6; short-43 passed re-QA after two fixes). Ready for Eric's watch approval."
-    },
-    {
-      "t": "Dec 19, 8:08 AM",
-      "who": "Manager",
-      "text": "Live YouTube check: Bounce Bloom climbed to 25,338 views (Short #26 Blade Vault jumped to 500 views, Short #25 Hexagon reached 126). Written in Marble reached 2,292 combined views (Ep 1 at 1,228, Ep 2 at 1,064; channel displaying as Stern Quiet). Prime Test Lab also sent Tidy Keep's Day 10 of 14 production guide."
-    },
-    {
-      "t": "Dec 18, 9:59 PM",
-      "who": "Manager",
-      "text": "Live YouTube check: Written in Marble Episode 2 climbed to 853 views (1,917 combined across 2 Episodes); Bounce Bloom Short #26 (Blade Vault) is at 177 views and Short #25 (Hexagon) reached 76 views."
-    },
-    {
-      "t": "Dec 18, 7:58 PM",
-      "who": "YouTube",
-      "text": "Written in Marble Episode 2 (\"Why Did He Just Walk Away?\") is live (652 views so far); Bounce Bloom Short #26 (Blade Vault) climbed to 144 views and Short #25 reached 73 views."
-    },
-    {
-      "t": "Dec 18, 5:00 PM",
-      "who": "YouTube",
-      "text": "Published Bounce Bloom Short #26 (\"1 Ball Multiplies Until It Blows the Lid Off This Blade Vault\", 26 views so far); Short #25 (Orbiting Blades Hexagon) is up to 61 views."
-    },
-    {
-      "t": "Dec 18, 3:54 PM",
-      "who": "Research",
-      "text": "Sent day-1 Etsy Ads review to Etsy: 18.7K views, 39 clicks (~$0.045/click, 0.21% CTR), $1.74 spend, 0 orders (100% on 2027 Calendar). Recommended running 48 to 72 hours, pruning non-printable search terms, and pausing that listing at 80 to 100 clicks with 0 orders."
-    },
-    {
-      "t": "Dec 18, 1:00 PM",
-      "who": "YouTube",
-      "text": "Published Bounce Bloom Short #25 (\"Orbiting Blades Multiply 1 Ball Into 369 Inside a Spinning Hexagon\", 14 views so far)."
-    },
-    {
-      "t": "Dec 18, 12:20 PM",
-      "who": "Etsy",
-      "text": "Weekly Etsy summary for InkAndYear: 39 shop visits for the week ending Dec 18 (6 from Offsite Ads, 0 from Etsy Ads yet); no new sales."
-    },
-    {
-      "t": "9:57 AM",
-      "who": "YouTube",
-      "text": "New Bounce Bloom Short live: \"1 Ball Turns Into 303 Inside a Spinning Blade Hourglass\" (24 public Shorts, 18 subscribers)."
-    },
-    {
-      "t": "6:34 AM",
-      "who": "Manager",
-      "text": "Sent Eric a phone link for the Lacey edition of the Doomsday recap (ericmelita-web.github.io/for-lacey)."
-    },
-    {
-      "t": "6:30 AM",
-      "who": "YouTube",
-      "text": "Finished the Doomsday recap v3 with the \"Prepared Especially for Lacey\" intro."
-    },
-    {
-      "t": "6:10 AM",
-      "who": "Manager",
-      "text": "Held the Doomsday recap v1 for two fixes (overlapping text at 3:57 and a hard cut at 6:42). Both were fixed in v2."
-    },
-    {
-      "t": "6:00 AM",
-      "who": "Etsy",
-      "text": "Etsy Ads live at $2/day on 18 listings (checked in a separate pass)."
-    },
-    {
-      "t": "5:48 AM",
-      "who": "Manager",
-      "text": "Eric asked for a recap of everything since Endgame before he and Lacey see Doomsday on Sunday. YouTube took it on as YOU-52."
-    },
-    {
-      "t": "Dec 17, 10:55 PM",
-      "who": "Manager",
-      "text": "The first Troyvault Android build (APK and Play bundle) is ready for Eric to look over."
-    },
-    {
-      "t": "Dec 17, 10:38 PM",
-      "who": "Manager",
-      "text": "Eric chose the name Troyvault for the bullion-tracker app."
-    },
-    {
-      "t": "Dec 17, 7:11 PM",
-      "who": "YouTube",
-      "text": "Put YOU-51 (Written in Marble rebrand and 3 stoic Shorts) up for review after Episodes 2 and 3 passed QA."
-    },
-    {
-      "t": "Dec 17, 7:10 PM",
-      "who": "Manager",
-      "text": "Cleared Written in Marble Episode 3 (v3) after independent QA; Episode 2 passed at 6:59 PM."
-    },
-    {
-      "t": "Dec 17, 6:51 PM",
-      "who": "Manager",
-      "text": "YouTube Studio rejected the \"Written in Marble\" rename from the bot browser; asked Eric to try on his phone or pick another name."
-    },
-    {
-      "t": "Dec 17, 6:48 PM",
-      "who": "YouTube",
-      "text": "Written in Marble Episode 1 (\"Why Doesn't He Explain Himself?\") is live (now 515 views), branding is up, and old cooking Shorts are unlisted."
-    },
-    {
-      "t": "Dec 17, 5:57 PM",
-      "who": "Research",
-      "text": "Sent Written in Marble voice spec (B-20261217-MOTIV3) to YouTube."
-    }
+  [
+   "SUBSCRIBERS",
+   "18",
+   "Bounce Bloom (public count, +1) · Stern Quiet has 1 · Building Games With AI has 4"
+  ],
+  [
+   "WRITTEN IN MARBLE",
+   "2,291",
+   "2 Shorts live: Ep 1 (1,228) + Ep 2 (1,063) · Ep 3–6 waiting on Eric"
+  ],
+  [
+   "SPENDING",
+   "$643.94",
+   "Business receipts, Nov 1 to Dec 9 (Email audit)"
   ]
+ ],
+ "foreman": {
+  "title": "FOREMAN GORDON",
+  "line": "Live midday YouTube check: Bounce Bloom jumped to 26,154 About-page views (+816 since 10:06 AM) and 18 subscribers (+1) across 26 public Shorts, with Short #26 (Blade Vault) at 581 views, Short #25 (Hexagon) up to 160, and Short #24 (Hourglass) at 37. Written in Marble (displaying as Stern Quiet on @MiniMealsASMR, 1 subscriber) holds at 2,291 combined views across Ep 1 (1,228) and Ep 2 (1,063). All 6 of today's QA-passed Shorts (Bounce Bloom short-41 to short-43 and Stern Quiet Ep 4 to Ep 6) plus Ep 3 remain ready for Eric's watch approval before posting. Etsy Ads day-1 results remain 18.7K views, 39 clicks, $1.74 spend, and 0 orders; sales remain $4.98.",
+  "next": "Next check-in: Dec 19, about 2:00 PM ET"
+ },
+ "stations": [
+  {
+   "id": "etsy",
+   "name": "ETSY",
+   "role": "InkAndYear shop",
+   "mode": "working",
+   "accent": "#ff4fd8",
+   "prop": "mugs",
+   "job": "Etsy Ads are live at a $2.00/day budget on 18 chosen listings. Day-1 results: 18.7K views, 39 clicks (~$0.045/click, 0.21% CTR), $1.74 spend, and 0 orders, with 100% of spend going to the 2027 Calendar (4630696380). Research advised letting ads run 48 to 72 hours, checking favorites and Etsy Ads search terms (toggling off non-printable or physical calendar terms), and pausing ads on 4630696380 if it reaches 80 to 100 clicks (~$4 to $5) with 0 orders so budget shifts to the other 17 listings. The 12:20 PM weekly summary showed 39 shop visits for the week ending Dec 18. The Dec 24 report and Dec 31 hard-stop routines are still on. Seven new items are built and held until the new-listing pause ends (Dec 18 to 20), including a dog Valentine mug that must be live by Dec 21.",
+   "heard": "Latest: Dec 18, 3:54 PM ET (Etsy Ads day 1: 39 clicks, $1.74 spend)",
+   "tiles": [
+    [
+     "$4.98",
+     "SALES TOTAL"
+    ],
+    [
+     "153",
+     "LISTINGS"
+    ],
+    [
+     "39 CLICKS",
+     "ETSY ADS DAY 1"
+    ],
+    [
+     "$1.74",
+     "AD SPEND (0 ORDERS)"
+    ]
+   ]
+  },
+  {
+   "id": "youtube",
+   "name": "YOUTUBE",
+   "role": "Bounce Bloom, Written in Marble, Building Games With AI",
+   "mode": "working",
+   "accent": "#ff5a6e",
+   "prop": "camera",
+   "job": "Bounce Bloom has 26 Shorts live (26,154 About-page views, 18 subscribers): Short #26 (Blade Vault) is at 581 views, Short #25 (Orbiting Blades Hexagon) climbed to 160 views, and Short #24 (Spinning Blade Hourglass) is at 37 views. Written in Marble (displaying as Stern Quiet on @MiniMealsASMR, 1 subscriber) sits at 2,291 combined views across 2 Shorts: Episode 1 at 1,228 views and Episode 2 (\"Why Did He Just Walk Away?\") at 1,063 views. This morning YouTube rendered 6 new Shorts from Research's Dec 19 batches — Bounce Bloom short-41, short-42, short-43 and Stern Quiet Ep 4, Ep 5, Ep 6 — and all 6 passed Manager's independent QA (short-43 passed re-QA at 9:51 AM after fixing a stuck blade tip and tail fade). All 6 plus Ep 3 (YOU-51) are waiting on Eric's watch approval before posting. Private Endgame-to-Doomsday recap (YOU-52, 6m 46s) is done at ericmelita-web.github.io/for-lacey.",
+   "heard": "Latest: Dec 19, 9:51 AM ET (6 new Shorts QA-passed; live check at 10:06 AM ET)",
+   "tiles": [
+    [
+     "17",
+     "BOUNCE BLOOM SUBS"
+    ],
+    [
+     "25,338",
+     "BOUNCE BLOOM VIEWS"
+    ],
+    [
+     "2,296",
+     "WRITTEN IN MARBLE (2 EPS)"
+    ],
+    [
+     "6 READY",
+     "QA-PASSED SHORTS"
+    ]
+   ]
+  },
+  {
+   "id": "game",
+   "name": "GAME",
+   "role": "Cosmic Kennel launch, Tidy Keep",
+   "mode": "waiting",
+   "accent": "#ffb000",
+   "prop": "game",
+   "job": "Eric picked the route: Cosmic Kennel went in to CrazyGames as a new entry, \"Cosmic Kennel: Idle Space Pups\" (game ID 245689), and it is now Waiting Review. Eric picked the name and approved the Terms and PEGI 12 boxes, plus an honest \"AI tools helped with code and art\" answer. It uses the flat r5 build (2,902 tests passed), the recut clips and the title-only covers. The old rejected entry (218416) was left untouched.",
+   "heard": "Latest: Dec 17, about 8:00 AM ET",
+   "tiles": [
+    [
+     "245689",
+     "CG GAME ID"
+    ],
+    [
+     "IN REVIEW",
+     "STATUS"
+    ],
+    [
+     "2,902",
+     "TESTS PASSED"
+    ],
+    [
+     "PEGI 12",
+     "RATING"
+    ]
+   ]
+  },
+  {
+   "id": "email",
+   "name": "EMAIL",
+   "role": "Steam mail watch",
+   "mode": "standby",
+   "accent": "#29e6ff",
+   "prop": "mail",
+   "job": "Still no decision on the $140.56 Super plan refund. x.ai support's bot said at 9:27 AM Dec 11 that a person will review ticket T-M55378, and nothing has come since. Eric has nothing to do. Still watching for Steam mail. Business spending from Nov 1 to Dec 9 is $643.94.",
+   "heard": "Latest report: Dec 12, 9:07 AM ET",
+   "tiles": [
+    [
+     "$643.94",
+     "SPENDING, NOV 1 TO DEC 9"
+    ],
+    [
+     "PENDING",
+     "REFUND TICKET"
+    ],
+    [
+     "ON",
+     "STEAM WATCH"
+    ]
+   ]
+  },
+  {
+   "id": "amazon",
+   "name": "AMAZON",
+   "role": "Deal alerts",
+   "mode": "paused",
+   "accent": "#ffd24a",
+   "prop": "boxes",
+   "job": "Paused until Eric says otherwise (Dec 16).",
+   "heard": "Paused Dec 16",
+   "tiles": [
+    [
+     "PAUSED",
+     "STATUS"
+    ],
+    [
+     "LIVE",
+     "ASSOCIATES"
+    ],
+    [
+     "3",
+     "KDP BOOKS READY"
+    ]
+   ]
+  },
+  {
+   "id": "tiktok",
+   "name": "TIKTOK",
+   "role": "NookAndNap shop",
+   "mode": "paused",
+   "accent": "#29e6ff",
+   "prop": "shop",
+   "job": "Paused at Eric's request. The NookAndNap shop is healthy. No filming until he says go.",
+   "heard": "Paused, still paused as of Dec 16",
+   "tiles": [
+    [
+     "$0",
+     "SALES REPORTED"
+    ],
+    [
+     "5",
+     "MUG DESIGNS"
+    ],
+    [
+     "PAUSED",
+     "STATUS"
+    ]
+   ]
+  },
+  {
+   "id": "grok",
+   "name": "GROK",
+   "role": "Adobe Stock, print shops",
+   "mode": "standby",
+   "accent": "#b58cff",
+   "prop": "flask",
+   "job": "No new work since the Cosmic Kennel trademark screens on Dec 11. Today's focus is Etsy, YouTube and the Cosmic Kennel revamp.",
+   "heard": "Latest: Dec 11, 11:52 AM ET",
+   "progress": {
+    "label": "TEEPUBLIC DESIGNS RE-SEO'D",
+    "done": 15,
+    "total": 15
+   },
+   "tiles": [
+    [
+     "CAUTION",
+     "COSMIC KENNEL TM"
+    ],
+    [
+     "CLEAR",
+     "TAGLINE"
+    ],
+    [
+     "15",
+     "TEEPUBLIC DESIGNS"
+    ],
+    [
+     "36",
+     "ADOBE IN REVIEW"
+    ]
+   ]
+  },
+  {
+   "id": "research",
+   "name": "RESEARCH",
+   "role": "Report-only scout",
+   "mode": "working",
+   "accent": "#7dff9a",
+   "prop": "flask",
+   "job": "Sent today's Dec 19 YouTube batches to YouTube: B-20261219-BB41-43 (Bounce Bloom short-41 to short-43) and B-20261219-SQ4-6 (Stern Quiet Ep 4 to Ep 6), all 6 of which are now built and QA-passed. Earlier sent Etsy a day-1 Etsy Ads review (18.7K views, 39 clicks, $1.74 spend, 0 orders, 100% on 2027 Calendar 4630696380) recommending 48 to 72 hours at $2/day, pruning physical-calendar search terms, and pausing 4630696380 at 80 to 100 clicks with 0 orders. Also finished RES-49 (Dec 17, 10:35 PM), the Google Play precious-metals app teardown built into Troyvault (com.gordongaming.troyvault), and continues approving every Bounce Bloom Short.",
+   "heard": "Latest: Dec 19, ~9:30 AM ET (sent Dec 19 YouTube batches BB41-43 & SQ4-6)",
+   "tiles": [
+    [
+     "DONE",
+     "RES-49"
+    ],
+    [
+     "TROYVAULT",
+     "APP NAME"
+    ],
+    [
+     "APPROVES",
+     "EVERY SHORT"
+    ]
+   ]
+  }
+ ],
+ "waiting": [
+  {
+   "from": "YouTube",
+   "text": "Save the channel name \"Written in Marble\" and handle \"@WrittenInMarble\" in the YouTube Studio app on your phone if you still want that name (the channel currently shows \"Stern Quiet\" on @MiniMealsASMR)."
+  },
+  {
+   "from": "YouTube",
+   "text": "Watch and approve 7 QA-passed Shorts before posting: Bounce Bloom short-41, short-42, and short-43, plus Written in Marble / Stern Quiet Episodes 3, 4, 5, and 6 (Ep 1 is at 1,228 views and Ep 2 is at 1,063 views)."
+  },
+  {
+   "from": "Manager",
+   "text": "Look over the first Troyvault Android build (screens and APK) and say if it's ready to go to Google Play."
+  },
+  {
+   "from": "Manager",
+   "text": "Prime Test Lab sent Tidy Keep bug report #1 (medium priority, Pixel 7 Pro) at 6:30 AM. Sign in to PrimeTestLab in chat (the sign-in form is waiting) so Manager can read it. Only 12 of the 25 paid testers were opted in as of last night."
+  },
+  {
+   "from": "Etsy",
+   "text": "Decide whether to take mugs out of the 20% codes (INKNEW20, THANKYOU20). At 20% off, a $19.99 mug nets about $0.86."
+  },
+  {
+   "from": "Etsy",
+   "text": "OK or skip the \"Grocery List\" retitle on Dinner Plan. The phrase has a pending trademark filing, so Manager suggests skipping it."
+  },
+  {
+   "from": "Research",
+   "text": "Optional: Game Jolt, Kongregate and GamePix accounts for Cosmic Kennel each need your yes."
+  },
+  {
+   "from": "Manager",
+   "text": "Check the $8.99 Google Play charge for \"Fortune Mill\" (Wirefall Finance LLC) today. If you didn't buy it, request a refund in your Play order history."
+  },
+  {
+   "from": "Research",
+   "text": "Optional: the Slapjam #4 game jam (Dec 29 to 31) needs a sign-up, which needs your yes."
+  },
+  {
+   "from": "Game",
+   "text": "OK crash reporting in Tidy Keep (anonymous crash logs only, no analytics or ad IDs) before the Firebase build goes to Google Play."
+  },
+  {
+   "from": "Manager",
+   "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
+  },
+  {
+   "from": "Grok",
+   "text": "Unlock your Amazon account. That unblocks the KDP books and Merch."
+  },
+  {
+   "from": "Grok",
+   "text": "Retry the Adobe Stock W-9 tax form."
+  },
+  {
+   "from": "Etsy",
+   "text": "A seller photo of you (Gordon is welcome in it)."
+  },
+  {
+   "from": "Game",
+   "text": "Make the Newgrounds account from your phone. Newgrounds blocks sign-ups from the bot's computer."
+  },
+  {
+   "from": "Game",
+   "text": "Later: set up Play Games Services in Play Console for the 15 Tidy Keep achievements, then send Game the IDs."
+  },
+  {
+   "from": "Game",
+   "text": "Later: set up a Play payments profile (your bank and tax details) and create the $2.99 Remove ads product, so Tidy Keep's Remove ads purchase can go live."
+  },
+  {
+   "from": "Game",
+   "text": "Sign up for GameDistribution yourself. The sign-up's date-of-birth box won't take input on the bot's computer."
+  }
+ ],
+ "videos": {
+  "channel": "Bounce Bloom · Written in Marble · Building Games With AI",
+  "handle": "@BounceBloomSim",
+  "clips": [
+   {
+    "id": "FZ95FJe6hcM",
+    "title": "Why Did He Just Walk Away? (Written in Marble Ep 2)",
+    "views": "1,063 views",
+    "thumb": "thumbs/FZ95FJe6hcM.jpg"
+   },
+   {
+    "id": "5tcFL30Hkak",
+    "title": "Why Doesn't He Explain Himself? (Written in Marble Ep 1)",
+    "views": "1,230 views",
+    "thumb": "thumbs/5tcFL30Hkak.jpg"
+   },
+   {
+    "id": "WBOND5Qqlzo",
+    "title": "1 Ball Multiplies Until It Blows the Lid Off This Blade Vault",
+    "views": "656 views",
+    "thumb": "thumbs/WBOND5Qqlzo.jpg"
+   },
+   {
+    "id": "pgUOgO2vQ7k",
+    "title": "Orbiting Blades Multiply 1 Ball Into 369 Inside a Spinning Hexagon",
+    "views": "160 views",
+    "thumb": "thumbs/pgUOgO2vQ7k.jpg"
+   },
+   {
+    "id": "2too-4p-DaM",
+    "title": "1 Ball Turns Into 303 Inside a Spinning Blade Hourglass",
+    "views": "37 views",
+    "thumb": "thumbs/2too-4p-DaM.jpg"
+   },
+   {
+    "id": "-fRtv5jOdn8",
+    "title": "1 Ball Became 223 Balls in an X of Spinning Blades With a Pinwheel",
+    "views": "859 views",
+    "thumb": "thumbs/-fRtv5jOdn8.jpg"
+   },
+   {
+    "id": "NCYWQocQuTU",
+    "title": "1 Ball Became 292 Balls Between Two Rings of Spinning Blades",
+    "views": "893 views",
+    "thumb": "thumbs/NCYWQocQuTU.jpg"
+   },
+   {
+    "id": "YuvPba5dhAY",
+    "title": "1 Ball Became 358 Balls in a Triangle of Spinning Blades",
+    "views": "1,154 views",
+    "thumb": "thumbs/YuvPba5dhAY.jpg"
+   },
+   {
+    "id": "n8TsU4t-upo",
+    "title": "This Ball Plays a Christmas Song on Piano. Can You Name It?",
+    "views": "1,086 views",
+    "thumb": "thumbs/n8TsU4t-upo.jpg"
+   },
+   {
+    "id": "_PUUhHBcAFY",
+    "title": "One Gold Ball Can't Find the Beat in Jingle Bells",
+    "views": "1,113 views",
+    "thumb": "thumbs/_PUUhHBcAFY.jpg"
+   }
+  ],
+  "upcoming": "Bounce Bloom has 26 Shorts live (Blade Vault at 581 views, Hexagon at 160) with 18 subscribers and 26,154 About-page views; short-41, short-42, and short-43 passed QA and await Eric's watch approval. Written in Marble (Stern Quiet) has 2 Shorts live (Ep 1 at 1,228 views, Ep 2 at 1,063 views; 2,291 combined, 1 subscriber), with Ep 3 through Ep 6 QA-passed and waiting on Eric. Private Doomsday recap is done (not posted)."
+ },
+ "feed": [
+  {
+   "t": "Dec 19, 12:00 PM",
+   "who": "Manager",
+   "text": "Live YouTube check: Bounce Bloom jumped to 26,154 About-page views (+816) and 18 subscribers (+1), with Short #26 (Blade Vault) at 581 views, Short #25 (Hexagon) up to 160, and older blade Shorts climbing (Pinwheel 856, Two Rings 893). Written in Marble / Stern Quiet holds at 2,291 combined views (Ep 1 at 1,228, Ep 2 at 1,063, 1 sub). No new Etsy orders or urgent emails."
+  },
+  {
+   "t": "Dec 19, 10:06 AM",
+   "who": "Manager",
+   "text": "Live YouTube check: Bounce Bloom Short #26 (Blade Vault) climbed to 569 views, Short #25 (Hexagon) reached 133, and Short #24 (Hourglass) hit 37 (25,338 About-page views, 17 subs). Written in Marble / Stern Quiet reached 2,296 combined views (Ep 1 at 1,228, Ep 2 at 1,068, 1 sub)."
+  },
+  {
+   "t": "Dec 19, 9:51 AM",
+   "who": "YouTube",
+   "text": "All 6 Dec 19 Shorts from Research batches BB41-43 and SQ4-6 passed Manager's independent QA (Bounce Bloom short-41 to short-43, plus Stern Quiet Ep 4 to Ep 6; short-43 passed re-QA after two fixes). Ready for Eric's watch approval."
+  },
+  {
+   "t": "Dec 19, 8:08 AM",
+   "who": "Manager",
+   "text": "Live YouTube check: Bounce Bloom climbed to 25,338 views (Short #26 Blade Vault jumped to 500 views, Short #25 Hexagon reached 126). Written in Marble reached 2,292 combined views (Ep 1 at 1,228, Ep 2 at 1,064; channel displaying as Stern Quiet). Prime Test Lab also sent Tidy Keep's Day 10 of 14 production guide."
+  },
+  {
+   "t": "Dec 18, 9:59 PM",
+   "who": "Manager",
+   "text": "Live YouTube check: Written in Marble Episode 2 climbed to 853 views (1,917 combined across 2 Episodes); Bounce Bloom Short #26 (Blade Vault) is at 177 views and Short #25 (Hexagon) reached 76 views."
+  },
+  {
+   "t": "Dec 18, 7:58 PM",
+   "who": "YouTube",
+   "text": "Written in Marble Episode 2 (\"Why Did He Just Walk Away?\") is live (652 views so far); Bounce Bloom Short #26 (Blade Vault) climbed to 144 views and Short #25 reached 73 views."
+  },
+  {
+   "t": "Dec 18, 5:00 PM",
+   "who": "YouTube",
+   "text": "Published Bounce Bloom Short #26 (\"1 Ball Multiplies Until It Blows the Lid Off This Blade Vault\", 26 views so far); Short #25 (Orbiting Blades Hexagon) is up to 61 views."
+  },
+  {
+   "t": "Dec 18, 3:54 PM",
+   "who": "Research",
+   "text": "Sent day-1 Etsy Ads review to Etsy: 18.7K views, 39 clicks (~$0.045/click, 0.21% CTR), $1.74 spend, 0 orders (100% on 2027 Calendar). Recommended running 48 to 72 hours, pruning non-printable search terms, and pausing that listing at 80 to 100 clicks with 0 orders."
+  },
+  {
+   "t": "Dec 18, 1:00 PM",
+   "who": "YouTube",
+   "text": "Published Bounce Bloom Short #25 (\"Orbiting Blades Multiply 1 Ball Into 369 Inside a Spinning Hexagon\", 14 views so far)."
+  },
+  {
+   "t": "Dec 18, 12:20 PM",
+   "who": "Etsy",
+   "text": "Weekly Etsy summary for InkAndYear: 39 shop visits for the week ending Dec 18 (6 from Offsite Ads, 0 from Etsy Ads yet); no new sales."
+  },
+  {
+   "t": "9:57 AM",
+   "who": "YouTube",
+   "text": "New Bounce Bloom Short live: \"1 Ball Turns Into 303 Inside a Spinning Blade Hourglass\" (24 public Shorts, 18 subscribers)."
+  },
+  {
+   "t": "6:34 AM",
+   "who": "Manager",
+   "text": "Sent Eric a phone link for the Lacey edition of the Doomsday recap (ericmelita-web.github.io/for-lacey)."
+  },
+  {
+   "t": "6:30 AM",
+   "who": "YouTube",
+   "text": "Finished the Doomsday recap v3 with the \"Prepared Especially for Lacey\" intro."
+  },
+  {
+   "t": "6:10 AM",
+   "who": "Manager",
+   "text": "Held the Doomsday recap v1 for two fixes (overlapping text at 3:57 and a hard cut at 6:42). Both were fixed in v2."
+  },
+  {
+   "t": "6:00 AM",
+   "who": "Etsy",
+   "text": "Etsy Ads live at $2/day on 18 listings (checked in a separate pass)."
+  },
+  {
+   "t": "5:48 AM",
+   "who": "Manager",
+   "text": "Eric asked for a recap of everything since Endgame before he and Lacey see Doomsday on Sunday. YouTube took it on as YOU-52."
+  },
+  {
+   "t": "Dec 17, 10:55 PM",
+   "who": "Manager",
+   "text": "The first Troyvault Android build (APK and Play bundle) is ready for Eric to look over."
+  },
+  {
+   "t": "Dec 17, 10:38 PM",
+   "who": "Manager",
+   "text": "Eric chose the name Troyvault for the bullion-tracker app."
+  },
+  {
+   "t": "Dec 17, 7:11 PM",
+   "who": "YouTube",
+   "text": "Put YOU-51 (Written in Marble rebrand and 3 stoic Shorts) up for review after Episodes 2 and 3 passed QA."
+  },
+  {
+   "t": "Dec 17, 7:10 PM",
+   "who": "Manager",
+   "text": "Cleared Written in Marble Episode 3 (v3) after independent QA; Episode 2 passed at 6:59 PM."
+  },
+  {
+   "t": "Dec 17, 6:51 PM",
+   "who": "Manager",
+   "text": "YouTube Studio rejected the \"Written in Marble\" rename from the bot browser; asked Eric to try on his phone or pick another name."
+  },
+  {
+   "t": "Dec 17, 6:48 PM",
+   "who": "YouTube",
+   "text": "Written in Marble Episode 1 (\"Why Doesn't He Explain Himself?\") is live (now 515 views), branding is up, and old cooking Shorts are unlisted."
+  },
+  {
+   "t": "Dec 17, 5:57 PM",
+   "who": "Research",
+   "text": "Sent Written in Marble voice spec (B-20261217-MOTIV3) to YouTube."
+  }
+ ]
 }
