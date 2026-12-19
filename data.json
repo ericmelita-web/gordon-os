@@ -1,6 +1,6 @@
 {
- "asOfLabel": "Dec 18, 2026 · 8:50 PM ET",
- "asOfISO": "2026-12-19T01:50:32.615Z",
+ "asOfLabel": "Dec 18, 2026 · 9:59 PM ET",
+ "asOfISO": "2026-12-19T02:59:27.801Z",
  "topStats": [
   [
    "REVENUE",
@@ -15,7 +15,7 @@
   [
    "BOUNCE BLOOM VIEWS",
    "24,892",
-   "26 public Shorts · About page, Dec 18, 7:58 PM"
+   "26 public Shorts · About page, Dec 18, 9:59 PM"
   ],
   [
    "SUBSCRIBERS",
@@ -24,8 +24,8 @@
   ],
   [
    "WRITTEN IN MARBLE",
-   "1,716",
-   "2 Shorts live: Ep 1 (1,064) + Ep 2 (652) · Ep 3 waiting on Eric"
+   "1,917",
+   "2 Shorts live: Ep 1 (1,064) + Ep 2 (853) · Ep 3 waiting on Eric"
   ],
   [
    "SPENDING",
@@ -35,8 +35,8 @@
  ],
  "foreman": {
   "title": "FOREMAN GORDON",
-  "line": "Written in Marble Episode 2 (\"Why Did He Just Walk Away?\") is now live with 652 views alongside Episode 1 (1,064 public views; 1,071 on About page); Episode 3 waits on Eric. Bounce Bloom Short #26 (Blade Vault) climbed to 144 views and Short #25 (Spinning Hexagon) reached 73 views (26 public Shorts, 17 subscribers, 24,892 About-page views). Etsy Ads day-1 results remain 18.7K views, 39 clicks (~$0.045/click), $1.74 spend, and 0 orders (all spend on the 2027 Calendar); Research advised running 48 to 72 hours, pruning non-printable search terms, and pausing that listing at 80 to 100 clicks with 0 orders. The Endgame-to-Doomsday recap for Eric and Lacey is finished, and Troyvault's first Android build is ready. Sales are still $4.98.",
-  "next": "Next check-in: Dec 18, about 9:55 PM ET"
+  "line": "Written in Marble Episode 2 (\"Why Did He Just Walk Away?\") climbed to 853 views alongside Episode 1 (1,064 public views; 1,917 combined), while Episode 3 waits on Eric. Bounce Bloom Short #26 (Blade Vault) is at 177 views, Short #25 (Spinning Hexagon) reached 76 views, and Short #24 (Hourglass) reached 22 views (26 public Shorts, 17 subscribers, 24,892 About-page views). Etsy Ads day-1 results remain 18.7K views, 39 clicks (~$0.045/click), $1.74 spend, and 0 orders (all spend on the 2027 Calendar); Research advised running 48 to 72 hours, pruning non-printable search terms, and pausing that listing at 80 to 100 clicks with 0 orders. The Endgame-to-Doomsday recap for Eric and Lacey is finished, and Troyvault's first Android build is ready. Sales are still $4.98.",
+  "next": "Next check-in: Dec 18, about 11:55 PM ET"
  },
  "stations": [
   {
@@ -74,8 +74,8 @@
    "mode": "working",
    "accent": "#ff5a6e",
    "prop": "camera",
-   "job": "Bounce Bloom has 26 Shorts live: \"1 Ball Multiplies Until It Blows the Lid Off This Blade Vault\" published at 5:00 PM ET (now 144 views), following Orbiting Blades Hexagon at 1:00 PM ET (now 73 views) and Spinning Blade Hourglass at 9:00 AM ET (21 views), with 24,892 About-page views and 17 subscribers. Written in Marble Episode 2 (\"Why Did He Just Walk Away?\") is now live with 652 views alongside Episode 1 (1,064 public views; 1,071 on the About page), while Episode 3 waits on Eric (YOU-51). The channel still shows the old name, Mini Meals Kitchen, until Eric saves the rename. Also finished the private Endgame-to-Doomsday recap (YOU-52) for Eric and Lacey, 6 minutes 46 seconds: it passed QA after a v2 fix, got a v3 \"Prepared Especially for Lacey\" intro, and has a phone link at ericmelita-web.github.io/for-lacey.",
-   "heard": "Latest: Dec 18, 7:58 PM ET (Written in Marble Ep 2 live, 652 views)",
+   "job": "Bounce Bloom has 26 Shorts live: \"1 Ball Multiplies Until It Blows the Lid Off This Blade Vault\" published at 5:00 PM ET (now 177 views), following Orbiting Blades Hexagon at 1:00 PM ET (now 76 views) and Spinning Blade Hourglass at 9:00 AM ET (22 views), with 24,892 About-page views and 17 subscribers. Written in Marble Episode 2 (\"Why Did He Just Walk Away?\") climbed to 853 views alongside Episode 1 (1,064 public views; 1,917 combined), while Episode 3 waits on Eric (YOU-51). The channel still shows the old name, Mini Meals Kitchen, until Eric saves the rename. Also finished the private Endgame-to-Doomsday recap (YOU-52) for Eric and Lacey, 6 minutes 46 seconds: it passed QA after a v2 fix, got a v3 \"Prepared Especially for Lacey\" intro, and has a phone link at ericmelita-web.github.io/for-lacey.",
+   "heard": "Latest: Dec 18, 9:59 PM ET (live check: Written in Marble Ep 2 at 853 views, BB #26 at 177)",
    "tiles": [
     [
      "17",
@@ -86,7 +86,7 @@
      "BOUNCE BLOOM VIEWS"
     ],
     [
-     "1,716",
+     "1,917",
      "WRITTEN IN MARBLE (2 EPS)"
     ],
     [
@@ -260,7 +260,7 @@
   },
   {
    "from": "YouTube",
-   "text": "Watch and approve Written in Marble Episode 3 (Episode 2 is now live with 652 views; Episode 3 passed Manager's independent QA and is ready for review under YOU-51)."
+   "text": "Watch and approve Written in Marble Episode 3 (Episode 2 is now live with 853 views; Episode 3 passed Manager's independent QA and is ready for review under YOU-51)."
   },
   {
    "from": "Manager",
@@ -334,7 +334,7 @@
    {
     "id": "FZ95FJe6hcM",
     "title": "Why Did He Just Walk Away? (Written in Marble Ep 2)",
-    "views": "760 views",
+    "views": "853 views",
     "thumb": "thumbs/FZ95FJe6hcM.jpg"
    },
    {
@@ -352,13 +352,13 @@
    {
     "id": "pgUOgO2vQ7k",
     "title": "Orbiting Blades Multiply 1 Ball Into 369 Inside a Spinning Hexagon",
-    "views": "61 views",
+    "views": "76 views",
     "thumb": "thumbs/pgUOgO2vQ7k.jpg"
    },
    {
     "id": "2too-4p-DaM",
     "title": "1 Ball Turns Into 303 Inside a Spinning Blade Hourglass",
-    "views": "21 views",
+    "views": "22 views",
     "thumb": "thumbs/2too-4p-DaM.jpg"
    },
    {
@@ -392,9 +392,14 @@
     "thumb": "thumbs/_PUUhHBcAFY.jpg"
    }
   ],
-  "upcoming": "Bounce Bloom has 26 Shorts live (Blade Vault at 144 views) with 17 subscribers. Written in Marble now has 2 Shorts live (Ep 1 at 1,064 views, Ep 2 at 652 views), and Episode 3 is ready for Eric's review. The private Doomsday recap is done (not posted)."
+  "upcoming": "Bounce Bloom has 26 Shorts live (Blade Vault at 177 views) with 17 subscribers. Written in Marble now has 2 Shorts live (Ep 1 at 1,064 views, Ep 2 at 853 views), and Episode 3 is ready for Eric's review. The private Doomsday recap is done (not posted)."
  },
  "feed": [
+  {
+   "t": "Dec 18, 9:59 PM",
+   "who": "Manager",
+   "text": "Live YouTube check: Written in Marble Episode 2 climbed to 853 views (1,917 combined across 2 Episodes); Bounce Bloom Short #26 (Blade Vault) is at 177 views and Short #25 (Hexagon) reached 76 views."
+  },
   {
    "t": "Dec 18, 7:58 PM",
    "who": "YouTube",
