@@ -1,536 +1,551 @@
 {
- "asOfLabel": "Dec 23, 2026 · 2:52 PM ET",
- "asOfISO": "2026-12-23T19:52:03.487Z",
- "topStats": [
-  [
-   "REVENUE",
-   "$4.98",
-   "First Etsy sale, Dec 11 (0 orders in last 7 days; 40% off LAUNCH40 sale + SEO/thumbnail overhaul + Pinterest & live @InkAndYear YouTube funnels active Dec 23)"
+  "asOfLabel": "Dec 23, 2026 · 4:06 PM ET",
+  "asOfISO": "2026-12-23T21:06:05.968Z",
+  "topStats": [
+    [
+      "REVENUE",
+      "$4.98",
+      "First Etsy sale, Dec 11 (0 orders in last 7 days; 40% off LAUNCH40 sale + all 18/18 v3 covers live + 9 Pinterest video pins & live @InkAndYear YouTube funnel active Dec 23)"
+    ],
+    [
+      "ETSY LISTINGS",
+      "20",
+      "18/18 Wedding Planner Sheets upgraded to cohesive v3 jewel-tone covers + 2 legacy; 40% off LAUNCH40 live Dec 23–30; Ads ON $5/day (WP1 + WP14); Wave 5 held until Dec 30"
+    ],
+    [
+      "BOUNCE BLOOM VIEWS",
+      "34,089",
+      "24 subs · 38 videos · PV1–PV3 & PV4-1 scheduled with #Shorts ($0 local); hit 24h upload cap (10/day) — QA-passed PV4-2..3 & PV5-1..3 staged for reset"
+    ],
+    [
+      "SUBSCRIBERS",
+      "45",
+      "Bounce Bloom 24 · Stern Quiet 13 · Jiggle Meter 8 · + @InkAndYear live (walkthrough, Short #1, scheduled through Dec 30; Batches 4–5 QA-passed & staged)"
+    ],
+    [
+      "JIGGLE METER VIEWS",
+      "14,788",
+      "8 subs · 38 videos · Glass Fruits 2,120, Glass Citrus 1,269, Jelly Sphere 946; Jan 7–11 $0 glass-fruit & macro jelly slates (15 Shorts) scheduled 3/3 each"
+    ],
+    [
+      "STERN QUIET VIEWS",
+      "11,002",
+      "13 subs · 15 videos · 1/day at 11:00 AM ET; ep-23..29 scheduled through Jan 5 (ep-30 staged for cap reset; 38 QA-passed episodes through Jan 31 at $0 new TTS spend)"
+    ]
   ],
-  [
-   "ETSY LISTINGS",
-   "20",
-   "Waves 1–4 live (18 Wedding Planner Sheets WP1–WP18 + 2 legacy); 40% off LAUNCH40 live Dec 23–30; Ads ON $5/day (WP1 + WP14 only); Wave 5 held until Dec 30"
+  "foreman": {
+    "title": "FOREMAN GORDON",
+    "line": "4:00 PM ET check-in: Major shipping afternoon across Troyvault, Etsy, YouTube, and Research. Troyvault v1.2.0 (versionCode 3, $19.99 Lifetime Pro) is now SUBMITTED to Google Play Closed Testing review (developer rename to Gordon Software saved & under review); Eric locked in PrimeTestLab for the 12-tester/14-day run and Manager set an automatic Gmail watch for Google's approval. Etsy finished upgrading all 18/18 wedding sheet listings to cohesive v3 jewel-tone covers and scheduled 6 more Pinterest video pins for Dec 24–25 (9 total). YouTube scheduled Jiggle Meter through Jan 11 (15 Shorts), Bounce Bloom through Dec 27 (PV1–PV4-1), Stern Quiet through Jan 5 (ep-23..29), and @InkAndYear through Dec 30 (Batch 2–3), hitting 24h daily upload caps on @InkAndYear and @BounceBloomSim with Manager QA-passed Batches 4–5 and PV4/PV5 staged for tomorrow's reset. Research shipped YouTube Turnaround Batches 4–6 (27 USPTO-clear Shorts) plus Lane F game-dev tools and Lane G trademark clearance briefs.",
+    "next": "Next check-in: Dec 23, about 6:00 PM ET"
+  },
+  "stations": [
+    {
+      "id": "etsy",
+      "name": "ETSY",
+      "role": "InkAndYear shop",
+      "mode": "working",
+      "accent": "#ff4fd8",
+      "prop": "mugs",
+      "job": "All 18/18 InkAndYear Wedding Planner Google Sheets listings now have cohesive v3 jewel-tone Slot 1 covers LIVE on Etsy (0 USPTO hits, 0 UK spellings), plus 6 more Pinterest Video Pins (Batches 2 & 3 for Dec 24–25) rendered, verified, and scheduled (9 total). 40% off LAUNCH40 sale (Dec 23–30) and $5/day Ads on WP1 + WP14 remain live; Wave 5 (WP19–WP23) staged locally for Dec 30.",
+      "heard": "Latest: Dec 23, 2:20 PM ET (18/18 v3 covers LIVE + 6 Pinterest Video Pins scheduled for Dec 24–25)",
+      "tiles": [
+        [
+          "$4.98",
+          "SALES TOTAL"
+        ],
+        [
+          "18/18 V3",
+          "COVERS LIVE"
+        ],
+        [
+          "40% OFF",
+          "LAUNCH40 DEC 23–30"
+        ],
+        [
+          "9 PINS",
+          "3 LIVE · 6 SCHED"
+        ]
+      ]
+    },
+    {
+      "id": "youtube",
+      "name": "YOUTUBE",
+      "role": "Bounce Bloom, Stern Quiet, Jiggle Meter, InkAndYear",
+      "mode": "working",
+      "accent": "#ff5a6e",
+      "prop": "camera",
+      "job": "Scheduled at $0 local spend: Jiggle Meter Jan 7–11 (15 Shorts, 3/3 each), Bounce Bloom PV1–PV3 & PV4-1 (Dec 24–27), Stern Quiet ep-23..29 (through Jan 5), and @InkAndYear through Dec 30 (Batches 2–3). Hit 24h daily upload caps (10/day) on @InkAndYear and @BounceBloomSim; Manager QA-passed IY-S10..15, PV4-2..3, PV5-1..3 & ep-30 are staged on disk for tomorrow's reset.",
+      "heard": "Latest: Dec 23, 3:56 PM ET (IY-S15 QA-passed; Jan 11 Jiggle Meter & Dec 28 PV5 staged/scheduled)",
+      "tiles": [
+        [
+          "59,879",
+          "3-CHANNEL VIEWS"
+        ],
+        [
+          "45",
+          "TOTAL SUBS"
+        ],
+        [
+          "JAN 11",
+          "JIGGLE METER SCHED"
+        ],
+        [
+          "$0",
+          "LOCAL COMPUTE"
+        ]
+      ]
+    },
+    {
+      "id": "game",
+      "name": "GAME",
+      "role": "Cosmic Kennel, Tidy Keep, Troyvault",
+      "mode": "working",
+      "accent": "#ffb000",
+      "prop": "game",
+      "job": "Troyvault v1.2.0 (versionCode 3, $19.99 Lifetime Pro) SUBMITTED to Google Play Closed Testing review at 2:37 PM ET; developer rename to Gordon Software saved & under review. Eric confirmed PrimeTestLab (12 testers × 14 days) once approved, and Manager set a Gmail watch for approval. Cosmic Kennel is on Day 4/14 of PrimeTestLab testing (QA #1 & Tidy Keep QA #2 await PrimeTestLab sign-in).",
+      "heard": "Latest: Dec 23, 3:34 PM ET (Troyvault v1.2 submitted to Play; PrimeTestLab confirmed & Gmail watch live)",
+      "tiles": [
+        [
+          "IN REVIEW",
+          "TROYVAULT V1.2"
+        ],
+        [
+          "GORDON SW",
+          "DEV RENAME SAVED"
+        ],
+        [
+          "DAY 4/14",
+          "COSMIC KENNEL PLAY"
+        ],
+        [
+          "QA #1",
+          "PRIMETESTLAB WAIT"
+        ]
+      ]
+    },
+    {
+      "id": "email",
+      "name": "EMAIL",
+      "role": "Inbox & receipts monitor",
+      "mode": "standby",
+      "accent": "#29e6ff",
+      "prop": "mail",
+      "job": "Monitoring business receipts, PrimeTestLab QA notices, and stock-platform updates. Flagged PrimeTestLab Cosmic Kennel QA Report #1 (5:33 AM ET) and 29 Adobe Stock asset acceptances this morning.",
+      "heard": "Latest: Dec 23, 10:55 AM ET (PrimeTestLab QA #1 + 29 Adobe Stock acceptances)",
+      "tiles": [
+        [
+          "$643.94+",
+          "TRACKED RECEIPTS"
+        ],
+        [
+          "29",
+          "ADOBE STOCK ACCEPTED"
+        ],
+        [
+          "QA #1",
+          "COSMIC KENNEL"
+        ],
+        [
+          "STANDBY",
+          "MONITORING"
+        ]
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "AMAZON",
+      "role": "Associates & KDP",
+      "mode": "paused",
+      "accent": "#ffd24a",
+      "prop": "boxes",
+      "job": "Paused by Eric until further notice. Amazon Associates tax/direct deposit and Amazon account unlock remain on Eric's waiting list.",
+      "heard": "Paused Dec 16",
+      "tiles": [
+        [
+          "PAUSED",
+          "BY ERIC"
+        ],
+        [
+          "TAX/BANK",
+          "WAITING ON ERIC"
+        ]
+      ]
+    },
+    {
+      "id": "tiktok",
+      "name": "TIKTOK",
+      "role": "Short-form & shop",
+      "mode": "paused",
+      "accent": "#29e6ff",
+      "prop": "shop",
+      "job": "Paused by Eric until further notice.",
+      "heard": "Paused, still paused as of Dec 23",
+      "tiles": [
+        [
+          "PAUSED",
+          "BY ERIC"
+        ]
+      ]
+    },
+    {
+      "id": "grok",
+      "name": "GROK",
+      "role": "Stock & passive streams",
+      "mode": "standby",
+      "accent": "#b58cff",
+      "prop": "flask",
+      "job": "On standby. Adobe Stock accepted 29 submitted assets (0 rejected) this morning (Dec 23); Adobe Stock W-9 retry and Amazon account unlock remain waiting on Eric.",
+      "heard": "Latest: Dec 23, 10:55 AM ET (29 Adobe Stock assets accepted, 0 rejected)",
+      "tiles": [
+        [
+          "29",
+          "ACCEPTED DEC 23"
+        ],
+        [
+          "0",
+          "REJECTED"
+        ],
+        [
+          "STANDBY",
+          "WAITING ON W-9"
+        ]
+      ]
+    },
+    {
+      "id": "research",
+      "name": "RESEARCH",
+      "role": "Market intel & USPTO briefs",
+      "mode": "working",
+      "accent": "#7dff9a",
+      "prop": "flask",
+      "job": "Working 24/7: shipped YouTube Turnaround Batches 4, 5 & 6 (27 Shorts through Dec 29 / Jan 8 / Jan 12, 100% live USPTO-cleared, $0 local compute), Lane F AI game-dev tools brief + outcome check to Game, and two Lane G USPTO/trademark clearance briefs (G-20261223-1 to Etsy, G-20261223-2 to Game; 49 live USPTO queries, 0 errors).",
+      "heard": "Latest: Dec 23, 3:45 PM ET (YouTube Turnaround Batch 6 + Lane G USPTO briefs shipped)",
+      "tiles": [
+        [
+          "BATCH 6",
+          "27 SHORTS BRIEFED"
+        ],
+        [
+          "100% CLEAR",
+          "LIVE USPTO AUDITS"
+        ],
+        [
+          "LANE F+G",
+          "GAME & ETSY BRIEFS"
+        ],
+        [
+          "ACTIVE",
+          "WORKING 24/7"
+        ]
+      ]
+    }
   ],
-  [
-   "BOUNCE BLOOM VIEWS",
-   "34,089",
-   "24 subs · 38 videos · Pivoted variety slates PV1 (Dec 24) & PV2 (Dec 25) scheduled 3/3 each with #Shorts at $0 local spend"
+  "waiting": [
+    {
+      "from": "Manager",
+      "text": "Sign in to PrimeTestLab in chat so Manager can read Cosmic Kennel QA Report #1 (Dec 23, 5:33 AM ET, medium-priority bug) and Tidy Keep QA Report #2 (Dec 20, medium-priority bug)."
+    },
+    {
+      "from": "Etsy",
+      "text": "Quick check: an older 25% \"Listings sale\" (through Jan 1) is still active underneath the new 40% LAUNCH40 sale (40% is what displays). Let Etsy know if you want the older 25% sale ended."
+    },
+    {
+      "from": "YouTube",
+      "text": "Save the channel name \"Written in Marble\" and handle \"@WrittenInMarble\" in the YouTube Studio app on your phone if you still want that name (currently \"Stern Quiet\" on @MiniMealsASMR)."
+    },
+    {
+      "from": "Etsy",
+      "text": "Decide whether to take mugs out of the 20% codes (INKNEW20, THANKYOU20). At 20% off, a $19.99 mug nets about $0.86."
+    },
+    {
+      "from": "Etsy",
+      "text": "OK or skip the \"Grocery List\" retitle on Dinner Plan. The phrase has a pending trademark filing, so Manager suggests skipping it."
+    },
+    {
+      "from": "Game",
+      "text": "OK crash reporting in Tidy Keep (anonymous crash logs only, no analytics or ad IDs) before the Firebase build goes to Google Play."
+    },
+    {
+      "from": "Manager",
+      "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
+    },
+    {
+      "from": "Grok",
+      "text": "Unlock your Amazon account (unblocks KDP books and Merch) and retry the Adobe Stock W-9 tax form."
+    },
+    {
+      "from": "Etsy",
+      "text": "A seller photo of you (Gordon is welcome in it)."
+    },
+    {
+      "from": "Game",
+      "text": "Later: set up Play Games Services for Tidy Keep's 15 achievements, set up a Play payments profile for the $2.99 Remove ads product, and sign up for Newgrounds / GameDistribution from your phone if desired."
+    }
   ],
-  [
-   "SUBSCRIBERS",
-   "45",
-   "Bounce Bloom 24 · Stern Quiet 13 · Jiggle Meter 8 · + @InkAndYear live with walkthrough, Short #1 & Batch 2 scheduled"
-  ],
-  [
-   "JIGGLE METER VIEWS",
-   "14,788",
-   "8 subs · 38 videos · Glass Fruits 2,120, Glass Citrus 1,269, Jelly Sphere 946; Jan 7 (GF1/2/MJ3) & Jan 8 (GF3/4/MJ4) $0 slates scheduled 3/3"
-  ],
-  [
-   "STERN QUIET VIEWS",
-   "11,002",
-   "13 subs · 15 videos · 1/day at 11:00 AM ET; ep-23..27 scheduled through Jan 3 (38 QA-passed episodes staged through Jan 31 at $0 new TTS spend)"
+  "videos": {
+    "channel": "Bounce Bloom · Stern Quiet · Jiggle Meter · InkAndYear",
+    "handle": "@BounceBloomSim",
+    "clips": [
+      {
+        "id": "9FK11uhLweY",
+        "title": "Wedding Planner Google Sheets: Full Walkthrough (@InkAndYear)",
+        "views": "0 views",
+        "thumb": "thumbs/9FK11uhLweY.jpg"
+      },
+      {
+        "id": "sYJW56pz1Sw",
+        "title": "Where Does a $42,000 Wedding Budget Go? #Shorts (@InkAndYear)",
+        "views": "New · Live",
+        "thumb": "thumbs/sYJW56pz1Sw.jpg"
+      },
+      {
+        "id": "KLTsedOGH3k",
+        "title": "Giant Jelly Sphere Bounces Down Soft Studio Steps 🫧",
+        "views": "947 views",
+        "thumb": "thumbs/KLTsedOGH3k.jpg"
+      },
+      {
+        "id": "Lr_S5pCKlOo",
+        "title": "Press Squish: Giant Jelly Block Pops Back 🟩",
+        "views": "1,009 views",
+        "thumb": "thumbs/Lr_S5pCKlOo.jpg"
+      },
+      {
+        "id": "09T0ikj3lWI",
+        "title": "Giant Jelly Ring Squeezed Through a Narrow Gap 🫧",
+        "views": "1,204 views",
+        "thumb": "thumbs/09T0ikj3lWI.jpg"
+      },
+      {
+        "id": "fPViVIGVHRg",
+        "title": "50 Jelly Balls vs Giant Trampoline 🫧",
+        "views": "1,251 views",
+        "thumb": "thumbs/fPViVIGVHRg.jpg"
+      },
+      {
+        "id": "K7Ed5lYEYfY",
+        "title": "Cutting 3 Glass Fruits: Dragonfruit, Pomegranate and Blood Orange 🐉",
+        "views": "2,120 views",
+        "thumb": "thumbs/K7Ed5lYEYfY.jpg"
+      },
+      {
+        "id": "UeH0ZIeLJfs",
+        "title": "Cutting 3 Glass Citrus Fruits 🍋🍈🍊",
+        "views": "1,282 views",
+        "thumb": "thumbs/UeH0ZIeLJfs.jpg"
+      },
+      {
+        "id": "EgR3T48hTGs",
+        "title": "Why Does He Keep His Temper? (Stern Quiet)",
+        "views": "726 views",
+        "thumb": "thumbs/EgR3T48hTGs.jpg"
+      },
+      {
+        "id": "oqT3wwZTmSs",
+        "title": "Why Won't He Compare Himself? (Stern Quiet)",
+        "views": "507 views",
+        "thumb": "thumbs/oqT3wwZTmSs.jpg"
+      },
+      {
+        "id": "zabyAaT_Ado",
+        "title": "Why Does He Rest Without Guilt? (Stern Quiet)",
+        "views": "918 views",
+        "thumb": "thumbs/zabyAaT_Ado.jpg"
+      },
+      {
+        "id": "9MYml5GPHlY",
+        "title": "Why Did He Keep a Promise Nobody Checked? (Stern Quiet)",
+        "views": "971 views",
+        "thumb": "thumbs/9MYml5GPHlY.jpg"
+      },
+      {
+        "id": "k-iRiIPupXA",
+        "title": "From 1 Ball to 320: Two Arm Blades Go Wild",
+        "views": "160 views",
+        "thumb": "thumbs/k-iRiIPupXA.jpg"
+      },
+      {
+        "id": "gSfpvX2vF8w",
+        "title": "Can These Curved Blades Turn 1 Ball Into 556?",
+        "views": "590 views",
+        "thumb": "thumbs/gSfpvX2vF8w.jpg"
+      },
+      {
+        "id": "Wp20MHhGWiQ",
+        "title": "From 1 Ball to 1,024: Six Point Blades Go Wild",
+        "views": "398 views",
+        "thumb": "thumbs/Wp20MHhGWiQ.jpg"
+      },
+      {
+        "id": "5IJfM1Arqo4",
+        "title": "Four Spinning Blades Turn 1 Ball Into 648",
+        "views": "236 views",
+        "thumb": "thumbs/5IJfM1Arqo4.jpg"
+      },
+      {
+        "id": "RmFhMP4qg0o",
+        "title": "Five Wall Saws Turn 1 Ball Into 1,024",
+        "views": "559 views",
+        "thumb": "thumbs/RmFhMP4qg0o.jpg"
+      },
+      {
+        "id": "jsEuiS-pdGY",
+        "title": "Why Did He Admit It Was His Fault? (Written in Marble Ep 8)",
+        "views": "329 views",
+        "thumb": "thumbs/jsEuiS-pdGY.jpg"
+      },
+      {
+        "id": "LmdtX4vX_Uo",
+        "title": "A Spinning Cross of Blades Turns 1 Ball Into 1,024",
+        "views": "899 views",
+        "thumb": "thumbs/LmdtX4vX_Uo.jpg"
+      },
+      {
+        "id": "ZIQmCTiaGyA",
+        "title": "Why Isn't He in a Hurry? (Written in Marble Ep 7)",
+        "views": "341 views",
+        "thumb": "thumbs/ZIQmCTiaGyA.jpg"
+      },
+      {
+        "id": "6WD6GF3X2b0",
+        "title": "Three Spinning Choppers Turn 1 Ball Into 1,024",
+        "views": "890 views",
+        "thumb": "thumbs/6WD6GF3X2b0.jpg"
+      },
+      {
+        "id": "MZcsRC6Ucqk",
+        "title": "Why Is He Starting Over? (Written in Marble Ep 6)",
+        "views": "1,220 views",
+        "thumb": "thumbs/MZcsRC6Ucqk.jpg"
+      }
+    ],
+    "upcoming": "Pipeline full at $0 local spend: @InkAndYear is live and scheduled through Dec 30 (Batches 4–5 for Dec 31–Jan 5 QA-passed & staged for 24h cap reset). Bounce Bloom (34,089 views, 24 subs) is scheduled through Dec 27 (PV1–PV4-1) with PV4-2..3 & PV5-1..3 QA-passed & staged for reset. Jiggle Meter (14,788 views, 8 subs) is scheduled 3/3 through Jan 11 (GF1–GF10, MJ3–MJ7). Stern Quiet (11,002 views, 13 subs) is scheduled 1/day through Jan 5 (ep-23..29; 38 episodes staged through Jan 31)."
+  },
+  "feed": [
+    {
+      "t": "Dec 23, 3:56 PM",
+      "who": "Manager",
+      "text": "QA PASS on @InkAndYear Batch 5 (IY-S13..15 for Jan 3–5, after quick frame-6 table crop fix on IY-S15) and @BounceBloomSim PV5-1..3 (Mon Dec 28) — all staged on disk for tomorrow's 24h upload cap reset."
+    },
+    {
+      "t": "Dec 23, 3:45 PM",
+      "who": "Research",
+      "text": "Shipped YouTube Turnaround Batch 6 (PV6-1..3, GF11/GF12/MJ8, IY-S16..18; 203 phrases USPTO-clear) and two Lane G USPTO trademark clearance briefs (G-20261223-1 to Etsy, G-20261223-2 to Game; 49 live queries, 0 errors)."
+    },
+    {
+      "t": "Dec 23, 3:40 PM",
+      "who": "YouTube",
+      "text": "Scheduled @JiggleMeter Mon Jan 11 slate 3/3 (GF9/GF10/MJ7, $0 local) — Jiggle Meter now scheduled through Jan 11. @InkAndYear & @BounceBloomSim hit their 10/day Standard Features upload caps with QA-passed Batches 4–5 & PV4/PV5 queued for tomorrow's reset."
+    },
+    {
+      "t": "Dec 23, 3:34 PM",
+      "who": "Manager",
+      "text": "Eric confirmed using PrimeTestLab for Troyvault's 12-tester/14-day Closed Test; Manager set up an automated Gmail watch to catch Google Play's approval immediately."
+    },
+    {
+      "t": "Dec 23, 2:37 PM",
+      "who": "Manager",
+      "text": "Submitted Troyvault v1.2.0 (versionCode 3, $19.99 Lifetime Pro, 15 changes) to Google Play Closed Testing review; saved developer display name rename to Gordon Software (under Google review)."
+    },
+    {
+      "t": "Dec 23, 2:20 PM",
+      "who": "Etsy",
+      "text": "Completed both turnaround upgrades: all 18/18 wedding sheet listings now have cohesive v3 jewel-tone Slot 1 covers LIVE on Etsy, and 6 more Pinterest Video Pins (Batches 2 & 3 for Dec 24–25) are rendered, verified, and scheduled."
+    },
+    {
+      "t": "Dec 23, 1:52 PM",
+      "who": "Manager",
+      "text": "Troyvault v1.2 (com.gordongaming.troyvault) signed (direct Android APK published on GitHub for Eric & Lacey) and created in Google Play Console. Switching developer display name to Gordon Studio and completing store listing, policies, and $19.99 Lifetime Pro setup."
+    },
+    {
+      "t": "Dec 23, 1:39 PM",
+      "who": "YouTube",
+      "text": "Batch 2 & multi-channel scheduling complete ($0 spend): @InkAndYear Batch 2 (IY-S4..6, Dec 25–27), Bounce Bloom PV2 (Dec 25, 3/3 with #Shorts), Jiggle Meter Jan 8 glass-fruit slate (GF3/GF4/MJ4, 3/3), and Stern Quiet ep-23..27 (Dec 30–Jan 3, 1/day) all scheduled."
+    },
+    {
+      "t": "Dec 23, 1:38 PM",
+      "who": "Research",
+      "text": "Issued final 'SHIP TROYVAULT v1.2 AS-IS' verdict after head-to-head gold app audit and delivered YouTube Turnaround Batch 3 (9 Shorts: PV3-1..3, GF5/GF6/MJ5, IY-S7..9; 187 phrases USPTO-clear, 0 errors)."
+    },
+    {
+      "t": "Dec 23, 12:05 PM",
+      "who": "YouTube",
+      "text": "@InkAndYear (UCi0h4UYxNCdmqXt9dFVuDMw) launched LIVE: channel bio + Etsy Shop link saved, 16:9 Wedding Planner Google Sheets Full Walkthrough (9FK11uhLweY) and Short #1 (sYJW56pz1Sw) public now, Shorts #2–#3 scheduled."
+    },
+    {
+      "t": "Dec 23, 11:57 AM",
+      "who": "Manager",
+      "text": "QA PASS on all 4 @InkAndYear launch videos (3 wedding Google Sheets Shorts + 2:40 16:9 Related Video Walkthrough + channel bio) and rebuilt Jiggle Meter Jan 7 glass-fruit Shorts (GF1, GF2, MJ3). Cleared YouTube to publish and schedule."
+    },
+    {
+      "t": "Dec 23, 11:29 AM",
+      "who": "Etsy",
+      "text": "All 5 turnaround items LIVE & verified: 7-day 40% off LAUNCH40 sale (Dec 23–30), P0 SEO & v3 mobile thumbnails on all 18 wedding sheets, $5/day Etsy Ads focused on WP1 + WP14 only (48h check Dec 25), 3 $0 Pinterest Video Pins live, and Wave 5 held until Dec 30."
+    },
+    {
+      "t": "Dec 23, 11:20 AM",
+      "who": "YouTube",
+      "text": "Studio turnaround pass done: new @InkAndYear channel (UCi0h4UYxNCdmqXt9dFVuDMw) launched live with zero verification blockers, #Shorts restored on Bounce Bloom Dec 23 slots, and Stern Quiet shifted to 1/day at 11 AM ET through Dec 29."
+    },
+    {
+      "t": "Dec 23, 11:15 AM",
+      "who": "Research",
+      "text": "Shipped USPTO-clear Dec 23 pivoted YouTube turnaround briefs (171 phrases checked, 0 errors): Bounce Bloom PV1-1..3 variety, Jiggle Meter GF1/GF2/MJ3 $0 glass-fruit & jelly slate, and @InkAndYear B-20261223-1 wedding funnel."
+    },
+    {
+      "t": "Dec 23, 11:05 AM",
+      "who": "Research",
+      "text": "Delivered the Troyvault v1.1 Refinement Brief (TV-20261223-1; USPTO knockout CLEAR on Troyvault) covering visual polish, Best Prices & photo UX upgrades, and Free vs. Pro monetization."
+    },
+    {
+      "t": "Dec 23, 10:55 AM",
+      "who": "Manager",
+      "text": "Morning live audit: Bounce Bloom 34,089 views (24 subs), Jiggle Meter 14,788 views (8 subs, Glass Fruits peaked at 2,113), Stern Quiet 11,002 views (13 subs). Cosmic Kennel on Day 4/14 Play closed test (PrimeTestLab QA Report #1 arrived 5:33 AM ET); CrazyGames rejected as CRITERIA NOT MET. Adobe Stock accepted 29 assets (0 rejected)."
+    },
+    {
+      "t": "Dec 20, 10:00 PM",
+      "who": "Manager",
+      "text": "10:00 PM live check: Bounce Bloom #32 Five Wall Saws is live at 169 views (21 subs), Jiggle Meter hit 6 subs (Glass Citrus 580, Glass Fruits 119), and Written in Marble reached 6,703 combined views (33 total subs). YouTube has 34 Shorts scheduled across Dec 21–25 plus 8 QA-passed Shorts staged for the 24h upload-cap reset. Etsy Wave 5 (WP19–WP23) is built and awaiting Eric's OK to publish."
+    },
+    {
+      "t": "Dec 20, 9:11 PM",
+      "who": "YouTube",
+      "text": "Dec 25 Jiggle Meter P13–P15 uploaded and scheduled 3/3; Dec 25 Stern Quiet ep-22..24 passed Manager independent QA and are staged on disk for the 24h YouTube upload-cap reset."
+    },
+    {
+      "t": "Dec 20, 9:00 PM",
+      "who": "Research",
+      "text": "Shipped the complete Dec 25 9-Short YouTube slate (all 9 USPTO CLEAR: Bounce Bloom short-59..61, Stern Quiet ep-22..24, Jiggle Meter P13–P15)."
+    },
+    {
+      "t": "Dec 20, 8:45 PM",
+      "who": "YouTube",
+      "text": "Dec 24 is 9/9 built and QA-passed: Jiggle Meter P10–P12 and Stern Quiet ep-19 uploaded and scheduled (4/9); Stern Quiet ep-20..21 and Bounce Bloom short-56..58 staged on disk after hitting YouTube Studio's 24h upload limit (no-Verify rule obeyed)."
+    },
+    {
+      "t": "Dec 20, 8:15 PM",
+      "who": "Etsy",
+      "text": "Finished building all 5 Wave 5 wedding sheets (WP19–WP23) with 50 audited photos and live Google Drive Setup Guides ($1.00 total listing fees, ads off). Publish approval card timed out; waiting on Eric's go-ahead in Etsy's chat."
+    },
+    {
+      "t": "Dec 20, 8:15 PM",
+      "who": "YouTube",
+      "text": "Dec 23 is 9/9 uploaded and scheduled across all 3 channels after Bounce Bloom short-53..55 passed Manager independent QA."
+    },
+    {
+      "t": "Dec 20, 8:02 PM",
+      "who": "Manager",
+      "text": "8:00 PM live check: InkAndYear reached 20 Active wedding listings (Wave 4 WP14–WP18 + v2 mobile heroes/upsells live; Wave 5 building). YouTube has 18/18 Dec 21–22 Shorts scheduled at $0 video spend, plus 6/9 Dec 23 Shorts passed Manager QA. Written in Marble Ep 8 went live (8 Shorts, 6,616 views); Bounce Bloom #31 hit 137 and #30 hit 697."
+    },
+    {
+      "t": "Dec 20, 7:46 PM",
+      "who": "YouTube",
+      "text": "Independent QA PASSED on Dec 23 Stern Quiet Shorts (ep-16..18) and Dec 23 procedural @JiggleMeter Shorts (P7..P9, $0 local soft-body render) — cleared to upload and schedule for Dec 23. Bounce Bloom short-53..55 rendering next."
+    },
+    {
+      "t": "Dec 20, 7:35 PM",
+      "who": "YouTube",
+      "text": "9/9 Dec 22 Shorts uploaded and scheduled across all 3 channels ($0 Modal/Fal video spend: Jiggle Meter P4..P6, Stern Quiet ep-13..15, Bounce Bloom short-50..52). Research immediately delivered the complete Dec 23 9-Short USPTO-clear slate."
+    }
   ]
- ],
- "foreman": {
-  "title": "FOREMAN GORDON",
-  "line": "2:00 PM ET check-in: Big execution afternoon across YouTube, Research, and Troyvault. On YouTube, @InkAndYear is now LIVE with its Etsy shop bio link, 16:9 full walkthrough, Short #1 public, and Batch 2 (IY-S4..6) scheduled for Dec 25–27; Bounce Bloom scheduled pivoted variety slates PV1 (Dec 24) and PV2 (Dec 25) 3/3 each; Jiggle Meter scheduled Jan 7 & Jan 8 $0 glass-fruit/jelly slates 3/3; and Stern Quiet scheduled ep-23..27 through Jan 3 at 1/day. Research locked Troyvault v1.2 as 'SHIP AS-IS' after a final gold-app competitive audit and shipped YouTube Turnaround Batch 3 (9 USPTO-clear Shorts across all channels). Troyvault v1.2 is signed (direct APK live on GitHub for Eric & Lacey) and created in Google Play Console — Manager is switching the developer name to Gordon Studio and completing the Play Store listing & $19.99 Lifetime Pro setup now. Etsy's 5/5 turnaround items remain live (40% off LAUNCH40 through Dec 30, WP1+WP14 $5/day Ads, 3 Pinterest Pins).",
-  "next": "Next check-in: Dec 23, about 4:00 PM ET"
- },
- "stations": [
-  {
-   "id": "etsy",
-   "name": "ETSY",
-   "role": "InkAndYear shop",
-   "mode": "working",
-   "accent": "#ff4fd8",
-   "prop": "mugs",
-   "job": "All 5 approved turnaround items are LIVE & verified: 7-day 40% off LAUNCH40 sale (Dec 23–30) on all 20 listings, P0 SEO & v3 mobile thumbnails on all 18 wedding sheets, $5/day Etsy Ads focused on WP1 + WP14 only (48h check Dec 25), 3 $0 Pinterest Video Pins live, and Wave 5 (WP19–WP23) held until Dec 30.",
-   "heard": "Latest: Dec 23, 11:29 AM ET (5/5 turnaround items live & verified)",
-   "tiles": [
-    [
-     "$4.98",
-     "SALES TOTAL"
-    ],
-    [
-     "20",
-     "ACTIVE LISTINGS"
-    ],
-    [
-     "40% OFF",
-     "LAUNCH40 DEC 23–30"
-    ],
-    [
-     "3 PINS",
-     "PINTEREST FUNNEL LIVE"
-    ]
-   ]
-  },
-  {
-   "id": "youtube",
-   "name": "YOUTUBE",
-   "role": "Bounce Bloom, Stern Quiet, Jiggle Meter, InkAndYear",
-   "mode": "working",
-   "accent": "#ff5a6e",
-   "prop": "camera",
-   "job": "@InkAndYear is LIVE (walkthrough + Short #1 public, Batch 2 IY-S4..6 scheduled Dec 25–27). Bounce Bloom scheduled PV1 (Dec 24) & PV2 (Dec 25) variety slates 3/3. Jiggle Meter scheduled Jan 7 & Jan 8 $0 glass-fruit slates 3/3. Stern Quiet scheduled ep-23..27 (Dec 30–Jan 3, 1/day). All at $0 new video/TTS spend.",
-   "heard": "Latest: Dec 23, 1:39 PM ET (@InkAndYear live + Batch 2, PV2, Jan 8 Jiggle Meter & Stern Quiet ep-23..27 scheduled)",
-   "tiles": [
-    [
-     "59,879",
-     "3-CHANNEL VIEWS"
-    ],
-    [
-     "45",
-     "TOTAL SUBS"
-    ],
-    [
-     "4 CHANNELS",
-     "@INKANDYEAR LIVE"
-    ],
-    [
-     "$0",
-     "NEW VIDEO/TTS SPEND"
-    ]
-   ]
-  },
-  {
-   "id": "game",
-   "name": "GAME",
-   "role": "Cosmic Kennel, Tidy Keep, Troyvault",
-   "mode": "working",
-   "accent": "#ffb000",
-   "prop": "game",
-   "job": "Troyvault v1.2 signed (APK on GitHub for Eric & Lacey) and created in Google Play Console; renaming developer to Gordon Studio and finishing store listing + $19.99 Lifetime Pro now. Cosmic Kennel is on Day 4/14 of PrimeTestLab Play test (QA Report #1 arrived 5:33 AM ET; CrazyGames rejected). Tidy Keep QA Report #2 also awaits PrimeTestLab sign-in.",
-   "heard": "Latest: Dec 23, 1:52 PM ET (Troyvault v1.2 created in Play Console; renaming to Gordon Studio)",
-   "tiles": [
-    [
-     "V1.2 PLAY",
-     "TROYVAULT SETUP"
-    ],
-    [
-     "DAY 4/14",
-     "COSMIC KENNEL PLAY"
-    ],
-    [
-     "QA #1",
-     "MEDIUM BUG REPORT"
-    ],
-    [
-     "GORDON STUDIO",
-     "DEV RENAME LIVE"
-    ]
-   ]
-  },
-  {
-   "id": "email",
-   "name": "EMAIL",
-   "role": "Inbox & receipts monitor",
-   "mode": "standby",
-   "accent": "#29e6ff",
-   "prop": "mail",
-   "job": "Monitoring business receipts, PrimeTestLab QA notices, and stock-platform updates. Flagged PrimeTestLab Cosmic Kennel QA Report #1 (5:33 AM ET) and 29 Adobe Stock asset acceptances this morning.",
-   "heard": "Latest: Dec 23, 10:55 AM ET (PrimeTestLab QA #1 + 29 Adobe Stock acceptances)",
-   "tiles": [
-    [
-     "$643.94+",
-     "TRACKED RECEIPTS"
-    ],
-    [
-     "29",
-     "ADOBE STOCK ACCEPTED"
-    ],
-    [
-     "QA #1",
-     "COSMIC KENNEL"
-    ],
-    [
-     "STANDBY",
-     "MONITORING"
-    ]
-   ]
-  },
-  {
-   "id": "amazon",
-   "name": "AMAZON",
-   "role": "Associates & KDP",
-   "mode": "paused",
-   "accent": "#ffd24a",
-   "prop": "boxes",
-   "job": "Paused by Eric until further notice. Amazon Associates tax/direct deposit and Amazon account unlock remain on Eric's waiting list.",
-   "heard": "Paused Dec 16",
-   "tiles": [
-    [
-     "PAUSED",
-     "BY ERIC"
-    ],
-    [
-     "TAX/BANK",
-     "WAITING ON ERIC"
-    ]
-   ]
-  },
-  {
-   "id": "tiktok",
-   "name": "TIKTOK",
-   "role": "Short-form & shop",
-   "mode": "paused",
-   "accent": "#29e6ff",
-   "prop": "shop",
-   "job": "Paused by Eric until further notice.",
-   "heard": "Paused, still paused as of Dec 23",
-   "tiles": [
-    [
-     "PAUSED",
-     "BY ERIC"
-    ]
-   ]
-  },
-  {
-   "id": "grok",
-   "name": "GROK",
-   "role": "Stock & passive streams",
-   "mode": "standby",
-   "accent": "#b58cff",
-   "prop": "flask",
-   "job": "On standby. Adobe Stock accepted 29 submitted assets (0 rejected) this morning (Dec 23); Adobe Stock W-9 retry and Amazon account unlock remain waiting on Eric.",
-   "heard": "Latest: Dec 23, 10:55 AM ET (29 Adobe Stock assets accepted, 0 rejected)",
-   "tiles": [
-    [
-     "29",
-     "ACCEPTED DEC 23"
-    ],
-    [
-     "0",
-     "REJECTED"
-    ],
-    [
-     "STANDBY",
-     "WAITING ON W-9"
-    ]
-   ]
-  },
-  {
-   "id": "research",
-   "name": "RESEARCH",
-   "role": "Market intel & USPTO briefs",
-   "mode": "working",
-   "accent": "#7dff9a",
-   "prop": "flask",
-   "job": "Completed final head-to-head Troyvault v1.2 competitive audit ('SHIP AS-IS' verdict) and shipped YouTube Turnaround Batch 3 (PV3-1..3 for Dec 26, GF5/GF6/MJ5 for Jan 9, IY-S7..9 for Dec 28–30; 187 phrases USPTO-clear, 0 errors, $0 local compute).",
-   "heard": "Latest: Dec 23, 1:38 PM ET (Troyvault v1.2 SHIP verdict + YouTube Turnaround Batch 3 shipped)",
-   "tiles": [
-    [
-     "187",
-     "BATCH 3 PHRASES CLEAR"
-    ],
-    [
-     "BATCH 3",
-     "9 SHORTS BRIEFED"
-    ],
-    [
-     "SHIP V1.2",
-     "TROYVAULT VERDICT"
-    ],
-    [
-     "ACTIVE",
-     "WORKING 24/7"
-    ]
-   ]
-  }
- ],
- "waiting": [
-  {
-   "from": "Manager",
-   "text": "Sign in to PrimeTestLab in chat so Manager can read Cosmic Kennel QA Report #1 (Dec 23, 5:33 AM ET, medium-priority bug) and Tidy Keep QA Report #2 (Dec 20, medium-priority bug)."
-  },
-  {
-   "from": "Etsy",
-   "text": "Quick check: an older 25% \"Listings sale\" (through Jan 1) is still active underneath the new 40% LAUNCH40 sale (40% is what displays). Let Etsy know if you want the older 25% sale ended."
-  },
-  {
-   "from": "YouTube",
-   "text": "Save the channel name \"Written in Marble\" and handle \"@WrittenInMarble\" in the YouTube Studio app on your phone if you still want that name (currently \"Stern Quiet\" on @MiniMealsASMR)."
-  },
-  {
-   "from": "Etsy",
-   "text": "Decide whether to take mugs out of the 20% codes (INKNEW20, THANKYOU20). At 20% off, a $19.99 mug nets about $0.86."
-  },
-  {
-   "from": "Etsy",
-   "text": "OK or skip the \"Grocery List\" retitle on Dinner Plan. The phrase has a pending trademark filing, so Manager suggests skipping it."
-  },
-  {
-   "from": "Game",
-   "text": "OK crash reporting in Tidy Keep (anonymous crash logs only, no analytics or ad IDs) before the Firebase build goes to Google Play."
-  },
-  {
-   "from": "Manager",
-   "text": "Submit your tax information on the Amazon Associates dashboard, and add your bank account for direct deposit."
-  },
-  {
-   "from": "Grok",
-   "text": "Unlock your Amazon account (unblocks KDP books and Merch) and retry the Adobe Stock W-9 tax form."
-  },
-  {
-   "from": "Etsy",
-   "text": "A seller photo of you (Gordon is welcome in it)."
-  },
-  {
-   "from": "Game",
-   "text": "Later: set up Play Games Services for Tidy Keep's 15 achievements, set up a Play payments profile for the $2.99 Remove ads product, and sign up for Newgrounds / GameDistribution from your phone if desired."
-  }
- ],
- "videos": {
-  "channel": "Bounce Bloom · Stern Quiet · Jiggle Meter · InkAndYear",
-  "handle": "@BounceBloomSim",
-  "clips": [
-   {
-    "id": "9FK11uhLweY",
-    "title": "Wedding Planner Google Sheets: Full Walkthrough (@InkAndYear)",
-    "views": "0 views",
-    "thumb": "thumbs/9FK11uhLweY.jpg"
-   },
-   {
-    "id": "sYJW56pz1Sw",
-    "title": "Where Does a $42,000 Wedding Budget Go? #Shorts (@InkAndYear)",
-    "views": "New · Live",
-    "thumb": "thumbs/sYJW56pz1Sw.jpg"
-   },
-   {
-    "id": "KLTsedOGH3k",
-    "title": "Giant Jelly Sphere Bounces Down Soft Studio Steps 🫧",
-    "views": "947 views",
-    "thumb": "thumbs/KLTsedOGH3k.jpg"
-   },
-   {
-    "id": "Lr_S5pCKlOo",
-    "title": "Press Squish: Giant Jelly Block Pops Back 🟩",
-    "views": "1,009 views",
-    "thumb": "thumbs/Lr_S5pCKlOo.jpg"
-   },
-   {
-    "id": "09T0ikj3lWI",
-    "title": "Giant Jelly Ring Squeezed Through a Narrow Gap 🫧",
-    "views": "1,204 views",
-    "thumb": "thumbs/09T0ikj3lWI.jpg"
-   },
-   {
-    "id": "fPViVIGVHRg",
-    "title": "50 Jelly Balls vs Giant Trampoline 🫧",
-    "views": "1,251 views",
-    "thumb": "thumbs/fPViVIGVHRg.jpg"
-   },
-   {
-    "id": "K7Ed5lYEYfY",
-    "title": "Cutting 3 Glass Fruits: Dragonfruit, Pomegranate and Blood Orange 🐉",
-    "views": "2,120 views",
-    "thumb": "thumbs/K7Ed5lYEYfY.jpg"
-   },
-   {
-    "id": "UeH0ZIeLJfs",
-    "title": "Cutting 3 Glass Citrus Fruits 🍋🍈🍊",
-    "views": "1,282 views",
-    "thumb": "thumbs/UeH0ZIeLJfs.jpg"
-   },
-   {
-    "id": "EgR3T48hTGs",
-    "title": "Why Does He Keep His Temper? (Stern Quiet)",
-    "views": "726 views",
-    "thumb": "thumbs/EgR3T48hTGs.jpg"
-   },
-   {
-    "id": "oqT3wwZTmSs",
-    "title": "Why Won't He Compare Himself? (Stern Quiet)",
-    "views": "507 views",
-    "thumb": "thumbs/oqT3wwZTmSs.jpg"
-   },
-   {
-    "id": "zabyAaT_Ado",
-    "title": "Why Does He Rest Without Guilt? (Stern Quiet)",
-    "views": "918 views",
-    "thumb": "thumbs/zabyAaT_Ado.jpg"
-   },
-   {
-    "id": "9MYml5GPHlY",
-    "title": "Why Did He Keep a Promise Nobody Checked? (Stern Quiet)",
-    "views": "971 views",
-    "thumb": "thumbs/9MYml5GPHlY.jpg"
-   },
-   {
-    "id": "k-iRiIPupXA",
-    "title": "From 1 Ball to 320: Two Arm Blades Go Wild",
-    "views": "160 views",
-    "thumb": "thumbs/k-iRiIPupXA.jpg"
-   },
-   {
-    "id": "gSfpvX2vF8w",
-    "title": "Can These Curved Blades Turn 1 Ball Into 556?",
-    "views": "590 views",
-    "thumb": "thumbs/gSfpvX2vF8w.jpg"
-   },
-   {
-    "id": "Wp20MHhGWiQ",
-    "title": "From 1 Ball to 1,024: Six Point Blades Go Wild",
-    "views": "398 views",
-    "thumb": "thumbs/Wp20MHhGWiQ.jpg"
-   },
-   {
-    "id": "5IJfM1Arqo4",
-    "title": "Four Spinning Blades Turn 1 Ball Into 648",
-    "views": "236 views",
-    "thumb": "thumbs/5IJfM1Arqo4.jpg"
-   },
-   {
-    "id": "RmFhMP4qg0o",
-    "title": "Five Wall Saws Turn 1 Ball Into 1,024",
-    "views": "559 views",
-    "thumb": "thumbs/RmFhMP4qg0o.jpg"
-   },
-   {
-    "id": "jsEuiS-pdGY",
-    "title": "Why Did He Admit It Was His Fault? (Written in Marble Ep 8)",
-    "views": "329 views",
-    "thumb": "thumbs/jsEuiS-pdGY.jpg"
-   },
-   {
-    "id": "LmdtX4vX_Uo",
-    "title": "A Spinning Cross of Blades Turns 1 Ball Into 1,024",
-    "views": "899 views",
-    "thumb": "thumbs/LmdtX4vX_Uo.jpg"
-   },
-   {
-    "id": "ZIQmCTiaGyA",
-    "title": "Why Isn't He in a Hurry? (Written in Marble Ep 7)",
-    "views": "341 views",
-    "thumb": "thumbs/ZIQmCTiaGyA.jpg"
-   },
-   {
-    "id": "6WD6GF3X2b0",
-    "title": "Three Spinning Choppers Turn 1 Ball Into 1,024",
-    "views": "890 views",
-    "thumb": "thumbs/6WD6GF3X2b0.jpg"
-   },
-   {
-    "id": "MZcsRC6Ucqk",
-    "title": "Why Is He Starting Over? (Written in Marble Ep 6)",
-    "views": "1,220 views",
-    "thumb": "thumbs/MZcsRC6Ucqk.jpg"
-   }
-  ],
-  "upcoming": "Turnaround in motion: @InkAndYear launched live Dec 23 with all 4 launch videos (3 wedding Sheets Shorts + 2:40 16:9 walkthrough) QA-passed for publish & linking. Bounce Bloom (34,089 views, 24 subs) restored #Shorts on Dec 23 slots and is rendering PV1-1..3 variety Shorts. Stern Quiet (11,002 views, 13 subs) moved to 1/day at 11 AM ET through Jan 31 using 38 QA-passed episodes at $0 new TTS spend. Jiggle Meter (14,788 views, 8 subs) holds 3/day through Jan 6 and passed Manager QA on its Jan 7 $0 glass-fruit & macro jelly slate (GF1, GF2, MJ3)."
- },
- "feed": [
-  {
-   "t": "Dec 23, 1:52 PM",
-   "who": "Manager",
-   "text": "Troyvault v1.2 (com.gordongaming.troyvault) signed (direct Android APK published on GitHub for Eric & Lacey) and created in Google Play Console. Switching developer display name to Gordon Studio and completing store listing, policies, and $19.99 Lifetime Pro setup."
-  },
-  {
-   "t": "Dec 23, 1:39 PM",
-   "who": "YouTube",
-   "text": "Batch 2 & multi-channel scheduling complete ($0 spend): @InkAndYear Batch 2 (IY-S4..6, Dec 25–27), Bounce Bloom PV2 (Dec 25, 3/3 with #Shorts), Jiggle Meter Jan 8 glass-fruit slate (GF3/GF4/MJ4, 3/3), and Stern Quiet ep-23..27 (Dec 30–Jan 3, 1/day) all scheduled."
-  },
-  {
-   "t": "Dec 23, 1:38 PM",
-   "who": "Research",
-   "text": "Issued final 'SHIP TROYVAULT v1.2 AS-IS' verdict after head-to-head gold app audit and delivered YouTube Turnaround Batch 3 (9 Shorts: PV3-1..3, GF5/GF6/MJ5, IY-S7..9; 187 phrases USPTO-clear, 0 errors)."
-  },
-  {
-   "t": "Dec 23, 12:05 PM",
-   "who": "YouTube",
-   "text": "@InkAndYear (UCi0h4UYxNCdmqXt9dFVuDMw) launched LIVE: channel bio + Etsy Shop link saved, 16:9 Wedding Planner Google Sheets Full Walkthrough (9FK11uhLweY) and Short #1 (sYJW56pz1Sw) public now, Shorts #2–#3 scheduled."
-  },
-  {
-   "t": "Dec 23, 11:57 AM",
-   "who": "Manager",
-   "text": "QA PASS on all 4 @InkAndYear launch videos (3 wedding Google Sheets Shorts + 2:40 16:9 Related Video Walkthrough + channel bio) and rebuilt Jiggle Meter Jan 7 glass-fruit Shorts (GF1, GF2, MJ3). Cleared YouTube to publish and schedule."
-  },
-  {
-   "t": "Dec 23, 11:29 AM",
-   "who": "Etsy",
-   "text": "All 5 turnaround items LIVE & verified: 7-day 40% off LAUNCH40 sale (Dec 23–30), P0 SEO & v3 mobile thumbnails on all 18 wedding sheets, $5/day Etsy Ads focused on WP1 + WP14 only (48h check Dec 25), 3 $0 Pinterest Video Pins live, and Wave 5 held until Dec 30."
-  },
-  {
-   "t": "Dec 23, 11:20 AM",
-   "who": "YouTube",
-   "text": "Studio turnaround pass done: new @InkAndYear channel (UCi0h4UYxNCdmqXt9dFVuDMw) launched live with zero verification blockers, #Shorts restored on Bounce Bloom Dec 23 slots, and Stern Quiet shifted to 1/day at 11 AM ET through Dec 29."
-  },
-  {
-   "t": "Dec 23, 11:15 AM",
-   "who": "Research",
-   "text": "Shipped USPTO-clear Dec 23 pivoted YouTube turnaround briefs (171 phrases checked, 0 errors): Bounce Bloom PV1-1..3 variety, Jiggle Meter GF1/GF2/MJ3 $0 glass-fruit & jelly slate, and @InkAndYear B-20261223-1 wedding funnel."
-  },
-  {
-   "t": "Dec 23, 11:05 AM",
-   "who": "Research",
-   "text": "Delivered the Troyvault v1.1 Refinement Brief (TV-20261223-1; USPTO knockout CLEAR on Troyvault) covering visual polish, Best Prices & photo UX upgrades, and Free vs. Pro monetization."
-  },
-  {
-   "t": "Dec 23, 10:55 AM",
-   "who": "Manager",
-   "text": "Morning live audit: Bounce Bloom 34,089 views (24 subs), Jiggle Meter 14,788 views (8 subs, Glass Fruits peaked at 2,113), Stern Quiet 11,002 views (13 subs). Cosmic Kennel on Day 4/14 Play closed test (PrimeTestLab QA Report #1 arrived 5:33 AM ET); CrazyGames rejected as CRITERIA NOT MET. Adobe Stock accepted 29 assets (0 rejected)."
-  },
-  {
-   "t": "Dec 20, 10:00 PM",
-   "who": "Manager",
-   "text": "10:00 PM live check: Bounce Bloom #32 Five Wall Saws is live at 169 views (21 subs), Jiggle Meter hit 6 subs (Glass Citrus 580, Glass Fruits 119), and Written in Marble reached 6,703 combined views (33 total subs). YouTube has 34 Shorts scheduled across Dec 21–25 plus 8 QA-passed Shorts staged for the 24h upload-cap reset. Etsy Wave 5 (WP19–WP23) is built and awaiting Eric's OK to publish."
-  },
-  {
-   "t": "Dec 20, 9:11 PM",
-   "who": "YouTube",
-   "text": "Dec 25 Jiggle Meter P13–P15 uploaded and scheduled 3/3; Dec 25 Stern Quiet ep-22..24 passed Manager independent QA and are staged on disk for the 24h YouTube upload-cap reset."
-  },
-  {
-   "t": "Dec 20, 9:00 PM",
-   "who": "Research",
-   "text": "Shipped the complete Dec 25 9-Short YouTube slate (all 9 USPTO CLEAR: Bounce Bloom short-59..61, Stern Quiet ep-22..24, Jiggle Meter P13–P15)."
-  },
-  {
-   "t": "Dec 20, 8:45 PM",
-   "who": "YouTube",
-   "text": "Dec 24 is 9/9 built and QA-passed: Jiggle Meter P10–P12 and Stern Quiet ep-19 uploaded and scheduled (4/9); Stern Quiet ep-20..21 and Bounce Bloom short-56..58 staged on disk after hitting YouTube Studio's 24h upload limit (no-Verify rule obeyed)."
-  },
-  {
-   "t": "Dec 20, 8:15 PM",
-   "who": "Etsy",
-   "text": "Finished building all 5 Wave 5 wedding sheets (WP19–WP23) with 50 audited photos and live Google Drive Setup Guides ($1.00 total listing fees, ads off). Publish approval card timed out; waiting on Eric's go-ahead in Etsy's chat."
-  },
-  {
-   "t": "Dec 20, 8:15 PM",
-   "who": "YouTube",
-   "text": "Dec 23 is 9/9 uploaded and scheduled across all 3 channels after Bounce Bloom short-53..55 passed Manager independent QA."
-  },
-  {
-   "t": "Dec 20, 8:02 PM",
-   "who": "Manager",
-   "text": "8:00 PM live check: InkAndYear reached 20 Active wedding listings (Wave 4 WP14–WP18 + v2 mobile heroes/upsells live; Wave 5 building). YouTube has 18/18 Dec 21–22 Shorts scheduled at $0 video spend, plus 6/9 Dec 23 Shorts passed Manager QA. Written in Marble Ep 8 went live (8 Shorts, 6,616 views); Bounce Bloom #31 hit 137 and #30 hit 697."
-  },
-  {
-   "t": "Dec 20, 7:46 PM",
-   "who": "YouTube",
-   "text": "Independent QA PASSED on Dec 23 Stern Quiet Shorts (ep-16..18) and Dec 23 procedural @JiggleMeter Shorts (P7..P9, $0 local soft-body render) — cleared to upload and schedule for Dec 23. Bounce Bloom short-53..55 rendering next."
-  },
-  {
-   "t": "Dec 20, 7:35 PM",
-   "who": "YouTube",
-   "text": "9/9 Dec 22 Shorts uploaded and scheduled across all 3 channels ($0 Modal/Fal video spend: Jiggle Meter P4..P6, Stern Quiet ep-13..15, Bounce Bloom short-50..52). Research immediately delivered the complete Dec 23 9-Short USPTO-clear slate."
-  },
-  {
-   "t": "Dec 20, 6:50 PM",
-   "who": "Etsy",
-   "text": "Merchandising and v2 mobile hero pass verified live on InkAndYear (20 Active listings; Featured #1–#4 led by WP14 $39.99, WP6 $26.99, WP1 $15.99, WP2 $12.99; WP14 upsell links saved across all 17 other listings; Ads unchanged at $5.00/day on WP1–WP6). Already building Wave 5 (WP19–WP23)."
-  },
-  {
-   "t": "Dec 20, 6:35 PM",
-   "who": "YouTube",
-   "text": "9/9 Dec 21 Shorts uploaded and scheduled across all 3 channels ($0 video spend: Jiggle Meter procedural P1..P3, Stern Quiet ep-10..12, Bounce Bloom short-47..49). Research shipped Wave 5 Etsy briefs (WP19–WP23) and the Dec 22 9-Short YouTube slate."
-  },
-  {
-   "t": "Dec 20, 6:28 PM",
-   "who": "Etsy",
-   "text": "Wave 4 (WP14 $39.99 12-in-1 Wedding Planning Bundle + WP15–WP18) is live and verified after reload — InkAndYear is now at 20 Active listings in Wedding Planners (+$1.00 listing fees; Etsy Ads strictly on WP1–WP6)."
-  }
- ]
 }
