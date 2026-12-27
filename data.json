@@ -35,7 +35,7 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "5:00 PM ET check-in: Game spent the day rebuilding VOID TICKET in a test copy (not deployed): the grimy gas-station booth with four fixed wall views, The Collector outside the rainy glass, tense slowed-down risky scratches, a three-part puzzle across runs that unlocks the real ending, and permanent Stamp upgrades, all from Research's plans. Eric is playtesting it now and reported that Lock In does nothing and the Lock In and Call Cheat buttons cover ticket text, so Game is fixing those. YouTube's @BrainClockTrivia batch QZ-S18–S23 is on hold until the fal voice credits are topped up (Eric said to wait until payday). Writer has scripts through QZ-S29 ready. Snug Citadel v1.1.0 is still in Google Play review, and there are no new Etsy or Payhip orders today.",
+    "line": "5:00 PM ET check-in: Game rebuilt VOID TICKET as a counter duel in the grimy gas-station booth, with The Collector, four wall views, a three-run puzzle, and permanent Stamp upgrades. Eric playtested a separate preview build and Game is fixing Lock In, the phone layout, the back-wall ticket camera, and making the puzzle clues less obvious. YouTube is uploading the approved BrainClock and Stern Quiet videos and building the next Bounce Bloom Shorts. BrainClock QZ-S18–S23 waits on fal credits. Etsy is checking whether the Dec 25 ads change ran. Snug Citadel v1.1.0 is still in Google Play review, and there are no new Etsy or Payhip orders today.",
     "next": "Next check-in: Dec 28, about 9:00 AM ET"
   },
   "stations": [
@@ -44,7 +44,7 @@
       "name": "ETSY",
       "mode": "working",
       "prop": "mugs",
-      "job": "Etsy's weekly shop digest reported 61 visits this week (46 from Etsy Ads, 1 from Offsite Ads). $5/day Engagement Week Ads remain widened across 6 priority low-competition wedding listings at no extra spend, with a Jan 1 Ads spend check and twice-weekly Mon/Thu checks through Jan 15. Automated Pinterest Video Pin routines stay paused for the Engagement Week freeze. LAUNCH40 (40% off) runs through Dec 31, followed by native 20% off 2+ Multi-Buy (Jan 1–Feb 1, promo ID 1546507885103); all 20 listings stay USPTO-clean. No new Etsy orders in Gmail as of 4:55 PM ET.",
+      "job": "Etsy's weekly shop digest reported 61 visits this week (46 from Etsy Ads, 1 from Offsite Ads). No record yet that the Dec 25 widening of the $5/day Ads to 6 wedding listings ran, so Etsy is checking it. Still scheduled: a Jan 1 Ads spend check and twice-weekly Mon/Thu checks through Jan 15. Automated Pinterest Video Pin routines stay paused for the Engagement Week freeze. LAUNCH40 (40% off) runs through Dec 31, followed by native 20% off 2+ Multi-Buy (Jan 1–Feb 1, promo ID 1546507885103); all 20 listings stay USPTO-clean. No new Etsy orders in Gmail as of 4:55 PM ET.",
       "tiles": [
         [
           "$4.98",
@@ -55,7 +55,7 @@
           "WEEKLY VISITS"
         ],
         [
-          "6 ACTIVE",
+          "CHECKING",
           "$5/DAY WEDDING ADS"
         ],
         [
@@ -69,7 +69,7 @@
       "name": "YOUTUBE",
       "mode": "working",
       "prop": "camera",
-      "job": "Working end-to-end with Writer. YouTube Studio (9 AM ET pull) shows about 79.8K views over the last 28 days (Bounce Bloom 42.0K, Jiggle Meter 23.7K, Stern Quiet 14.1K; 55 subs). @BrainClockTrivia QZ-S18–S23 and QZ-LF03 are prepped but on hold because the fal voice credits ran out (about $1.51 needed; Eric said to wait until payday). QZ-S17, QZ-LF02, and SQ-S13–S15 upload when the daily cap resets, by the 6:30 PM ET comments sweep. Next Troyvault Short on @GordonSoftware is Dec 28 at 12 PM ET; the 3 Snug Citadel launch Shorts stay staged for Play approval.",
+      "job": "Working end-to-end with Writer. YouTube Studio (9 AM ET pull) shows about 79.8K views over the last 28 days (Bounce Bloom 42.0K, Jiggle Meter 23.7K, Stern Quiet 14.1K; 55 subs). @BrainClockTrivia QZ-S18–S23 and QZ-LF03 are prepped but on hold because the fal voice credits ran out (about $1.51 needed; Eric said to wait until payday). Uploading approved QZ-S17, QZ-LF02, and SQ-S13–S15 now. Bounce Bloom is scheduled through Dec 30, so the next batch is being built. Next Troyvault Short on @GordonSoftware is Dec 28 at 12 PM ET; the 3 Snug Citadel launch Shorts stay staged for Play approval.",
       "tiles": [
         [
           "79.8K",
@@ -94,11 +94,11 @@
       "name": "GAME",
       "mode": "working",
       "prop": "game",
-      "job": "Rebuilding VOID TICKET as a CloverPit × Inscryption counter duel in /workspace/void-ticket-sample (not deployed yet). Done today: grimy PS1 restyle with worn scratch-off tickets, The Collector (renamed from Route Man) behind rainy booth glass with lightning, four fixed wall views you swipe between, tense slowed reveals on risky scratches, a three-part puzzle across runs that unlocks the real ending, and permanent Stamp upgrades (stages 3–6 checked by Manager). Now fixing Eric's 4:53 PM ET playtest notes: Lock In does nothing, and the Lock In and Call Cheat buttons cover ticket text.",
+      "job": "Rebuilding VOID TICKET as a CloverPit × Inscryption counter duel in /workspace/void-ticket-sample. A separate preview is at ericmelita-web.github.io/void-ticket/preview/; the main link still has the old game. Done today: grimy PS1 restyle, The Collector behind rainy glass with lightning, four fixed wall views, tense risky scratches, cheat calls, combo tickets and trinkets, a three-run puzzle, and permanent Stamp upgrades. Now fixing Eric's playtest notes: Lock In, buttons covering tickets on phones, the back-wall old ticket camera, and less obvious puzzle clues.",
       "tiles": [
         [
-          "STAGE 6",
-          "VOID TICKET TEST BUILD"
+          "PREVIEW",
+          "VOID TICKET BUILD"
         ],
         [
           "FIXING",
@@ -195,7 +195,7 @@
       "name": "RESEARCH",
       "mode": "working",
       "prop": "flask",
-      "job": "Shaped today's VOID TICKET rebuild: the room plan where the last clerk's clues across four walls unlock the real ending, the three-part puzzle across runs (catch The Collector cheating three times across any runs), permanent Stamp upgrades earned every run, and a ranked list of what made CloverPit, Inscryption, Balatro, and Buckshot Roulette spread (clip-worthy tense scratches first). Game has built all of it in the test copy.",
+      "job": "Shaped today's VOID TICKET rebuild: the room plan where the last clerk's clues across four walls unlock the real ending, the three-part puzzle across runs (red-marked ticket, The Collector's receipt, and the Clerk's Seal), permanent Stamp upgrades earned every run, and a ranked list of what made CloverPit, Inscryption, Balatro, and Buckshot Roulette spread (clip-worthy tense scratches first). Game has built all of it in the test copy.",
       "tiles": [
         [
           "VOID TICKET",
@@ -219,7 +219,7 @@
   "waiting": [
     {
       "from": "Game",
-      "text": "Keep playtesting the VOID TICKET test build as Game fixes the Lock In button and button overlap, and record The Collector's lines yourself whenever you're ready."
+      "text": "Playtest the VOID TICKET preview again once Game's fixes are in, and record The Collector's lines yourself whenever you're ready."
     },
     {
       "from": "YouTube",
@@ -265,7 +265,7 @@
   "videos": {
     "channel": "Bounce Bloom · Stern Quiet · Jiggle Meter · BrainClock · Chef Marco · Gordon Software",
     "handle": "@BounceBloomSim",
-    "upcoming": "Troyvault Short on @GordonSoftware Dec 28 at 12 PM ET · @BrainClockTrivia QZ-S08–S16 at 2/day Dec 29–Jan 2 · @SternQuiet Batch 3 daily through Jan 15 (SQ-LF03 Jan 8)",
+    "upcoming": "Bounce Bloom daily through Dec 30 · Troyvault Short on @GordonSoftware Dec 28 at 12 PM ET · @BrainClockTrivia through Jan 2 · @SternQuiet daily through Jan 17 (SQ-LF03 Jan 8)",
     "clips": [
       {
         "id": "SnW_Ls4-nt8",
@@ -381,7 +381,7 @@
     {
       "t": "Dec 27, 4:57 PM",
       "who": "Manager",
-      "text": "5:00 PM check-in: VOID TICKET test build reached stage 6 with the booth, The Collector, puzzle and upgrades; Eric is playtesting and Game is fixing Lock In. BrainClock voice batch on hold for fal credits; Snug Citadel still in Play review."
+      "text": "5:00 PM check-in: VOID TICKET preview is up and Game is fixing Eric's playtest notes. YouTube is uploading approved videos and building more Bounce Bloom Shorts. Etsy is checking the Dec 25 ads change. Snug Citadel still in Play review."
     },
     {
       "t": "Dec 27, 4:29 PM",
