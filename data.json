@@ -1,6 +1,6 @@
 {
-  "asOfLabel": "Dec 26, 2026 · 4:58 PM ET",
-  "asOfISO": "2026-12-26T21:58:00.000Z",
+  "asOfLabel": "Dec 27, 2026 · 9:01 AM ET",
+  "asOfISO": "2026-12-27T14:01:37.094Z",
   "topStats": [
     [
       "REVENUE",
@@ -35,8 +35,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "5:00 PM ET check-in: Eric playtested Zapporch twice and scrapped it, so the team pivoted to an original CloverPit-style push-your-luck game. Research picked Midnight Scratch-Off, Eric locked the title VOID TICKET, Writer wrote the 3 AM gas-station story pack, and Game built a grimy PS1-style 3D booth through Cycle 4 (anti-peek VOID exploit fixed, upgraded pumps, rough-draft Route Man voice) plus a new creepy title screen and Clock-In rules intro, live at ericmelita-web.github.io/void-ticket. Game is now on a grittier, more weathered pass at Eric's request. YouTube launched the @GordonSoftware studio channel with 3 Troyvault Shorts (1 live, 2 scheduled Dec 27 and 28), scheduled @BrainClockTrivia QZ-S08–S16 at 2/day from Dec 29, and queued @SternQuiet Batch 3. Core YouTube views reached 77,035 (52 subs). Snug Citadel v1.1.0 is still in Google Play review. Manager cleared 29 GB of dead weight off the box (41 GB free).",
-    "next": "Next check-in: Dec 27, about 9:00 AM ET"
+    "line": "9:00 AM ET check-in: Eric playtested VOID TICKET overnight and said it was going backward (things to buy before you can read them, no more scratching squares, too easy and too luck-driven compared to CloverPit). He asked to keep the grimy 3 AM gas-station look but combine CloverPit with Inscryption. Research designed a counter-duel version (Route Man sets a number, you beat it by playing and scratching tickets from your own deck, 3 rounds a night, 3 nights of rising debt, Route Man cheats and you can call it), Eric said \"Build it\" at 8:22 AM ET, and Game is building it now. YouTube channel counts were not refreshed this run (TubeAlfred is out of credits), so they still show yesterday's 77,035 core views and 52 subs. Snug Citadel v1.1.0 is still in Google Play review. Troyvault Short #2 drops on @GordonSoftware at 12 PM ET today.",
+    "next": "Next check-in: Dec 27, about 5:00 PM ET"
   },
   "stations": [
     {
@@ -94,22 +94,22 @@
       "name": "GAME",
       "mode": "working",
       "prop": "game",
-      "job": "Eric scrapped Zapporch after playtesting, so Game pivoted to VOID TICKET (Research's pick, Midnight Scratch-Off): a grimy PS1-style low-poly 3D first-person scratch-off roguelite set in a 3 AM gas-station booth. Built and shipped Cycles 1–4 (3D booth, 12 sculpted relic props, anti-peek VOID exploit fix, upgraded gas pumps, rough-draft Route Man voice, 27/27 tests passing) plus a new creepy title screen and Clock-In rules intro, live at ericmelita-web.github.io/void-ticket. Now on a grittier, more weathered visual pass at Eric's request. Snug Citadel v1.1.0 is still in Google Play review after the 6:30 AM ET privacy-policy resubmission.",
+      "job": "Rebuilding VOID TICKET as a CloverPit × Inscryption counter duel after Eric's 5:40 AM ET playtest feedback (too easy, too luck-driven, no scratching). Research's plan: Route Man slides a face-up ticket with a number to beat, you play up to 3 tickets from a 4-card hand and scratch each one (safe left square, optional risky right square that can Void that ticket), 3 rounds a night, 3 nights with $40 / $70 / $110 debts, and a Call It button to catch Route Man cheating. Eric approved it (\"Build it\") at 8:22 AM ET; the grimy PS1-style 3D booth and menu screen stay. Snug Citadel v1.1.0 is still in Google Play review.",
       "tiles": [
         [
-          "CYCLE 4 + INTRO",
-          "VOID TICKET LIVE"
+          "COUNTER DUEL",
+          "VOID TICKET REBUILD"
         ],
         [
-          "GRIZZLED PASS",
-          "IN PROGRESS"
+          "APPROVED 8:22 AM",
+          "BY ERIC"
         ],
         [
           "IN REVIEW",
-          "SNUG CITADEL RESUB"
+          "SNUG CITADEL"
         ],
         [
-          "DAY 7/14",
+          "DAY 8/14",
           "COSMIC KENNEL JAN 3"
         ]
       ]
@@ -195,7 +195,7 @@
       "name": "RESEARCH",
       "mode": "working",
       "prop": "flask",
-      "job": "Worked through the weekend on games: gave the final commercial sign-off on Zapporch Cycles 7–9 (later scrapped by Eric after playtesting), then ran live Steam and mobile data on Eric's CloverPit-style concepts and picked Midnight Scratch-Off (now VOID TICKET) over Cursed Claw Machine. Reviewed and signed off VOID TICKET Cycles 2–4 and backed the gritty Route Man intercom voice for viral clips. Weekday 9:00 AM & 3:00 PM ET cadence covers Troyvault, Garretvault, Snug Citadel, Cosmic Kennel, and Etsy through Jan 15.",
+      "job": "Answered Eric's \"too much luck compared to CloverPit\" note this morning: designed the new VOID TICKET counter duel (deckbuilding like Inscryption, push-your-luck scratching like CloverPit) with an 8-ticket starting deck, Route Man's cheat-and-call mechanic, and starting numbers for 3 nights. Eric approved it and handed it to Game. Weekday 9:00 AM & 3:00 PM ET research runs continue; Etsy digest paused through Jan 15.",
       "tiles": [
         [
           "VOID TICKET",
@@ -219,7 +219,7 @@
   "waiting": [
     {
       "from": "Game",
-      "text": "Playtest VOID TICKET's new creepy title screen and Clock-In rules intro at ericmelita-web.github.io/void-ticket, and record the Route Man lines yourself whenever you're ready (39 lines, about 575 words)."
+      "text": "Playtest the new VOID TICKET counter-duel version when Game posts it, and record the Route Man lines yourself whenever you're ready (39 lines, about 575 words)."
     },
     {
       "from": "Manager",
@@ -261,7 +261,7 @@
   "videos": {
     "channel": "Bounce Bloom · Stern Quiet · Jiggle Meter · BrainClock · Chef Marco · Gordon Software",
     "handle": "@BounceBloomSim",
-    "upcoming": "@BrainClockTrivia QZ-S03 tonight 6 PM ET, then QZ-S08–S16 at 2/day Dec 29–Jan 2 · Troyvault Shorts on @GordonSoftware Dec 27 & 28 at 12 PM ET · @SternQuiet Batch 3 daily through Jan 15",
+    "upcoming": "Troyvault Shorts on @GordonSoftware today and Dec 28 at 12 PM ET · @BrainClockTrivia QZ-S08–S16 at 2/day Dec 29–Jan 2 · @SternQuiet Batch 3 daily through Jan 15 (SQ-LF03 Jan 8)",
     "clips": [
       {
         "id": "SnW_Ls4-nt8",
@@ -375,6 +375,26 @@
   },
   "feed": [
     {
+      "t": "Dec 27, 9:01 AM",
+      "who": "Manager",
+      "text": "9:00 AM check-in: VOID TICKET is being rebuilt as a CloverPit × Inscryption counter duel after Eric's playtest; YouTube numbers not refreshed this run; Snug Citadel still in Play review."
+    },
+    {
+      "t": "Dec 27, 8:22 AM",
+      "who": "Game",
+      "text": "Started building Research's counter-duel version of VOID TICKET after Eric said \"Build it.\""
+    },
+    {
+      "t": "Dec 27, 8:18 AM",
+      "who": "Research",
+      "text": "Delivered the VOID TICKET counter-duel plan: deck of tickets, scratch-to-score, Route Man's number to beat, 3 nights of rising debt."
+    },
+    {
+      "t": "Dec 27, 5:42 AM",
+      "who": "Manager",
+      "text": "Eric playtested VOID TICKET and said it was going backward: too easy, too much luck, and the squares weren't being scratched anymore."
+    },
+    {
       "t": "Dec 26, 4:58 PM",
       "who": "Manager",
       "text": "5:00 PM check-in: core YouTube views reached 77,035 (52 subs). VOID TICKET is live through Cycle 4 plus a new title screen and Clock-In intro, with a grittier pass underway; @GordonSoftware launched with 3 Troyvault Shorts; Snug Citadel still in Play review; no new Etsy or Payhip orders today."
@@ -453,26 +473,6 @@
       "t": "Dec 25, 5:07 PM",
       "who": "Manager",
       "text": "5:00 PM check-in: 3-channel YouTube views climbed +3,947 since 9 AM to 72,375 (48 core subs: Bounce Bloom 24, Stern Quiet 13, Jiggle Meter 11); @ChefMarcoMeals Reel #2 went live at 5 PM ET. Snug Citadel v1.1.0 is in Google Play Production review (404 still); Zapporch v1.0 entered Game + Research R&D Cycle 1; Etsy weekly report logged 61 visits (46 via Ads) with no new sales yet today."
-    },
-    {
-      "t": "Dec 25, 3:28 PM",
-      "who": "Game",
-      "text": "Eric directed Game to hold off on Zapporch shipping and AdMob setup and run continuous back-and-forth R&D iterations with Research until it's genuinely great; R&D Cycle 1 kicked off."
-    },
-    {
-      "t": "Dec 25, 3:05 PM",
-      "who": "Game",
-      "text": "Built and verified Zapporch v1.0 in /workspace/zapporch/ (2D pixel-art + summer-dusk lighting, all 8 weapons + 8 evolutions, 4 characters, 3 bosses, 12 Garage Bench upgrades, Android Capacitor + Steam Electron builds)."
-    },
-    {
-      "t": "Dec 25, 3:02 PM",
-      "who": "YouTube",
-      "text": "Packaged and verified all 3 Snug Citadel: Cozy Dungeon launch-ready YouTube Shorts in /workspace/play/tidy-keep/promo-shorts/ (staged locally awaiting the live Google Play URL)."
-    },
-    {
-      "t": "Dec 25, 2:37 PM",
-      "who": "Game",
-      "text": "Rebuilt and verified Cosmic Kennel v1.0 Production AAB with live AdMob Interstitial ad unit, Session-1 ads on, 2× Offline Earnings rewarded ad, and updated privacy/listing copy — ready to ship once Closed testing wraps Jan 3."
     }
   ]
 }
