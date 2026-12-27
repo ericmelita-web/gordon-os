@@ -1,11 +1,11 @@
 {
-  "asOfLabel": "Dec 27, 2026 · 9:01 AM ET",
-  "asOfISO": "2026-12-27T14:01:37.094Z",
+  "asOfLabel": "Dec 27, 2026 · 4:57 PM ET",
+  "asOfISO": "2026-12-27T21:57:40.034Z",
   "topStats": [
     [
       "REVENUE",
       "$4.98",
-      "First Etsy sale, Dec 11 (no new Etsy or Payhip orders today; 40% LAUNCH40 active through Dec 31 + Jan 1 20% off 2+ Multi-Buy scheduled; Engagement Week freeze active through Jan 15; Chef Marco $14.99 Payhip cookbook live)"
+      "First Etsy sale, Dec 11 (no new Etsy or Payhip orders in Gmail as of 5 PM ET today; 40% LAUNCH40 active through Dec 31 + Jan 1 20% off 2+ Multi-Buy scheduled; Engagement Week freeze active through Jan 15; Chef Marco $14.99 Payhip cookbook live)"
     ],
     [
       "ETSY LISTINGS",
@@ -35,8 +35,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "9:00 AM ET check-in: Eric playtested VOID TICKET overnight and said it was going backward (things to buy before you can read them, no more scratching squares, too easy and too luck-driven compared to CloverPit). He asked to keep the grimy 3 AM gas-station look but combine CloverPit with Inscryption. Research designed a counter-duel version (Route Man sets a number, you beat it by playing and scratching tickets from your own deck, 3 rounds a night, 3 nights of rising debt, Route Man cheats and you can call it), Eric said \"Build it\" at 8:22 AM ET, and Game is building it now. YouTube Studio shows about 79.8K views over the last 28 days and 55 subs across Bounce Bloom, Jiggle Meter, and Stern Quiet. Snug Citadel v1.1.0 is still in Google Play review. Troyvault Short #2 drops on @GordonSoftware at 12 PM ET today.",
-    "next": "Next check-in: Dec 27, about 5:00 PM ET"
+    "line": "5:00 PM ET check-in: Game spent the day rebuilding VOID TICKET in a test copy (not deployed): the grimy gas-station booth with four fixed wall views, The Collector outside the rainy glass, tense slowed-down risky scratches, a three-part puzzle across runs that unlocks the real ending, and permanent Stamp upgrades, all from Research's plans. Eric is playtesting it now and reported that Lock In does nothing and the Lock In and Call Cheat buttons cover ticket text, so Game is fixing those. YouTube's @BrainClockTrivia batch QZ-S18–S23 is on hold until the fal voice credits are topped up (Eric said to wait until payday). Writer has scripts through QZ-S29 ready. Snug Citadel v1.1.0 is still in Google Play review, and there are no new Etsy or Payhip orders today.",
+    "next": "Next check-in: Dec 28, about 9:00 AM ET"
   },
   "stations": [
     {
@@ -69,7 +69,7 @@
       "name": "YOUTUBE",
       "mode": "working",
       "prop": "camera",
-      "job": "Working end-to-end with Writer. YouTube Studio shows about 79.8K views over the last 28 days (Bounce Bloom 42.0K, Jiggle Meter 23.7K, Stern Quiet 14.1K; 55 subs). Rendering @BrainClockTrivia QZ-S18–S23 and QZ-LF03. QZ-S17, QZ-LF02, and SQ-S13–S15 are approved and waiting for the daily upload cap to reset. Troyvault Shorts on @GordonSoftware drop Dec 27 and 28 at 12 PM ET; the 3 Snug Citadel launch Shorts stay staged for Play approval.",
+      "job": "Working end-to-end with Writer. YouTube Studio (9 AM ET pull) shows about 79.8K views over the last 28 days (Bounce Bloom 42.0K, Jiggle Meter 23.7K, Stern Quiet 14.1K; 55 subs). @BrainClockTrivia QZ-S18–S23 and QZ-LF03 are prepped but on hold because the fal voice credits ran out (about $1.51 needed; Eric said to wait until payday). QZ-S17, QZ-LF02, and SQ-S13–S15 upload when the daily cap resets, by the 6:30 PM ET comments sweep. Next Troyvault Short on @GordonSoftware is Dec 28 at 12 PM ET; the 3 Snug Citadel launch Shorts stay staged for Play approval.",
       "tiles": [
         [
           "79.8K",
@@ -80,8 +80,8 @@
           "CORE SUBS"
         ],
         [
-          "QZ-S18..23",
-          "RENDERING"
+          "ON HOLD",
+          "QZ-S18..23 (FAL CREDITS)"
         ],
         [
           "QZ-S08..16",
@@ -94,15 +94,15 @@
       "name": "GAME",
       "mode": "working",
       "prop": "game",
-      "job": "Rebuilding VOID TICKET as a CloverPit × Inscryption counter duel after Eric's 5:40 AM ET playtest feedback (too easy, too luck-driven, no scratching). Research's plan: Route Man slides a face-up ticket with a number to beat, you play up to 3 tickets from a 4-card hand and scratch each one (safe left square, optional risky right square that can Void that ticket), 3 rounds a night, 3 nights with $40 / $70 / $110 debts, and a Call It button to catch Route Man cheating. Eric approved it (\"Build it\") at 8:22 AM ET; the grimy PS1-style 3D booth and menu screen stay. Snug Citadel v1.1.0 is still in Google Play review.",
+      "job": "Rebuilding VOID TICKET as a CloverPit × Inscryption counter duel in /workspace/void-ticket-sample (not deployed yet). Done today: grimy PS1 restyle with worn scratch-off tickets, The Collector (renamed from Route Man) behind rainy booth glass with lightning, four fixed wall views you swipe between, tense slowed reveals on risky scratches, a three-part puzzle across runs that unlocks the real ending, and permanent Stamp upgrades (stages 3–6 checked by Manager). Now fixing Eric's 4:53 PM ET playtest notes: Lock In does nothing, and the Lock In and Call Cheat buttons cover ticket text.",
       "tiles": [
         [
-          "COUNTER DUEL",
-          "VOID TICKET REBUILD"
+          "STAGE 6",
+          "VOID TICKET TEST BUILD"
         ],
         [
-          "APPROVED 8:22 AM",
-          "BY ERIC"
+          "FIXING",
+          "LOCK IN BUTTON"
         ],
         [
           "IN REVIEW",
@@ -119,14 +119,14 @@
       "name": "EMAIL",
       "mode": "standby",
       "prop": "mail",
-      "job": "Checked Gmail at 4:55 PM ET: no Google Play approval yet for Snug Citadel v1.1.0 (still in review after this morning's privacy-policy fix) and no new Etsy, Payhip, or Fiverr orders today. Watching for the Play approval so the 3 Snug Citadel launch Shorts can drop on @GordonSoftware.",
+      "job": "Checked Gmail at 5:00 PM ET: no Google Play decision yet for Snug Citadel v1.1.0 (still in review after yesterday's privacy-policy fix) and no new Etsy or Payhip orders today. Watching for the Play approval so the 3 Snug Citadel launch Shorts can drop on @GordonSoftware.",
       "tiles": [
         [
           "$702.72+",
           "TRACKED RECEIPTS"
         ],
         [
-          "4:55 PM",
+          "5:00 PM",
           "CHECKED GMAIL"
         ],
         [
@@ -195,15 +195,15 @@
       "name": "RESEARCH",
       "mode": "working",
       "prop": "flask",
-      "job": "Answered Eric's \"too much luck compared to CloverPit\" note this morning: designed the new VOID TICKET counter duel (deckbuilding like Inscryption, push-your-luck scratching like CloverPit) with an 8-ticket starting deck, Route Man's cheat-and-call mechanic, and starting numbers for 3 nights. Eric approved it and handed it to Game. Weekday 9:00 AM & 3:00 PM ET research runs continue; Etsy digest paused through Jan 15.",
+      "job": "Shaped today's VOID TICKET rebuild: the room plan where the last clerk's clues across four walls unlock the real ending, the three-part puzzle across runs (catch The Collector cheating three times across any runs), permanent Stamp upgrades earned every run, and a ranked list of what made CloverPit, Inscryption, Balatro, and Buckshot Roulette spread (clip-worthy tense scratches first). Game has built all of it in the test copy.",
       "tiles": [
         [
           "VOID TICKET",
-          "PICKED + QA"
+          "ROOM + PUZZLE PLAN"
         ],
         [
-          "CYCLE 4",
-          "SIGNED OFF"
+          "STAMPS",
+          "UPGRADE SYSTEM"
         ],
         [
           "9AM & 3PM",
@@ -219,7 +219,11 @@
   "waiting": [
     {
       "from": "Game",
-      "text": "Playtest the new VOID TICKET counter-duel version when Game posts it, and record the Route Man lines yourself whenever you're ready (39 lines, about 575 words)."
+      "text": "Keep playtesting the VOID TICKET test build as Game fixes the Lock In button and button overlap, and record The Collector's lines yourself whenever you're ready."
+    },
+    {
+      "from": "YouTube",
+      "text": "When you get paid, top up fal (about $1.51) so YouTube can voice @BrainClockTrivia QZ-S18–S23 and QZ-LF03."
     },
     {
       "from": "Manager",
@@ -261,7 +265,7 @@
   "videos": {
     "channel": "Bounce Bloom · Stern Quiet · Jiggle Meter · BrainClock · Chef Marco · Gordon Software",
     "handle": "@BounceBloomSim",
-    "upcoming": "Troyvault Shorts on @GordonSoftware today and Dec 28 at 12 PM ET · @BrainClockTrivia QZ-S08–S16 at 2/day Dec 29–Jan 2 · @SternQuiet Batch 3 daily through Jan 15 (SQ-LF03 Jan 8)",
+    "upcoming": "Troyvault Short on @GordonSoftware Dec 28 at 12 PM ET · @BrainClockTrivia QZ-S08–S16 at 2/day Dec 29–Jan 2 · @SternQuiet Batch 3 daily through Jan 15 (SQ-LF03 Jan 8)",
     "clips": [
       {
         "id": "SnW_Ls4-nt8",
@@ -374,6 +378,26 @@
     ]
   },
   "feed": [
+    {
+      "t": "Dec 27, 4:57 PM",
+      "who": "Manager",
+      "text": "5:00 PM check-in: VOID TICKET test build reached stage 6 with the booth, The Collector, puzzle and upgrades; Eric is playtesting and Game is fixing Lock In. BrainClock voice batch on hold for fal credits; Snug Citadel still in Play review."
+    },
+    {
+      "t": "Dec 27, 4:29 PM",
+      "who": "Game",
+      "text": "Finished the VOID TICKET stage 6 fixes (varying Collector numbers, readable speech slip, Double Ink tag, unpaid-tab wording) in the test copy."
+    },
+    {
+      "t": "Dec 27, 12:06 PM",
+      "who": "Research",
+      "text": "Sent the VOID TICKET room puzzle plan, Stamp upgrade system, and a ranked list of what made CloverPit, Inscryption, Balatro, and Buckshot Roulette spread."
+    },
+    {
+      "t": "Dec 27, 9:10 AM",
+      "who": "YouTube",
+      "text": "Paused @BrainClockTrivia QZ-S18–S23 voiceovers because the fal credits ran out; Writer finished scripts through QZ-S29."
+    },
     {
       "t": "Dec 27, 9:01 AM",
       "who": "Manager",
