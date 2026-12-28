@@ -1,42 +1,42 @@
 {
-  "asOfLabel": "Dec 27, 2026 · 4:57 PM ET",
-  "asOfISO": "2026-12-27T21:57:40.034Z",
+  "asOfLabel": "Dec 28, 2026 · 9:10 AM ET",
+  "asOfISO": "2026-12-28T14:10:14.256Z",
   "topStats": [
     [
       "REVENUE",
       "$4.98",
-      "First Etsy sale, Dec 11 (no new Etsy or Payhip orders in Gmail as of 5 PM ET today; 40% LAUNCH40 active through Dec 31 + Jan 1 20% off 2+ Multi-Buy scheduled; Engagement Week freeze active through Jan 15; Chef Marco $14.99 Payhip cookbook live)"
+      "First Etsy sale, Dec 11 (no new Etsy or Payhip orders in Gmail as of 9 AM ET Dec 28; 40% LAUNCH40 active through Dec 31 + Jan 1 20% off 2+ Multi-Buy scheduled; Chef Marco $14.99 Payhip cookbook live)"
     ],
     [
       "ETSY LISTINGS",
-      "20",
-      "18/18 Wedding Sheets on v3 covers + 2 legacy; 20/20 USPTO-clean; 61 shop visits this week (46 from Etsy Ads, 1 Offsite Ad); $5/day Ads across 6 priority wedding listings; Pinterest routines paused through Jan 15"
+      "50",
+      "30 new niche editable printables published Dec 27 ($4.99–$5.99, Ads off) + 18 Wedding Sheets + 2 legacy; 36 shop views in the last 7 days on the dashboard; $5/day Ads on 6 wedding listings"
     ],
     [
       "BOUNCE BLOOM VIEWS",
       "42.0K",
-      "29 subs · last 28 days in YouTube Studio · 2,648 views in the last 48 hours"
+      "29 subs · last 28 days in YouTube Studio (Dec 27 pull) · 2,648 views in the last 48 hours"
     ],
     [
       "SUBSCRIBERS",
       "55",
-      "Bounce Bloom 29 · Stern Quiet 14 · Jiggle Meter 12 · plus @BrainClockTrivia (1 sub, 1.5K views), @ChefMarcoMeals (69 views), and @GordonSoftware (1 view)"
+      "Bounce Bloom 29 · Stern Quiet 14 · Jiggle Meter 12 (public counts Dec 28) · plus @BrainClockTrivia (5 subs), @ChefMarcoMeals, and @GordonSoftware"
     ],
     [
       "JIGGLE METER VIEWS",
       "23.7K",
-      "12 subs · last 28 days in YouTube Studio · 3,109 views in the last 48 hours"
+      "12 subs · last 28 days in YouTube Studio (Dec 27 pull) · 3,109 views in the last 48 hours"
     ],
     [
       "STERN QUIET VIEWS",
       "14.1K",
-      "14 subs · last 28 days in YouTube Studio · 989 views in the last 48 hours · SQ-LF03 set for Jan 8"
+      "14 subs · last 28 days in YouTube Studio (Dec 27 pull) · 989 views in the last 48 hours · SQ-LF03 set for Jan 8"
     ]
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "5:00 PM ET check-in: Game rebuilt VOID TICKET as a counter duel in the grimy gas-station booth, with The Collector, four wall views, a three-run puzzle, and permanent Stamp upgrades. Eric playtested a separate preview build and Game is fixing Lock In, the phone layout, the back-wall ticket camera, and making the puzzle clues less obvious. YouTube is uploading the approved BrainClock and Stern Quiet videos and building the next Bounce Bloom Shorts. BrainClock QZ-S18–S23 waits on fal credits. Etsy confirmed the 6 wedding ads are on but barely getting views. Snug Citadel v1.1.0 is still in Google Play review, and there are no new Etsy or Payhip orders today.",
-    "next": "Next check-in: Dec 28, about 9:00 AM ET"
+    "line": "9:00 AM ET check-in: Overnight Game, Research, and Writer ran Void Ticket improvement cycles (symbol-match multipliers, Overkill cash, free trinket picks, Symbol Ink and Overprint). After Eric's 5:50 AM playtest, a clarity pass cleaned up the crowded screen and added a plot intro with step-by-step lessons; Game rebuilt the Collector's ticket as a real scratch-off and is now on Cycle 6 (combo trinkets, match animations, Writer's new Collector lines, three hidden secrets). Weekly usage was 48.8% at 8:23 AM; cycles stop around 70%. Etsy published 30 new niche listings (50 live). Snug Citadel is still in Google Play review, and there are no new Etsy or Payhip orders.",
+    "next": "Next check-in: Dec 28, about 5:00 PM ET"
   },
   "stations": [
     {
@@ -44,23 +44,23 @@
       "name": "ETSY",
       "mode": "working",
       "prop": "mugs",
-      "job": "Etsy's weekly shop digest reported 61 visits this week (46 from Etsy Ads, 1 from Offsite Ads). The $5/day Ads are confirmed on the 6 wedding listings, with 7 views, 1 click, $0.32 spent, and 0 orders Dec 23–27. Still scheduled: a Jan 1 Ads spend check and twice-weekly Mon/Fri checks through Jan 15. Automated Pinterest Video Pin routines stay paused for the Engagement Week freeze. LAUNCH40 (40% off) runs through Dec 31, followed by native 20% off 2+ Multi-Buy (Jan 1–Feb 1, promo ID 1546507885103); all 20 listings stay USPTO-clean. No new Etsy orders in Gmail as of 4:55 PM ET.",
+      "job": "Published 30 new niche editable printables on Dec 27 evening (ski club, hockey team, dental office, chili cook-off, backyard chicken kit, sourdough labels and more; $4.99–$5.99, Etsy Ads off), bringing the shop to 50 active listings. The dashboard showed 36 views for the last 7 days as of Dec 27 night. $5/day Ads stay on the 6 wedding listings (7 views, 1 click, $0.32 spent Dec 23–27). LAUNCH40 (40% off) runs through Dec 31, then 20% off 2+ Multi-Buy Jan 1–Feb 1. No new Etsy orders in Gmail as of 9 AM ET Dec 28.",
       "tiles": [
         [
           "$4.98",
           "SALES TOTAL"
         ],
         [
-          "61",
-          "WEEKLY VISITS"
+          "50",
+          "ACTIVE LISTINGS"
+        ],
+        [
+          "+30",
+          "NICHE LISTINGS DEC 27"
         ],
         [
           "7 VIEWS",
           "ADS DEC 23–27"
-        ],
-        [
-          "FREEZE",
-          "PIN ROUTINES PAUSED"
         ]
       ]
     },
@@ -69,7 +69,7 @@
       "name": "YOUTUBE",
       "mode": "working",
       "prop": "camera",
-      "job": "Working end-to-end with Writer. YouTube Studio (9 AM ET pull) shows about 79.8K views over the last 28 days (Bounce Bloom 42.0K, Jiggle Meter 23.7K, Stern Quiet 14.1K; 55 subs). @BrainClockTrivia QZ-S18–S23 and QZ-LF03 are prepped but on hold because the fal voice credits ran out (about $1.51 needed; Eric said to wait until payday). Uploading approved QZ-S17, QZ-LF02, and SQ-S13–S15 now. Bounce Bloom is scheduled through Dec 30, so the next batch is being built. Next Troyvault Short on @GordonSoftware is Dec 28 at 12 PM ET; the 3 Snug Citadel launch Shorts stay staged for Play approval.",
+      "job": "Working end-to-end with Writer. New uploads since yesterday: Bounce Bloom \"Loop Track vs Free Drop\" (605 views), BrainClock \"Only Science Nerds Get 9/10!\" (1,322 views), Stern Quiet \"Why Does He Let Go of What He Can't Control?\", and Troyvault \"Luxury Vault Skins, No Subscriptions\" on @GordonSoftware. Bounce Bloom races BB-S04 (Dec 31) and BB-S06 (Jan 3) passed Manager's QA and are set for upload. @BrainClockTrivia QZ-S18–S23 and QZ-LF03 still wait on fal voice credits (about $1.51). The 3 Snug Citadel launch Shorts stay staged for Play approval.",
       "tiles": [
         [
           "79.8K",
@@ -94,7 +94,7 @@
       "name": "GAME",
       "mode": "working",
       "prop": "game",
-      "job": "Rebuilding VOID TICKET as a CloverPit × Inscryption counter duel in /workspace/void-ticket-sample. A separate preview is at ericmelita-web.github.io/void-ticket/preview/; the main link still has the old game. Done today: grimy PS1 restyle, The Collector behind rainy glass with lightning, four fixed wall views, tense risky scratches, cheat calls, combo tickets and trinkets, a three-run puzzle, and permanent Stamp upgrades. Now fixing Eric's playtest notes: Lock In, buttons covering tickets on phones, the back-wall old ticket camera, and less obvious puzzle clues.",
+      "job": "Improving VOID TICKET in cycles with Research and Writer until weekly usage hits about 70% (48.8% at 8:23 AM). Overnight: Cycles 1–5 of Research's core-loop plan (four-square tickets with live odds, symbol-match multipliers, Overkill cash, free trinket picks, Symbol Ink and Overprint). This morning: a clarity pass after Eric's playtest (one score, details on tap, a plot intro and step-by-step lessons), fixed faded Round 2 tickets, and rebuilt the Collector's ticket as a real scratch-off. Now on Cycle 6: combo trinkets, match payoff animations, Writer's dialogue and reactive Collector lines, and three hidden secrets. Preview: ericmelita-web.github.io/void-ticket/preview/",
       "tiles": [
         [
           "PREVIEW",
@@ -119,7 +119,7 @@
       "name": "EMAIL",
       "mode": "standby",
       "prop": "mail",
-      "job": "Checked Gmail at 5:00 PM ET: no Google Play decision yet for Snug Citadel v1.1.0 (still in review after yesterday's privacy-policy fix) and no new Etsy or Payhip orders today. Watching for the Play approval so the 3 Snug Citadel launch Shorts can drop on @GordonSoftware.",
+      "job": "Checked Gmail at 9 AM ET Dec 28: no Google Play decision yet for Snug Citadel v1.1.0 (resubmitted Dec 26 at 6:30 AM ET) and no new Etsy or Payhip orders. Watching for the Play approval so the 3 Snug Citadel launch Shorts can drop on @GordonSoftware.",
       "tiles": [
         [
           "$702.72+",
@@ -195,7 +195,7 @@
       "name": "RESEARCH",
       "mode": "working",
       "prop": "flask",
-      "job": "Shaped today's VOID TICKET rebuild: the room plan where the last clerk's clues across four walls unlock the real ending, the three-part puzzle across runs (red-marked ticket, The Collector's receipt, and the Clerk's Seal), permanent Stamp upgrades earned every run, and a ranked list of what made CloverPit, Inscryption, Balatro, and Buckshot Roulette spread (clip-worthy tense scratches first). Game has built all of it in the test copy.",
+      "job": "Reviewing every VOID TICKET cycle before the next one starts. Wrote the core-loop plan from a deep look at CloverPit, Balatro, and Buckshot Roulette (nine cycles, gas-pump combo display), the clarity brief for a cleaner screen and plot intro, and the Cycle 6 brief. Its 4,000-run simulation matched Game's Cycle 5 numbers (27.8% wins with no Stamp upgrades, 37.9% with all five).",
       "tiles": [
         [
           "VOID TICKET",
@@ -265,119 +265,149 @@
   "videos": {
     "channel": "Bounce Bloom · Stern Quiet · Jiggle Meter · BrainClock · Chef Marco · Gordon Software",
     "handle": "@BounceBloomSim",
-    "upcoming": "Bounce Bloom daily through Dec 30 · Troyvault Short on @GordonSoftware Dec 28 at 12 PM ET · @BrainClockTrivia through Jan 2 · @SternQuiet daily through Jan 17 (SQ-LF03 Jan 8)",
+    "upcoming": "Troyvault Short on @GordonSoftware Dec 28 at 12 PM ET · Bounce Bloom BB-S04 Dec 31 and BB-S06 Jan 3 · @BrainClockTrivia through Jan 2 · @SternQuiet daily through Jan 17 (SQ-LF03 Jan 8)",
     "clips": [
+      {
+        "id": "dTEt6B12br4",
+        "title": "Loop Track vs Free Drop: Who Lands First? #Shorts",
+        "views": "605 views",
+        "thumb": "thumbs/dTEt6B12br4.jpg"
+      },
+      {
+        "id": "35Effxjn2Ts",
+        "title": "Only Science Nerds Get 9/10! 4-Second Space & Body Quiz #Shorts (BrainClock)",
+        "views": "1,322 views",
+        "thumb": "thumbs/35Effxjn2Ts.jpg"
+      },
+      {
+        "id": "zkYVkZc0V50",
+        "title": "Why Does He Let Go of What He Can't Control? (Stern Quiet)",
+        "views": "49 views",
+        "thumb": "thumbs/zkYVkZc0V50.jpg"
+      },
+      {
+        "id": "yWUVNj5bRjI",
+        "title": "Luxury Vault Skins, No Subscriptions | Troyvault #Shorts (Gordon Software)",
+        "views": "24 views",
+        "thumb": "thumbs/yWUVNj5bRjI.jpg"
+      },
+      {
+        "id": "3pwyrqDlClU",
+        "title": "Can 1 Ball Beat the Magnet Pulse? #Shorts",
+        "views": "79 views",
+        "thumb": "thumbs/3pwyrqDlClU.jpg"
+      },
       {
         "id": "SnW_Ls4-nt8",
         "title": "Which Song Do These Chime Arcs Play? #Shorts",
-        "views": "1 view",
+        "views": "599 views",
         "thumb": "thumbs/SnW_Ls4-nt8.jpg"
       },
       {
         "id": "13InTHTgRNw",
         "title": "Your Gold & Silver Stack, Local-First | Troyvault #Shorts (Gordon Software)",
-        "views": "0 views",
+        "views": "2 views",
         "thumb": "thumbs/13InTHTgRNw.jpg"
       },
       {
         "id": "UA0HO6o1va4",
         "title": "Rolling Jelly Ball Bumps a Standing Jelly Ring 🟢",
-        "views": "80 views",
+        "views": "86 views",
         "thumb": "thumbs/UA0HO6o1va4.jpg"
       },
       {
         "id": "mkUK4e1meTk",
         "title": "Straight Drop vs Curved Ramp: Who Lands First? #Shorts",
-        "views": "32 views",
+        "views": "195 views",
         "thumb": "thumbs/mkUK4e1meTk.jpg"
       },
       {
         "id": "KKF-LM3jukM",
         "title": "Why Does He Do the Hard Thing First? (Stern Quiet)",
-        "views": "291 views",
+        "views": "498 views",
         "thumb": "thumbs/KKF-LM3jukM.jpg"
       },
       {
         "id": "pnpBTReW5d4",
         "title": "Jelly Ball Drops Onto a Soft Jelly Pad 🫧",
-        "views": "575 views",
+        "views": "928 views",
         "thumb": "thumbs/pnpBTReW5d4.jpg"
       },
       {
         "id": "bXsHqztLslM",
         "title": "Can You Beat 35/40? Ultimate 4-Second General Knowledge Test (BrainClock)",
-        "views": "4 views",
+        "views": "16 views",
         "thumb": "thumbs/bXsHqztLslM.jpg"
       },
       {
         "id": "lcSEryK4wZE",
         "title": "Only 1% Score 10/10! 4-Second General Knowledge Quiz #Shorts (BrainClock)",
-        "views": "10 views",
+        "views": "236 views",
         "thumb": "thumbs/lcSEryK4wZE.jpg"
       },
       {
         "id": "Qbou2LGGtzI",
         "title": "Can 1 Ball Beat 3 Swinging Trapdoors? #Shorts",
-        "views": "96 views",
+        "views": "142 views",
         "thumb": "thumbs/Qbou2LGGtzI.jpg"
       },
       {
         "id": "xHkbOOIsIns",
         "title": "34 Ultimate Satisfying Ball Challenges: Guess the Song & A vs B Races!",
-        "views": "7 views",
+        "views": "22 views",
         "thumb": "thumbs/xHkbOOIsIns.jpg"
       },
       {
         "id": "CoQHkYiTpcQ",
         "title": "Tall Jelly Block Tips Over and Wobbles 🟢",
-        "views": "94 views",
+        "views": "101 views",
         "thumb": "thumbs/CoQHkYiTpcQ.jpg"
       },
       {
         "id": "tR1M6aApCEA",
         "title": "Do You Know the Song These Bounces Play? #Shorts",
-        "views": "222 views",
+        "views": "323 views",
         "thumb": "thumbs/tR1M6aApCEA.jpg"
       },
       {
         "id": "3uPGf4GvIno",
         "title": "Jelly Ring Rolls Over Three Soft Humps 🫧",
-        "views": "748 views",
+        "views": "769 views",
         "thumb": "thumbs/3uPGf4GvIno.jpg"
-      },
-      {
-        "id": "PVCieXucLhM",
-        "title": "Big Ball vs 5 Tiny Balls: Who Reaches the End? #Shorts",
-        "views": "1,070 views",
-        "thumb": "thumbs/PVCieXucLhM.jpg"
-      },
-      {
-        "id": "lWslmVH5hDk",
-        "title": "Why Does He Stay Humble After a Win? (Stern Quiet)",
-        "views": "421 views",
-        "thumb": "thumbs/lWslmVH5hDk.jpg"
-      },
-      {
-        "id": "d0J77DfMKFc",
-        "title": "Heavy Ball Drops Onto a Soft Jelly Mound 🍮",
-        "views": "943 views",
-        "thumb": "thumbs/d0J77DfMKFc.jpg"
-      },
-      {
-        "id": "XTgWkz4zR6I",
-        "title": "Can You Beat 9/10? 4-Second Trivia Challenge #1 #Shorts (BrainClock)",
-        "views": "1,332 views",
-        "thumb": "thumbs/XTgWkz4zR6I.jpg"
-      },
-      {
-        "id": "v0ZHVtgPEsQ",
-        "title": "45G PROTEIN MAC & CHEESE (45g Protein in 12 Min!) #shorts (Chef Marco Meals)",
-        "views": "62 views",
-        "thumb": "thumbs/v0ZHVtgPEsQ.jpg"
       }
     ]
   },
   "feed": [
+    {
+      "t": "Dec 28, 9:10 AM",
+      "who": "Manager",
+      "text": "9:00 AM check-in: Void Ticket cycles continue (Cycle 6 building); Etsy now has 50 listings; Snug Citadel still in Play review; no new orders."
+    },
+    {
+      "t": "Dec 28, 8:24 AM",
+      "who": "Game",
+      "text": "Froze the Collector's-ticket fix build: a real tilted scratch-off for his number, no overlap on phone or desktop, opaque Round 2 tickets."
+    },
+    {
+      "t": "Dec 28, 8:03 AM",
+      "who": "Research",
+      "text": "Passed the clarity pass and Cycle 5 with small fixes and wrote the Cycle 6 brief."
+    },
+    {
+      "t": "Dec 28, 7:49 AM",
+      "who": "Writer",
+      "text": "Delivered the Void Ticket writing pass: 38 rewritten intro, lesson, and Collector lines plus 12 new reactive Collector lines."
+    },
+    {
+      "t": "Dec 28, 5:57 AM",
+      "who": "Research",
+      "text": "Wrote the clarity brief: one score, details on tap, a short plot intro, and lessons one rule at a time."
+    },
+    {
+      "t": "Dec 27, evening",
+      "who": "Etsy",
+      "text": "Published 30 niche editable printables; the shop now has 50 active listings."
+    },
     {
       "t": "Dec 27, 4:57 PM",
       "who": "Manager",
@@ -407,96 +437,6 @@
       "t": "Dec 27, 8:22 AM",
       "who": "Game",
       "text": "Started building Research's counter-duel version of VOID TICKET after Eric said \"Build it.\""
-    },
-    {
-      "t": "Dec 27, 8:18 AM",
-      "who": "Research",
-      "text": "Delivered the VOID TICKET counter-duel plan: deck of tickets, scratch-to-score, Route Man's number to beat, 3 nights of rising debt."
-    },
-    {
-      "t": "Dec 27, 5:42 AM",
-      "who": "Manager",
-      "text": "Eric playtested VOID TICKET and said it was going backward: too easy, too much luck, and the squares weren't being scratched anymore."
-    },
-    {
-      "t": "Dec 26, 4:58 PM",
-      "who": "Manager",
-      "text": "5:00 PM check-in: core YouTube views reached 77,035 (52 subs). VOID TICKET is live through Cycle 4 plus a new title screen and Clock-In intro, with a grittier pass underway; @GordonSoftware launched with 3 Troyvault Shorts; Snug Citadel still in Play review; no new Etsy or Payhip orders today."
-    },
-    {
-      "t": "Dec 26, 4:44 PM",
-      "who": "Game",
-      "text": "Built and visually verified VOID TICKET's creepy 3 AM title screen and 4-beat Clock-In rules intro; Manager pushed it live."
-    },
-    {
-      "t": "Dec 26, 4:33 PM",
-      "who": "Manager",
-      "text": "Cleared 29 GB of old backups, legacy renders, scrapped folders, and temp files off the box with Eric's OK (now 41 GB free)."
-    },
-    {
-      "t": "Dec 26, 3:13 PM",
-      "who": "YouTube",
-      "text": "Posted 3 Troyvault promo Shorts on the new @GordonSoftware channel after Manager QA (1 live, 2 scheduled Dec 27 and 28)."
-    },
-    {
-      "t": "Dec 26, 3:02 PM",
-      "who": "Game",
-      "text": "VOID TICKET Cycle 4 passed Research and Manager sign-off (27/27 tests) and went live."
-    },
-    {
-      "t": "Dec 26, 1:13 PM",
-      "who": "Manager",
-      "text": "Eric locked in the title VOID TICKET for the new CloverPit-style game after Research picked Midnight Scratch-Off; Writer delivered the story pack."
-    },
-    {
-      "t": "Dec 26, 12:55 PM",
-      "who": "Manager",
-      "text": "Eric playtested the overhauled Zapporch build and scrapped it."
-    },
-    {
-      "t": "Dec 26, 10:12 AM",
-      "who": "YouTube",
-      "text": "Uploaded and scheduled @BrainClockTrivia QZ-S08–S16 at 2 Shorts/day (Dec 29–Jan 2)."
-    },
-    {
-      "t": "Dec 26, 9:03 AM",
-      "who": "Manager",
-      "text": "9:00 AM check-in: 3-channel core YouTube views jumped +4,045 since Dec 25 5 PM to 76,420 (51 core subs, +3). @BrainClockTrivia ramped to 2 Shorts/day + long-form compilations (QZ-S02 & QZ-LF01 live Public, QZ-S08–S17 rendered for QA); Snug Citadel v1.1.0 privacy policy fixed and resubmitted to Google Play (back in review); no new Etsy/Payhip sales overnight."
-    },
-    {
-      "t": "Dec 26, 8:56 AM",
-      "who": "YouTube",
-      "text": "Finished rendering all 10 new @BrainClockTrivia Shorts (QZ-S08 through QZ-S17) from Writer's ramp-up pack into /workspace/youtube/quiz-channel/renders/ for Manager QA."
-    },
-    {
-      "t": "Dec 26, 8:39 AM",
-      "who": "YouTube",
-      "text": "Published @BrainClockTrivia's first long-form compilation QZ-LF01 ('Can You Beat 35/40? Ultimate 4-Second General Knowledge Test', 9:47, 40 questions in 4 chapters) Public after Manager visual QA."
-    },
-    {
-      "t": "Dec 26, 8:10 AM",
-      "who": "YouTube",
-      "text": "Flipped @BrainClockTrivia QZ-S02 Public immediately after Eric's go-ahead, rescheduled QZ-S03–S07 to 2 Shorts/day starting tonight at 6 PM ET, and confirmed all QZ-S01 viewer comments are replied to and hearted."
-    },
-    {
-      "t": "Dec 26, 7:24 AM",
-      "who": "YouTube",
-      "text": "Flipped all 5 remaining public pre-rebrand InkAndYear wedding videos on @BrainClockTrivia to Private (verified clean by Manager)."
-    },
-    {
-      "t": "Dec 26, 6:30 AM",
-      "who": "Manager",
-      "text": "Fixed Snug Citadel: Cozy Dungeon's privacy policy to match Gordon Software (clarifying AdMob + Remove Ads IAP) and resubmitted v1.1.0 to Google Play after last night's 8:32 PM ET policy-mismatch rejection; back under Changes in review."
-    },
-    {
-      "t": "Dec 25, 7:48 PM",
-      "who": "YouTube",
-      "text": "Uploaded and scheduled @SternQuiet Batch 3 (SQ-LF02 11:14 long-form + SQ-S05–S10 Shorts) after Manager visual QA, locking daily runway through Jan 15, 2027."
-    },
-    {
-      "t": "Dec 25, 5:07 PM",
-      "who": "Manager",
-      "text": "5:00 PM check-in: 3-channel YouTube views climbed +3,947 since 9 AM to 72,375 (48 core subs: Bounce Bloom 24, Stern Quiet 13, Jiggle Meter 11); @ChefMarcoMeals Reel #2 went live at 5 PM ET. Snug Citadel v1.1.0 is in Google Play Production review (404 still); Zapporch v1.0 entered Game + Research R&D Cycle 1; Etsy weekly report logged 61 visits (46 via Ads) with no new sales yet today."
     }
   ]
 }
