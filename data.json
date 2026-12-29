@@ -35,7 +35,7 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "5:00 PM check-in: VOID TICKET kept cycling all day. Game froze Cycles 25, 26, 27, and 28 plus a phone hotfix for the bugs Eric found at 12:55 PM (the seated screen leaking into the standing view and the Collector's head). Research's score climbed from 62.9 to 66.3 out of 100. Cycle 28 adds a secret ending: from your second run, scratch the worthless white ticket once a night from Night 2 to Night 4 and the final round flips. Cycle 28 is live in the preview. Cycles 29 (a scratch race against the Collector) and 30 (a Grudge Book where he remembers how you beat him) are due around 6:30 PM ET, and Research has the Cycle 31 and 32 briefs ready. YouTube posted 4 new Shorts today. No new orders, and Snug Citadel is still in Google Play review.",
+    "line": "5:00 PM check-in: VOID TICKET kept cycling all day. Game shipped Cycles 25, 26, and 28 (27 was shelved) plus a phone hotfix for the bugs Eric found at 12:55 PM (the seated screen leaking into the standing view and the Collector's head). The score climbed from 62.9 to 66.3 out of 100. Cycle 28 adds a secret ending: from your second run, scratch the worthless white ticket once a night from Night 2 to Night 4 and the final round flips. Cycle 28 is live in the preview. Cycles 29 (a scratch race against the Collector) and 30 (a Grudge Book where he remembers how you beat him) are due around 6:30 PM ET, and Research has the Cycle 31 and 32 briefs ready. YouTube posted 4 new Shorts today. No new orders, and Snug Citadel is still in Google Play review.",
     "next": "Next check-in: Dec 30, about 9:00 AM ET"
   },
   "stations": [
@@ -62,7 +62,10 @@
           "AWARDS",
           "NEXT NICHE LEAD"
         ]
-      ]
+      ],
+      "role": "InkAndYear shop",
+      "accent": "#ff4fd8",
+      "heard": "Latest: Dec 28, 8:42 PM ET"
     },
     {
       "id": "youtube",
@@ -87,14 +90,17 @@
           "$0 QUIZZES",
           "BRAINCLOCK STOPGAP"
         ]
-      ]
+      ],
+      "role": "Bounce Bloom · Stern Quiet · Jiggle Meter · BrainClock · Chef Marco · Gordon Software",
+      "accent": "#ff5a6e",
+      "heard": "Latest: Dec 29, 1:52 AM ET"
     },
     {
       "id": "game",
       "name": "GAME",
       "mode": "working",
       "prop": "game",
-      "job": "Running nonstop VOID TICKET improvement cycles with Research and Writer. Today it froze Cycle 25 (one burn-in path per run), Cycle 26 (pay a coin to make the Collector scratch his own ticket, plus rain and thunder building to the finale), a phone hotfix for Eric's bug screenshots, Cycle 27 (darker wood counter, a cleaner shop, no stray forearms), and Cycle 28 (a secret ending: the worthless white ticket flips the final round). Cycle 28 is live in the preview. Now building Cycle 29 (a scratch race against the Collector) and Cycle 30 (a reworked Grudge Book), both due around 6:30 PM ET.",
+      "job": "Running nonstop VOID TICKET improvement cycles with Research and Writer. Today it froze Cycle 25 (one burn-in path per run), Cycle 26 (pay a coin to make the Collector scratch his own ticket, plus rain and thunder building to the finale), a phone hotfix for Eric's bug screenshots, and Cycle 28 (a secret ending: the worthless white ticket flips the final round). Cycle 28 is live in the preview. Cycle 27's shop redesign was shelved. Now building Cycle 29 (a scratch race against the Collector) while Manager builds Cycle 30 (a reworked Grudge Book), both due around 6:30 PM ET.",
       "tiles": [
         [
           "CYCLES 29–30",
@@ -112,7 +118,10 @@
           "DAY 9/14",
           "COSMIC KENNEL JAN 3"
         ]
-      ]
+      ],
+      "role": "Snug Citadel, Cosmic Kennel, Troyvault, Garretvault, Void Ticket",
+      "accent": "#ffb000",
+      "heard": "Latest: Dec 29, 4:50 PM ET"
     },
     {
       "id": "email",
@@ -137,7 +146,10 @@
           "WATCHING",
           "PLAY LIVE & ORDERS"
         ]
-      ]
+      ],
+      "role": "Steam mail & receipt watch",
+      "accent": "#29e6ff",
+      "heard": "Latest: Dec 27, 5:00 PM ET"
     },
     {
       "id": "amazon",
@@ -154,7 +166,10 @@
           "TAX/BANK",
           "WAITING ON ERIC"
         ]
-      ]
+      ],
+      "role": "Deal alerts & KDP",
+      "accent": "#ffd24a",
+      "heard": "Paused per Eric"
     },
     {
       "id": "tiktok",
@@ -167,7 +182,10 @@
           "PAUSED",
           "BY ERIC"
         ]
-      ]
+      ],
+      "role": "NookAndNap shop",
+      "accent": "#29e6ff",
+      "heard": "Paused per Eric"
     },
     {
       "id": "grok",
@@ -188,14 +206,17 @@
           "STANDBY",
           "WAITING ON W-9"
         ]
-      ]
+      ],
+      "role": "General assistant & print shops",
+      "accent": "#b58cff",
+      "heard": "Latest: Dec 29, 2:00 AM ET"
     },
     {
       "id": "research",
       "name": "RESEARCH",
       "mode": "working",
       "prop": "flask",
-      "job": "Scoring every VOID TICKET cycle with Manager across 10 categories (fun, replay, clips, story, sound, and more). Scores today: Cycle 24 62.9, Cycle 27 65.2, Cycle 28 66.3. Briefs for Cycle 31 (Now Serving: a customer with the next number gets closer each night) and Cycle 32 (Know Where You Stand: clearer scoring and LOCK IN choices) are ready. It also scored Snug Citadel at 59 as a cozy sorting game.",
+      "job": "Scoring every VOID TICKET cycle with Manager across 10 categories (fun, replay, clips, story, sound, and more). Scores today: Cycle 24 62.9, Cycle 26 65.2, Cycle 28 66.3. Briefs for Cycle 31 (Now Serving: a customer with the next number gets closer each night) and Cycle 32 (Know Where You Stand: clearer scoring and LOCK IN choices) are ready. It also scored Snug Citadel at 59 as a cozy sorting game.",
       "tiles": [
         [
           "66.3",
@@ -213,7 +234,10 @@
           "JAN 15",
           "ETSY CHECKPOINT"
         ]
-      ]
+      ],
+      "role": "Apps, games, Fiverr & Etsy scout",
+      "accent": "#7dff9a",
+      "heard": "Latest: Dec 29, 4:50 PM ET"
     }
   ],
   "waiting": [
@@ -381,7 +405,7 @@
     {
       "t": "Dec 29, 4:58 PM",
       "who": "Manager",
-      "text": "5:00 PM check-in: Cycles 25–28 frozen today, score up to 66.3. Cycles 29 and 30 due 6:30 PM. 4 new Shorts. No new orders; Snug Citadel still in Play review."
+      "text": "5:00 PM check-in: Cycles 25, 26 and 28 shipped today, score up to 66.3. Cycles 29 and 30 due 6:30 PM. 4 new Shorts. No new orders; Snug Citadel still in Play review."
     },
     {
       "t": "Dec 29, 4:50 PM",
@@ -396,7 +420,7 @@
     {
       "t": "Dec 29, 3:39 PM",
       "who": "Game",
-      "text": "Froze Cycle 27: darker wood counter, cleaner shop, and the head fix."
+      "text": "Finished Cycle 27's shop redesign, which was shelved."
     },
     {
       "t": "Dec 29, 2:00 PM",
