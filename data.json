@@ -1,11 +1,11 @@
 {
-  "asOfLabel": "Dec 29, 2026 · 4:58 PM ET",
-  "asOfISO": "2026-12-29T21:59:01.012Z",
+  "asOfLabel": "Dec 30, 2026 · 9:06 AM ET",
+  "asOfISO": "2026-12-30T14:06:47.579Z",
   "topStats": [
     [
       "REVENUE",
       "$4.98",
-      "First Etsy sale, Dec 11 (no new Etsy or Payhip orders in Gmail as of 5 PM ET Dec 29; LAUNCH40 40% off runs through Dec 31, then Jan 1 20% off 2+ Multi-Buy; Chef Marco $14.99 Payhip cookbook live)"
+      "First Etsy sale, Dec 11 (no new Etsy or Payhip orders in Gmail as of 9 AM ET Dec 30; LAUNCH40 40% off runs through Dec 31, then Jan 1 20% off 2+ Multi-Buy; Chef Marco $14.99 Payhip cookbook live)"
     ],
     [
       "ETSY LISTINGS",
@@ -20,7 +20,7 @@
     [
       "SUBSCRIBERS",
       "58",
-      "Bounce Bloom 30 · Stern Quiet 14 · Jiggle Meter 14 (public counts Dec 29, 9 AM) · plus @BrainClockTrivia (5 subs), @ChefMarcoMeals, and @GordonSoftware"
+      "Bounce Bloom 30 · Stern Quiet 14 · Jiggle Meter 14 (public counts Dec 29) · plus @BrainClockTrivia (5 subs), @ChefMarcoMeals, and @GordonSoftware"
     ],
     [
       "JIGGLE METER VIEWS",
@@ -35,8 +35,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "5:00 PM check-in: VOID TICKET kept cycling all day. Game shipped Cycles 25, 26, and 28 (27 was shelved) plus a phone hotfix for the bugs Eric found at 12:55 PM (the seated screen leaking into the standing view and the Collector's head). The score climbed from 62.9 to 66.3 out of 100. Cycle 28 adds a secret ending: from your second run, scratch the worthless white ticket once a night from Night 2 to Night 4 and the final round flips. Cycle 28 is live in the preview. Cycles 29 (a scratch race against the Collector) and 30 (a Grudge Book where he remembers how you beat him) are due around 6:30 PM ET, and Research has the Cycle 31 and 32 briefs ready. YouTube posted 4 new Shorts today. No new orders, and Snug Citadel is still in Google Play review.",
-    "next": "Next check-in: Dec 30, about 9:00 AM ET"
+    "line": "9:00 AM check-in: Big night. Snug Citadel is set up on Steam (App ID 6025160) at $3.99 with 10% off launch week, all 31 achievements, an all-ages rating, and store tags. Game finished the Windows build (v1.0.0, controller support, Steam cloud saves) and a 27-second trailer. The store page still needs its artwork, screenshots, and trailer uploaded, which Steam only takes by drag and drop, so that waits for Eric to try again today. Void Ticket was paused at 6:54 PM after Eric found the core scratching boring; Cycles 29 to 32 shipped first (score 67.7 before the Fun rescore to 55), and Research's core-rework plan is ready. Troyvault 1.2.1 went up to Google Play closed testing this morning with the PrimeTestLab fixes. BrainClock's QZ-M05 is scheduled for Jan 5. No new orders.",
+    "next": "Next check-in: Dec 30, about 5:00 PM ET"
   },
   "stations": [
     {
@@ -62,17 +62,14 @@
           "AWARDS",
           "NEXT NICHE LEAD"
         ]
-      ],
-      "role": "InkAndYear shop",
-      "accent": "#ff4fd8",
-      "heard": "Latest: Dec 28, 8:42 PM ET"
+      ]
     },
     {
       "id": "youtube",
       "name": "YOUTUBE",
       "mode": "working",
       "prop": "camera",
-      "job": "Working end-to-end with Writer. Posted 4 Shorts on Dec 29: Bounce Bloom \"RED vs CYAN: Who Wins the Portal Funnel Race?\" (64 views), Jiggle Meter \"Jelly Block Drops Onto a Soft Jelly Ball\" (166) and \"Two Jelly Rings Roll Together and Bump\" (just posted), and Stern Quiet \"Why Won't He Quit When It Gets Hard?\" (126). Bounce Bloom BB-S08 to BB-S11 are scheduled into January, and BrainClock's music-only quiz Shorts keep it posting for free after Jan 2 until fal credits are topped up. The 3 Snug Citadel launch Shorts stay staged for Play approval.",
+      "job": "Working end-to-end with Writer. Posted 4 Shorts on Dec 29 across Bounce Bloom, Jiggle Meter, and Stern Quiet, and reran the comment sweep across all channels. BrainClock's music-only quiz QZ-M05 is scheduled for Jan 5 at 12 PM; the reworked QZ-M06 (Venus flytrap opener) was approved but YouTube Studio's \"Verify it's you\" check came back, so it gets one retry this morning. Bounce Bloom BB-S08 to BB-S11 are scheduled into January, and the 3 Snug Citadel launch Shorts stay staged for Play approval.",
       "tiles": [
         [
           "79.8K",
@@ -83,73 +80,64 @@
           "CORE SUBS"
         ],
         [
-          "4",
-          "NEW SHORTS TODAY"
+          "JAN 5",
+          "QZ-M05 SCHEDULED"
         ],
         [
-          "$0 QUIZZES",
-          "BRAINCLOCK STOPGAP"
+          "RETRY",
+          "QZ-M06 UPLOAD"
         ]
-      ],
-      "role": "Bounce Bloom · Stern Quiet · Jiggle Meter · BrainClock · Chef Marco · Gordon Software",
-      "accent": "#ff5a6e",
-      "heard": "Latest: Dec 29, 1:52 AM ET"
+      ]
     },
     {
       "id": "game",
       "name": "GAME",
       "mode": "working",
       "prop": "game",
-      "job": "Running nonstop VOID TICKET improvement cycles with Research and Writer. Today it froze Cycle 25 (one burn-in path per run), Cycle 26 (pay a coin to make the Collector scratch his own ticket, plus rain and thunder building to the finale), a phone hotfix for Eric's bug screenshots, and Cycle 28 (a secret ending: the worthless white ticket flips the final round). Cycle 28 is live in the preview. Cycle 27's shop redesign was shelved. Now building Cycle 29 (a scratch race against the Collector) while Manager builds Cycle 30 (a reworked Grudge Book), both due around 6:30 PM ET.",
+      "job": "Snug Citadel Steam build v1.0.0 is ready in /workspace/steam-tidykeep: Windows .exe with controller support, Steam cloud saves, all 31 achievements, Gordon Software as developer, no ads, plus a 27-second 1080p trailer and store art. Packaged tests passed 27/27 and controller suites 99/99; it still needs a run on a real Windows PC. Void Ticket is paused since 6:54 PM Dec 29 after Eric found the core scratching boring; Cycles 29–32 (scratch race, Grudge Book, clearer counter) shipped first. Snug Citadel is still in Google Play review.",
       "tiles": [
         [
-          "CYCLES 29–30",
-          "DUE 6:30 PM"
+          "READY",
+          "STEAM BUILD v1.0.0"
         ],
         [
-          "66.3",
-          "CYCLE 28 SCORE"
+          "31",
+          "STEAM ACHIEVEMENTS"
         ],
         [
-          "IN REVIEW",
-          "SNUG CITADEL"
+          "PAUSED",
+          "VOID TICKET"
         ],
         [
-          "DAY 9/14",
+          "DAY 10/14",
           "COSMIC KENNEL JAN 3"
         ]
-      ],
-      "role": "Snug Citadel, Cosmic Kennel, Troyvault, Garretvault, Void Ticket",
-      "accent": "#ffb000",
-      "heard": "Latest: Dec 29, 4:50 PM ET"
+      ]
     },
     {
       "id": "email",
       "name": "EMAIL",
       "mode": "standby",
       "prop": "mail",
-      "job": "Checked Gmail at 5 PM ET Dec 29: no Google Play decision yet for Snug Citadel v1.1.0 (resubmitted Dec 26 at 6:30 AM ET) and no new Etsy or Payhip orders. Watching for the Play approval so the 3 Snug Citadel launch Shorts can drop on @GordonSoftware.",
+      "job": "Watching Gmail. Overnight: Steam welcomed Eric as a Steamworks developer and confirmed the Snug Citadel $3.99 price, and PrimeTestLab sent its first QA reports for Troyvault (fixed in 1.2.1, now in closed testing) and Garretvault. No new Etsy or Payhip orders as of 9 AM ET Dec 30.",
       "tiles": [
         [
           "$702.72+",
           "TRACKED RECEIPTS"
         ],
         [
-          "5:00 PM",
+          "9:00 AM",
           "CHECKED GMAIL"
         ],
         [
-          "IN REVIEW",
-          "SNUG CITADEL"
+          "CONFIRMED",
+          "STEAM $3.99 PRICE"
         ],
         [
-          "WATCHING",
-          "PLAY LIVE & ORDERS"
+          "2 NEW",
+          "PRIMETESTLAB REPORTS"
         ]
-      ],
-      "role": "Steam mail & receipt watch",
-      "accent": "#29e6ff",
-      "heard": "Latest: Dec 27, 5:00 PM ET"
+      ]
     },
     {
       "id": "amazon",
@@ -166,10 +154,7 @@
           "TAX/BANK",
           "WAITING ON ERIC"
         ]
-      ],
-      "role": "Deal alerts & KDP",
-      "accent": "#ffd24a",
-      "heard": "Paused per Eric"
+      ]
     },
     {
       "id": "tiktok",
@@ -182,10 +167,7 @@
           "PAUSED",
           "BY ERIC"
         ]
-      ],
-      "role": "NookAndNap shop",
-      "accent": "#29e6ff",
-      "heard": "Paused per Eric"
+      ]
     },
     {
       "id": "grok",
@@ -206,41 +188,39 @@
           "STANDBY",
           "WAITING ON W-9"
         ]
-      ],
-      "role": "General assistant & print shops",
-      "accent": "#b58cff",
-      "heard": "Latest: Dec 29, 2:00 AM ET"
+      ]
     },
     {
       "id": "research",
       "name": "RESEARCH",
       "mode": "working",
       "prop": "flask",
-      "job": "Scoring every VOID TICKET cycle with Manager across 10 categories (fun, replay, clips, story, sound, and more). Scores today: Cycle 24 62.9, Cycle 26 65.2, Cycle 28 66.3. Briefs for Cycle 31 (Now Serving: a customer with the next number gets closer each night) and Cycle 32 (Know Where You Stand: clearer scoring and LOCK IN choices) are ready. It also scored Snug Citadel at 59 as a cozy sorting game.",
+      "job": "Wrote the Void Ticket core-rework plan (core-rework.md, Dec 29, 7:12 PM) after Eric called the scratching boring and set Fun at 55 as the new baseline. Earlier it scored Cycles 28–32 (up to 67.7 before the rescore) and wrote the Snug Citadel Steam pricing research that led to the $3.99 price. Etsy checkpoint is Jan 15.",
       "tiles": [
         [
-          "66.3",
-          "CYCLE 28 SCORE"
-        ],
-        [
           "READY",
-          "CYCLES 31–32 BRIEFS"
+          "VOID TICKET CORE REWORK"
         ],
         [
-          "59",
-          "SNUG CITADEL SCORE"
+          "55",
+          "FUN (ERIC'S BASELINE)"
+        ],
+        [
+          "$3.99",
+          "STEAM PRICE PICK"
         ],
         [
           "JAN 15",
           "ETSY CHECKPOINT"
         ]
-      ],
-      "role": "Apps, games, Fiverr & Etsy scout",
-      "accent": "#7dff9a",
-      "heard": "Latest: Dec 29, 4:50 PM ET"
+      ]
     }
   ],
   "waiting": [
+    {
+      "from": "Manager",
+      "text": "Try the Snug Citadel Steam artwork, screenshot, and trailer uploads again today (Steam only takes them by drag and drop). After that, the game needs a test run on a Windows PC before Steam review."
+    },
     {
       "from": "Game",
       "text": "Playtest VOID TICKET when Game hands over the next playable build, and record The Collector's lines yourself whenever you want."
@@ -403,9 +383,49 @@
   },
   "feed": [
     {
+      "t": "Dec 30, 9:00 AM",
+      "who": "Manager",
+      "text": "9:00 AM check-in: Snug Citadel set up on Steam overnight, waiting on the art uploads. Troyvault 1.2.1 in Google Play review. Void Ticket paused. No new orders."
+    },
+    {
+      "t": "Dec 30, 9:00 AM",
+      "who": "Manager",
+      "text": "Uploaded Troyvault 1.2.1 to Google Play closed testing with the PrimeTestLab fixes."
+    },
+    {
+      "t": "Dec 29, 8:30 PM",
+      "who": "Game",
+      "text": "Finished the Snug Citadel Windows build for Steam: controller support, cloud saves, 31 achievements."
+    },
+    {
+      "t": "Dec 29, 8:00 PM",
+      "who": "Manager",
+      "text": "Steam store page filled in: $3.99, 10% launch discount, tags, all-ages rating, 31 achievements. Art uploads still to go."
+    },
+    {
+      "t": "Dec 29, 7:12 PM",
+      "who": "Research",
+      "text": "Wrote the Void Ticket core-rework plan to make scratching less predictable."
+    },
+    {
+      "t": "Dec 29, 7:00 PM",
+      "who": "Manager",
+      "text": "Set up Snug Citadel in Steamworks (App ID 6025160)."
+    },
+    {
+      "t": "Dec 29, 6:54 PM",
+      "who": "Manager",
+      "text": "Paused Void Ticket work at Eric's request."
+    },
+    {
+      "t": "Dec 29, 6:00 PM",
+      "who": "Game",
+      "text": "Shipped Cycles 29–32: the scratch race, the Grudge Book, and a clearer counter."
+    },
+    {
       "t": "Dec 29, 4:58 PM",
       "who": "Manager",
-      "text": "5:00 PM check-in: Cycles 25, 26 and 28 shipped today, score up to 66.3. Cycles 29 and 30 due 6:30 PM. 4 new Shorts. No new orders; Snug Citadel still in Play review."
+      "text": "5:00 PM check-in: Cycles 25–28 frozen today, score up to 66.3. Cycles 29 and 30 due 6:30 PM. 4 new Shorts. No new orders; Snug Citadel still in Play review."
     },
     {
       "t": "Dec 29, 4:50 PM",
@@ -420,7 +440,7 @@
     {
       "t": "Dec 29, 3:39 PM",
       "who": "Game",
-      "text": "Finished Cycle 27's shop redesign, which was shelved."
+      "text": "Froze Cycle 27: darker wood counter, cleaner shop, and the head fix."
     },
     {
       "t": "Dec 29, 2:00 PM",
