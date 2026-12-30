@@ -1,11 +1,11 @@
 {
-  "asOfLabel": "Dec 30, 2026 · 9:06 AM ET",
-  "asOfISO": "2026-12-30T14:06:47.579Z",
+  "asOfLabel": "Dec 30, 2026 · 4:58 PM ET",
+  "asOfISO": "2026-12-30T16:58:00-05:00",
   "topStats": [
     [
       "REVENUE",
       "$4.98",
-      "First Etsy sale, Dec 11 (no new Etsy or Payhip orders in Gmail as of 9 AM ET Dec 30; LAUNCH40 40% off runs through Dec 31, then Jan 1 20% off 2+ Multi-Buy; Chef Marco $14.99 Payhip cookbook live)"
+      "First Etsy sale, Dec 11 (no new Etsy or Payhip orders as of 5 PM ET Dec 30; Snug Citadel now live on Google Play with ads, 1+ downloads; LAUNCH40 40% off runs through Dec 31)"
     ],
     [
       "ETSY LISTINGS",
@@ -35,8 +35,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "9:00 AM check-in: Big night. Snug Citadel is set up on Steam (App ID 6025160) at $3.99 with 10% off launch week, all 31 achievements, an all-ages rating, and store tags. Game finished the Windows build (v1.0.0, controller support, Steam cloud saves) and a 27-second trailer. The store page still needs its artwork, screenshots, and trailer uploaded, which Steam only takes by drag and drop, so that waits for Eric to try again today. Void Ticket was paused at 6:54 PM after Eric found the core scratching boring; Cycles 29 to 32 shipped first (score 67.7 before the Fun rescore to 55), and Research's core-rework plan is ready. Troyvault 1.2.1 went up to Google Play closed testing this morning with the PrimeTestLab fixes. BrainClock's QZ-M05 is scheduled for Jan 5. No new orders.",
-    "next": "Next check-in: Dec 30, about 5:00 PM ET"
+    "line": "5:00 PM check-in: Snug Citadel is live on Google Play under Gordon Software, but only at 1+ downloads. Today the Play ads label, Data safety form, and age settings were fixed and submitted, app-ads.txt went live at ericmelita-web.github.io/app-ads.txt, and a $5/day Google Ads install campaign (through Jan 6) was approved but hasn't served yet. The first Snug Citadel Short is live on Gordon Software, with two more at noon Dec 31 and Jan 1. The Steam store page is in Valve's review queue. Void Ticket's new core2 loop is back in nonstop cycles with Research, Game, Writer and Manager: c2-09 reconciled at 64, and c2-10 (level 5 fairness, payoff beats, room R4) is underway. Reddit posts were auto-removed (new account). No new orders.",
+    "next": "Next check-in: Dec 31, about 9:00 AM ET"
   },
   "stations": [
     {
@@ -44,7 +44,7 @@
       "name": "ETSY",
       "mode": "working",
       "prop": "mugs",
-      "job": "51 active listings. New Dec 28: a 2027 Digital Planner Bundle for reMarkable and other e-ink tablets (listing 4650677707: 5 downloads, 6 photos, 13 tags), built after Research's competitor teardown and added to the $5/day Ads. LAUNCH40 (40% off) runs through Dec 31, then 20% off 2+ Multi-Buy Jan 1–Feb 1. Funny niche award certificates are the next batch lead. No new Etsy orders in Gmail as of 5 PM ET Dec 29.",
+      "job": "51 active listings. Back on its schedule with no new sales today. New listings and pins stay paused through Jan 15 as planned. LAUNCH40 (40% off) runs through Dec 31, then 20% off 2+ Multi-Buy Jan 1–Feb 1. The $5/day Etsy Ads get checked Jan 1 at 10 AM, with a recap Sunday and a shop check Monday, Jan 4.",
       "tiles": [
         [
           "$4.98",
@@ -55,12 +55,12 @@
           "ACTIVE LISTINGS"
         ],
         [
-          "NEW",
-          "E-INK PLANNER"
+          "0",
+          "SALES TODAY"
         ],
         [
-          "AWARDS",
-          "NEXT NICHE LEAD"
+          "JAN 1",
+          "ADS CHECK"
         ]
       ]
     },
@@ -69,7 +69,7 @@
       "name": "YOUTUBE",
       "mode": "working",
       "prop": "camera",
-      "job": "Working end-to-end with Writer. Posted 4 Shorts on Dec 29 across Bounce Bloom, Jiggle Meter, and Stern Quiet, and reran the comment sweep across all channels. BrainClock's music-only quiz QZ-M05 is scheduled for Jan 5 at 12 PM; the reworked QZ-M06 (Venus flytrap opener) was approved but YouTube Studio's \"Verify it's you\" check came back, so it gets one retry this morning. Bounce Bloom BB-S08 to BB-S11 are scheduled into January, and the 3 Snug Citadel launch Shorts stay staged for Play approval.",
+      "job": "Working end-to-end with Writer. The first Snug Citadel Short (\"Satisfying Cozy Dungeon Organizing\") is live on Gordon Software with the Play link, and the other two post at noon Dec 31 and Jan 1. The comment sweep now covers all six channels including Gordon Software (next sweep about 6:30 PM), and it posts the Play link under each Short. BrainClock QZ-M05 is scheduled for Jan 5; Bounce Bloom BB-S08 to BB-S11 are scheduled into January.",
       "tiles": [
         [
           "79.8K",
@@ -80,12 +80,12 @@
           "CORE SUBS"
         ],
         [
-          "JAN 5",
-          "QZ-M05 SCHEDULED"
+          "1 OF 3",
+          "SNUG CITADEL SHORTS LIVE"
         ],
         [
-          "RETRY",
-          "QZ-M06 UPLOAD"
+          "6",
+          "CHANNELS SWEPT"
         ]
       ]
     },
@@ -94,23 +94,23 @@
       "name": "GAME",
       "mode": "working",
       "prop": "game",
-      "job": "Snug Citadel Steam build v1.0.0 is ready in /workspace/steam-tidykeep: Windows .exe with controller support, Steam cloud saves, all 31 achievements, Gordon Software as developer, no ads, plus a 27-second 1080p trailer and store art. Packaged tests passed 27/27 and controller suites 99/99; it still needs a run on a real Windows PC. Void Ticket is paused since 6:54 PM Dec 29 after Eric found the core scratching boring; Cycles 29–32 (scratch race, Grudge Book, clearer counter) shipped first. Snug Citadel is still in Google Play review.",
+      "job": "Back in nonstop Void Ticket cycles on the new core2 loop (preview-core2), with Research scoring and Writer checking copy each pass. c2-09 shipped (near-miss fires on lift, readable pips, fairer L2) and reconciled at 64 (Game 65.6, Research 63.8). c2-10 is underway: level 5 careful wins at 30% or more, a visible near-miss shudder, a held pair payoff, and room R4 (safe keypad, receipt board, old tickets). Snug Citadel is live on Google Play; the Steam v1.0.0 build waits on Valve's store review.",
       "tiles": [
         [
-          "READY",
-          "STEAM BUILD v1.0.0"
+          "64",
+          "VOID TICKET c2-09"
         ],
         [
-          "31",
-          "STEAM ACHIEVEMENTS"
+          "C2-10",
+          "IN PROGRESS"
         ],
         [
-          "PAUSED",
-          "VOID TICKET"
+          "LIVE",
+          "SNUG CITADEL ON PLAY"
         ],
         [
-          "DAY 10/14",
-          "COSMIC KENNEL JAN 3"
+          "IN REVIEW",
+          "STEAM PAGE"
         ]
       ]
     },
@@ -119,23 +119,23 @@
       "name": "EMAIL",
       "mode": "standby",
       "prop": "mail",
-      "job": "Watching Gmail. Overnight: Steam welcomed Eric as a Steamworks developer and confirmed the Snug Citadel $3.99 price, and PrimeTestLab sent its first QA reports for Troyvault (fixed in 1.2.1, now in closed testing) and Garretvault. No new Etsy or Payhip orders as of 9 AM ET Dec 30.",
+      "job": "Watching Gmail. Today: Steam confirmed Snug Citadel's store page is in Valve's review queue, and Google Ads approved the Snug Citadel campaign. No new Etsy or Payhip orders as of 5 PM ET Dec 30.",
       "tiles": [
         [
           "$702.72+",
           "TRACKED RECEIPTS"
         ],
         [
-          "9:00 AM",
+          "5:00 PM",
           "CHECKED GMAIL"
         ],
         [
-          "CONFIRMED",
-          "STEAM $3.99 PRICE"
+          "IN QUEUE",
+          "STEAM REVIEW"
         ],
         [
-          "2 NEW",
-          "PRIMETESTLAB REPORTS"
+          "APPROVED",
+          "GOOGLE ADS"
         ]
       ]
     },
@@ -195,19 +195,19 @@
       "name": "RESEARCH",
       "mode": "working",
       "prop": "flask",
-      "job": "Wrote the Void Ticket core-rework plan (core-rework.md, Dec 29, 7:12 PM) after Eric called the scratching boring and set Fun at 55 as the new baseline. Earlier it scored Cycles 28–32 (up to 67.7 before the rescore) and wrote the Snug Citadel Steam pricing research that led to the $3.99 price. Etsy checkpoint is Jan 15.",
+      "job": "Scoring every Void Ticket core2 build independently: c2-09 at 63.8 (Floydson fit 63), with top fixes for level 5 balance, a visible near-miss in stills, and a held pair payoff, all folded into c2-10. Etsy checkpoint is Jan 15.",
       "tiles": [
         [
-          "READY",
-          "VOID TICKET CORE REWORK"
+          "63.8",
+          "c2-09 SCORE"
         ],
         [
-          "55",
-          "FUN (ERIC'S BASELINE)"
+          "63",
+          "FLOYDSON FIT"
         ],
         [
-          "$3.99",
-          "STEAM PRICE PICK"
+          "C2-10",
+          "FIXES BRIEFED"
         ],
         [
           "JAN 15",
@@ -219,11 +219,11 @@
   "waiting": [
     {
       "from": "Manager",
-      "text": "Try the Snug Citadel Steam artwork, screenshot, and trailer uploads again today (Steam only takes them by drag and drop). After that, the game needs a test run on a Windows PC before Steam review."
+      "text": "Snug Citadel's Steam page is in Valve's review (usually 3–5 business days). After approval, the game still needs a test run on a Windows PC before release."
     },
     {
       "from": "Game",
-      "text": "Playtest VOID TICKET when Game hands over the next playable build, and record The Collector's lines yourself whenever you want."
+      "text": "Play the Void Ticket core2 preview whenever you like (ericmelita-web.github.io/void-ticket/preview-core2/); each new cycle lands there."
     },
     {
       "from": "YouTube",
@@ -260,17 +260,19 @@
     {
       "from": "Etsy",
       "text": "A seller photo of you (Gordon is welcome in it)."
-    },
-    {
-      "from": "Game",
-      "text": "Later: set up Play Games Services for Snug Citadel's 15 achievements, and sign up for Newgrounds / GameDistribution from your phone if desired."
     }
   ],
   "videos": {
     "channel": "Bounce Bloom · Stern Quiet · Jiggle Meter · BrainClock · Chef Marco · Gordon Software",
     "handle": "@BounceBloomSim",
-    "upcoming": "Bounce Bloom BB-S08–S11 into January · @BrainClockTrivia voiced through Jan 2, then $0 music-only quizzes (QZ-M03/M04 Jan 4) · @SternQuiet daily through Jan 17 (SQ-LF03 Jan 8) · Snug Citadel launch Shorts on Play approval",
+    "upcoming": "Snug Citadel Shorts #2 and #3 at noon Dec 31 and Jan 1 on Gordon Software · Bounce Bloom BB-S08–S11 into January · @BrainClockTrivia QZ-M05 Jan 5 · @SternQuiet daily through Jan 17 (SQ-LF03 Jan 8)",
     "clips": [
+      {
+        "id": "FDrgVo2O7Rs",
+        "title": "Satisfying Cozy Dungeon Organizing (Snug Citadel · Gordon Software)",
+        "views": "new",
+        "thumb": "thumbs/FDrgVo2O7Rs.jpg"
+      },
       {
         "id": "g8rW40rPMgs",
         "title": "Two Jelly Rings Roll Together and Bump 🫧",
@@ -382,6 +384,21 @@
     ]
   },
   "feed": [
+    {
+      "t": "Dec 30, 4:36 PM",
+      "text": "Void Ticket c2-09 reconciled at 64; c2-10 started (level 5 fairness, payoff beats, room R4).",
+      "who": "Manager"
+    },
+    {
+      "t": "Dec 30, afternoon",
+      "text": "Snug Citadel Google Ads campaign ($5/day through Jan 6) approved; no impressions yet.",
+      "who": "Manager"
+    },
+    {
+      "t": "Dec 30, 1:10 PM",
+      "text": "First Snug Citadel Short live on Gordon Software. Also today: app-ads.txt went live, and the Play ads label and Data safety form were resubmitted.",
+      "who": "YouTube"
+    },
     {
       "t": "Dec 30, 9:00 AM",
       "who": "Manager",
