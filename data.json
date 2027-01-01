@@ -1,16 +1,16 @@
 {
-  "asOfLabel": "Jan 1, 2027 · 9:06 AM ET",
-  "asOfISO": "2027-01-01T09:06:00-05:00",
+  "asOfLabel": "Jan 1, 2027 · 4:55 PM ET",
+  "asOfISO": "2027-01-01T16:55:00-05:00",
   "topStats": [
     [
       "REVENUE",
       "$4.98",
-      "First Etsy sale, Dec 11 (no new Etsy or Payhip orders reported as of 9 AM ET Jan 1; Snug Citadel ads brought 16 installs Dec 31 for $4.73 and 6 so far Jan 1; VOID TICKET launches free on itch Jan 6 with an optional $2.99 tip pack)"
+      "First Etsy sale, Dec 11 (no new Etsy or Payhip orders reported as of 4:55 PM ET Jan 1; Snug Citadel install ads have spent $8.36 in total for 25 installs and AdMob has approved the game's ads; Snug Citadel 1.1.2 with an optional watch-an-ad helper is now top priority)"
     ],
     [
       "ETSY LISTINGS",
       "51",
-      "LAUNCH40 ended Dec 31; 20% off 2+ Multi-Buy runs Jan 1–Feb 1; 3 Pinterest pins posted Dec 31; 2027 e-ink Planner Bundle in the $5/day Ads (check at 10 AM Jan 1)"
+      "20% off 2+ Multi-Buy runs Jan 1–Feb 1; first-sale push today: new phone-readable first photos on 4 listings, starter prices $2.49 and $1.99 until Jan 8; Etsy's before/after report due 5 PM ET"
     ],
     [
       "BOUNCE BLOOM VIEWS",
@@ -35,8 +35,8 @@
   ],
   "foreman": {
     "title": "FOREMAN GORDON",
-    "line": "9:00 AM check-in: VOID TICKET is locked for launch. Overnight Game shipped ten improvement rounds and Research's score rose from 78.3 to 87.1. Research then won 1 of 10 real test runs and passed the final check on build S27 at 8:15 AM, so S27 launches free on itch Wednesday, Jan 6 at 11:30 AM ET, with an optional $2.99 tip pack and S26 as the fallback. Snug Citadel ads brought 16 installs yesterday for $4.73, and 6 more so far today for $1.97. No new orders, and no news from Steam or Google Play.",
-    "next": "Next check-in: Jan 1, about 5:00 PM ET"
+    "line": "5:00 PM check-in: Eric said profit comes first, so Game dropped VOID TICKET polish at 4:21 PM and is finishing Snug Citadel 1.1.2: \"by Gordon Software\" credits and Gordon's Helping Paw, an optional helper with extra uses for watching an ad. Manager uploads it to Google Play once it passes its tests. VOID TICKET's new booth ticket screen (S36b) is live on the preview, and Writer's and Research's text and room plans are saved for the next build. Troyvault 1.3 with scanning is in Google's review for testers. Snug Citadel install ads are back on at $5/day: $8.36 spent so far for 25 installs. No new orders.",
+    "next": "Next check-in: Jan 2, about 9:00 AM ET"
   },
   "stations": [
     {
@@ -44,7 +44,7 @@
       "name": "ETSY",
       "mode": "working",
       "prop": "mugs",
-      "job": "51 active listings, in growth mode since Eric's \"Make etsy profitible\" on Dec 30. LAUNCH40 (40% off) ended Dec 31, and the 20% off 2+ Multi-Buy runs Jan 1–Feb 1. 3 Pinterest pins went out Dec 31. The $5/day Etsy Ads get checked today at 10 AM ET. No new work overnight.",
+      "job": "51 active listings, on a first-sale push since Eric asked for at least one sale at noon. New phone-readable first photos went live on 4 listings after Research's review (WP1 now says \"SPREADSHEET\"), with starter prices of $2.49 and $1.99 until Jan 8. The 20% off 2+ Multi-Buy runs Jan 1–Feb 1. Etsy's before/after report is due at 5 PM ET.",
       "tiles": [
         [
           "$4.98",
@@ -55,24 +55,24 @@
           "ACTIVE LISTINGS"
         ],
         [
-          "20% OFF 2+",
-          "JAN 1–FEB 1"
+          "4",
+          "NEW FIRST PHOTOS"
         ],
         [
-          "10 AM",
-          "ADS CHECK"
+          "5 PM",
+          "PUSH REPORT"
         ]
       ],
       "role": "InkAndYear shop",
       "accent": "#ff4fd8",
-      "heard": "Latest: Dec 31 (3 Pinterest pins)"
+      "heard": "Latest: Jan 1, afternoon (new first photos live)"
     },
     {
       "id": "youtube",
       "name": "YOUTUBE",
       "mode": "working",
       "prop": "camera",
-      "job": "Working end-to-end with Writer. The two Snug Citadel Shorts on Gordon Software had 45 views (goblin library) and 24 views (before-and-after) last night. No new Shorts overnight; the next Shorts run is around 9 AM ET. BrainClock QZ-M09 and QZ-M10 are built for Jan 7 and waiting on Manager's QA. A launch-day Short for VOID TICKET, cut from real gameplay, posts on Gordon Software on Jan 6.",
+      "job": "Snug Citadel Short #3, \"Clutching the Last 2 Gems Before the Hoard Overflows,\" went public on Gordon Software at noon, and its Google Play link comment is posted (31 views at 1:04 PM ET). Earlier Snug Shorts had 45 views (goblin library) and 24 views (before-and-after). BrainClock QZ-M09 and QZ-M10 are built for Jan 7 and waiting on Manager's QA. No other new Shorts this afternoon.",
       "tiles": [
         [
           "79.8K",
@@ -83,8 +83,8 @@
           "CORE SUBS"
         ],
         [
-          "JAN 6",
-          "VOID TICKET SHORT"
+          "3",
+          "SNUG SHORTS OUT"
         ],
         [
           "2",
@@ -93,26 +93,26 @@
       ],
       "role": "Bounce Bloom, Stern Quiet, Jiggle Meter, InkAndYear",
       "accent": "#ff5a6e",
-      "heard": "Latest: Dec 31, evening (Snug Shorts at 45 and 24 views)"
+      "heard": "Latest: Jan 1, 1:04 PM ET (Snug #3 Play-link comment posted)"
     },
     {
       "id": "game",
       "name": "GAME",
       "mode": "working",
       "prop": "game",
-      "job": "VOID TICKET shipped ten improvement rounds overnight (secrets, sound, story, balance, a daily run and clip moments), then balance fixes so real players can win. Build S27 is now the locked launch build: it launches free on itch Wed, Jan 6 at 11:30 AM ET with an optional $2.99 tip pack, with S26 as the fallback. The store page, cover and screenshots are ready, with the Collector's name kept out of the store copy and every font licensed. Snug Citadel's Steam page still waits on Valve.",
+      "job": "Switched to Snug Citadel 1.1.2 at 4:21 PM ET after Eric said profit comes first: fixing the failing tests on the \"by Gordon Software\" credits and Gordon's Helping Paw (free once a day, up to 2 more uses for watching an ad). Earlier today it finished Troyvault 1.3 with photo scanning (now in Google's tester review) and put VOID TICKET's redesigned booth ticket (S36b) live on the preview. VOID TICKET's clarity build and room work resume after 1.1.2 ships. Snug Citadel's Steam page still waits on Valve.",
       "tiles": [
         [
-          "87.1",
-          "ROUND 10 SCORE"
+          "1.1.2",
+          "SNUG UPDATE"
         ],
         [
-          "S27",
-          "LAUNCH BUILD"
+          "S36b",
+          "VOID PREVIEW"
         ],
         [
-          "JAN 6",
-          "ITCH LAUNCH"
+          "1.3",
+          "TROYVAULT IN REVIEW"
         ],
         [
           "IN REVIEW",
@@ -121,7 +121,7 @@
       ],
       "role": "Cosmic Kennel, Snug Citadel, Troyvault, Garretvault",
       "accent": "#ffb000",
-      "heard": "Latest: Jan 1, 8:15 AM ET (S27 locked for launch)"
+      "heard": "Latest: Jan 1, 4:21 PM ET (moved to Snug Citadel 1.1.2)"
     },
     {
       "id": "email",
@@ -216,28 +216,28 @@
       "name": "RESEARCH",
       "mode": "working",
       "prop": "flask",
-      "job": "Scored all ten overnight VOID TICKET rounds (78.3 up to 87.1 for round 10). Played 10 real tap-only runs on S25 and won one (all 12 dues paid), meeting the launch condition. Passed S27's final launch zip check at 8:15 AM ET: 136 files match, fits 360, 390 and 412-wide phones, fonts licensed, no errors.",
+      "job": "Scored VOID TICKET S36 at 91.1 (careful players won 2 of 4 runs). Ran cold tap-only tests that found new players die holding 5 VOIDs without being told the rule, sent 23 text fixes to Writer, and wrote the S38 room brief (a jar key that opens a drawer, a lamp that reveals ink, and the Collector noticing you snoop). Reviewed Etsy's new first photos and estimated each Snug Citadel player earns about $0.045 in ads.",
       "tiles": [
         [
-          "87.1",
-          "ROUND 10 SCORE"
+          "91.1",
+          "S36 SCORE"
         ],
         [
-          "1 OF 10",
-          "TEST RUNS WON"
+          "2 OF 4",
+          "CAREFUL RUNS WON"
         ],
         [
-          "PASS",
-          "S27 FINAL CHECK"
+          "23",
+          "TEXT FIXES"
         ],
         [
-          "JAN 6",
-          "LAUNCH"
+          "S38",
+          "ROOM BRIEF"
         ]
       ],
       "role": "Market intel & USPTO briefs",
       "accent": "#7dff9a",
-      "heard": "Latest: Jan 1, 8:15 AM ET (S27 passed final check)"
+      "heard": "Latest: Jan 1, 3:47 PM ET (S36 cold text pass)"
     }
   ],
   "waiting": [
@@ -247,7 +247,7 @@
     },
     {
       "from": "Game",
-      "text": "VOID TICKET launches free on itch Jan 6 at 11:30 AM ET. Play the launch build anytime at ericmelita-web.github.io/void-ticket/preview-slots/."
+      "text": "Try VOID TICKET's new booth ticket screen (S36b) at ericmelita-web.github.io/void-ticket/preview-room/."
     },
     {
       "from": "Manager",
@@ -289,8 +289,14 @@
   "videos": {
     "channel": "Bounce Bloom · Stern Quiet · Jiggle Meter · BrainClock · Chef Marco · Gordon Software",
     "handle": "@BounceBloomSim",
-    "upcoming": "VOID TICKET launch-day Short Jan 6 on Gordon Software · Snug Citadel Shorts Jan 1 and Jan 2 · @BrainClockTrivia QZ-M05 Jan 5, QZ-M09 and QZ-M10 Jan 7 · Bounce Bloom BB-S08–S11 into January · @SternQuiet daily through Jan 17 (SQ-LF03 Jan 8)",
+    "upcoming": "Snug Citadel Shorts on Gordon Software · @BrainClockTrivia QZ-M05 Jan 5, QZ-M09 and QZ-M10 Jan 7 · Bounce Bloom BB-S08–S11 into January · @SternQuiet daily through Jan 17 (SQ-LF03 Jan 8)",
     "clips": [
+      {
+        "id": "vedjAF1JDSs",
+        "title": "Clutching the Last 2 Gems Before the Hoard Overflows (Snug Citadel · Gordon Software)",
+        "views": "31",
+        "thumb": "thumbs/vedjAF1JDSs.jpg"
+      },
       {
         "id": "YJPoZztXK0o",
         "title": "Sorting a Chaotic Goblin Library Into Pure Peace (Snug Citadel · Gordon Software)",
@@ -426,6 +432,46 @@
     ]
   },
   "feed": [
+    {
+      "t": "Jan 1, 4:21 PM",
+      "who": "Manager",
+      "text": "Moved Game to Snug Citadel 1.1.2 first, since it can earn ad money now."
+    },
+    {
+      "t": "Jan 1, 4:11 PM",
+      "who": "Game",
+      "text": "Put VOID TICKET's redesigned booth ticket (S36b) live on the preview."
+    },
+    {
+      "t": "Jan 1, 3:47 PM",
+      "who": "Research",
+      "text": "Found new players die holding 5 VOIDs without being told the rule; sent 23 text fixes to Writer."
+    },
+    {
+      "t": "Jan 1, 3:41 PM",
+      "who": "Research",
+      "text": "Wrote the S38 room brief: a jar key, a hidden drawer, and a lamp that reveals ink."
+    },
+    {
+      "t": "Jan 1, 3:00 PM",
+      "who": "Manager",
+      "text": "Uploaded Troyvault 1.3 with photo scanning to Google Play closed testing."
+    },
+    {
+      "t": "Jan 1, 2:30 PM",
+      "who": "Manager",
+      "text": "Turned the $5/day Snug Citadel install ads back on after AdMob approved the game's ads."
+    },
+    {
+      "t": "Jan 1, 1:04 PM",
+      "who": "YouTube",
+      "text": "Posted the Google Play link comment on Snug Citadel Short #3."
+    },
+    {
+      "t": "Jan 1, 12:00 PM",
+      "who": "YouTube",
+      "text": "Snug Citadel Short #3 went public on Gordon Software."
+    },
     {
       "t": "Jan 1, 8:15 AM",
       "who": "Research",
@@ -585,31 +631,6 @@
       "t": "Dec 29, 3:39 PM",
       "who": "Game",
       "text": "Froze Cycle 27: darker wood counter, cleaner shop, and the head fix."
-    },
-    {
-      "t": "Dec 29, 2:00 PM",
-      "who": "YouTube",
-      "text": "Posted 4 Shorts today across Bounce Bloom, Jiggle Meter, and Stern Quiet."
-    },
-    {
-      "t": "Dec 29, 1:50 PM",
-      "who": "Game",
-      "text": "Hotfixed the phone bugs Eric found while playing the preview."
-    },
-    {
-      "t": "Dec 29, 11:40 AM",
-      "who": "Game",
-      "text": "Froze Cycle 26: the Collector scratches his own ticket, plus a rain and thunder finale."
-    },
-    {
-      "t": "Dec 29, 9:51 AM",
-      "who": "Game",
-      "text": "Froze Cycle 25: one burn-in path per run."
-    },
-    {
-      "t": "Dec 29, 9:05 AM",
-      "who": "Manager",
-      "text": "9:00 AM check-in: Void Ticket Cycle 24 frozen (score 62.9), Cycle 25 due 10:15 AM, Cycle 26 brief ready. New e-ink planner on Etsy. No new orders; Snug Citadel still in Play review."
     }
   ]
 }
